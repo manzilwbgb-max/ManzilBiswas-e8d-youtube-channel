@@ -1,0 +1,72 @@
+{
+ "id": "20261129-152430-loop",
+ "kind": "loop",
+ "title": "Sharks Are Older Than Trees: Prehistoric Reality",
+ "description": "Sharks are older than trees by nearly one hundred million years. Fossilized scales reveal shark ancestors roamed oceans 450 million years ago in the Ordovician period, whereas the first woody trees like Archaeopteris only evolved millions of years later in the Devonian era. Modern sharks still possess placoid scales that mirror those ancient ancestral forms. Which ocean creature's evolutionary history surprises you the most?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Shark: https://en.wikipedia.org/wiki/Shark\n- Evolutionary history of plants: https://en.wikipedia.org/wiki/Evolutionary_history_of_plants\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #prehistoricanimals #prehistoric",
+ "tags": [
+  "sharks are older than trees",
+  "are sharks older than trees",
+  "shark evolution history",
+  "prehistoric sharks",
+  "how old are sharks compared to trees",
+  "when did sharks first evolve",
+  "what is older sharks or trees",
+  "Ordovician period",
+  "Devonian period",
+  "450 million years ago",
+  "Archaeopteris",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "prehistoric animals",
+  "dinosaurs",
+  "paleontology",
+  "history with me"
+ ],
+ "pinned_comment": "If sharks survived four mass extinction events before trees even existed, what do you think is their greatest evolutionary secret?",
+ "series": "Prehistoric Giants",
+ "format": "scale",
+ "topic": "Sharks are older than trees",
+ "idea": "l02-sharks-trees",
+ "idea_source": "plan",
+ "why": "High curiosity gap contrasting a modern marine apex predator with landscapes before forests existed.",
+ "made": "2026-11-29T15:25:10.742278+05:30",
+ "duration": 17.79,
+ "status": "waiting",
+ "caption": "🎬 <b>Loop Short ready</b> · 18 s · Prehistoric Giants\n<b>Sharks Are Older Than Trees: Prehistoric Reality</b>\nHook: “Sharks are 100 million years older than trees”\nWhy now: High curiosity gap contrasting a modern marine apex predator with landscapes before forests existed.\nFact check: high (2 fixes) · source: Shark\nFormat: loop · Shots: 2 free AI picture · Voice: gemini\n⚠️ 18 s is long for a loop (aim 5-12 s)\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Clarified 'sharks' to 'early shark ancestors' in Scene 1 to precisely reflect that Devonian chondrichthyans/stem-sharks predated modern sharks (Selachii), which appeared later in the Jurassic.",
+   "Refined Scene 2 narration ending to complete the sentence structure cleanly while maintaining word count and scene length within 15%."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Shark",
+   "url": "https://en.wikipedia.org/wiki/Shark"
+  },
+  {
+   "title": "Evolutionary history of plants",
+   "url": "https://en.wikipedia.org/wiki/Evolutionary_history_of_plants"
+  }
+ ],
+ "warnings": [
+  "18 s is long for a loop (aim 5-12 s)"
+ ],
+ "pictures": {
+  "free_ai": 2
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 462244785,
+  "assets": {
+   "video.mp4": 807893335
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-cc0d7bc19bf9303cb8e4/video.mp4"
+  }
+ },
+ "message_id": 45
+}

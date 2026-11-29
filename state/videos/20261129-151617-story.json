@@ -1,0 +1,72 @@
+{
+ "id": "20261129-151617-story",
+ "kind": "story",
+ "title": "Rani ki Vav: The Underground Temple Buried for Centuries",
+ "description": "Discover the architectural wonder of Rani ki Vav in Gujarat, India. Commissioned in 1063 AD by Queen Udayamati of the Chaulukya dynasty, this seven-level inverted stepwell features over 1,500 intricate sculptures and a subterranean cooling system. Excavations by the Archaeological Survey of India between 1981 and 1987 fully recovered its buried 212 carved pillars from centuries of river silt. Would you venture seven stories underground to explore it?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Rani ki Vav: https://en.wikipedia.org/wiki/Rani_ki_Vav\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #ranikivav #indianhistory",
+ "tags": [
+  "Rani ki Vav",
+  "Rani ki Vav stepwell",
+  "Queen Udayamati",
+  "what is rani ki vav",
+  "who built rani ki vav",
+  "how deep is rani ki vav",
+  "Patan Gujarat",
+  "Chaulukya dynasty",
+  "1063 AD",
+  "ancient Indian architecture",
+  "history",
+  "history facts",
+  "history shorts",
+  "weird history",
+  "indian history",
+  "ancient india",
+  "india history facts",
+  "history with me"
+ ],
+ "pinned_comment": "If you could descend seven stories into an ancient buried temple, which section would you explore first?",
+ "series": "India's Genius",
+ "format": "trailer",
+ "topic": "Rani ki Vav: The Upside-Down Temple Built for Water",
+ "idea": "s03-rani-ki-vav",
+ "idea_source": "plan",
+ "why": "Breathtaking subterranean architecture and a dramatic rediscovery twist that perfectly suit a cinematic trailer format.",
+ "made": "2026-11-29T15:21:46.743468+05:30",
+ "duration": 30.0,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 30 s · India's Genius\n<b>Rani ki Vav: The Underground Temple Buried for Centuries</b>\nHook: “The Queen Who Built an Upside-Down Temple”\nWhy now: Breathtaking subterranean architecture and a dramatic rediscovery twist that perfectly suit a cinematic trailer format.\nFact check: high (4 fixes) · source: Rani ki Vav\nFormat: trailer · Shots: 2 free AI video, 1 free AI picture · Voice: gemini\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)\n⚠️ 1 shot(s) used pictures with camera moves (no AI video left for them)\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Updated title from 'Buried for 800 Years' to 'Buried for Centuries' to avoid unsubstantiated timeframe claims.",
+   "Refined Scene 1 narration to accurately state Udayamati commissioned an inverted stepwell temple.",
+   "Corrected Scene 2 sculpture count from 'eight hundred' to 'fifteen hundred' based on source text (more than 500 principal and over 1,000 minor sculptures).",
+   "Replaced inaccurate term 'cathedral' with 'stepwell' in Scene 3 and corrected 'eight hundred years' to 'centuries'."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Rani ki Vav",
+   "url": "https://en.wikipedia.org/wiki/Rani_ki_Vav"
+  }
+ ],
+ "warnings": [
+  "free AI video is used up for today",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)",
+  "1 shot(s) used pictures with camera moves (no AI video left for them)"
+ ],
+ "pictures": {
+  "free_video": 2,
+  "free_ai": 1
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 462242936,
+  "assets": {
+   "video.mp4": 807884371
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-85da23f7c010b069ee2f/video.mp4"
+  }
+ },
+ "message_id": 43
+}
