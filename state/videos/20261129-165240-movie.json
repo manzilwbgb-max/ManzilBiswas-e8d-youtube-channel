@@ -1,0 +1,77 @@
+{
+ "id": "20261129-165240-movie",
+ "kind": "movie",
+ "title": "Library of Alexandria: The Real Cause of Its Destruction",
+ "description": "Was the Library of Alexandria really destroyed in a single catastrophic fire by Julius Caesar? In this investigative documentary, we uncover the true timeline behind the loss of the ancient world's greatest center of knowledge.\n\nFrom the aggressive book-collecting policies of Ptolemy II to the political purges of 145 BC, Roman budget cuts, and street battles in 275 AD, explore how budget cuts, neglect, and political turmoil slowly erased thousands of priceless scrolls over centuries.\n\nChapters\n0:00 The Apocalyptic Myth\n2:46 The Factory of Knowledge\n5:33 The First Silent Bleed\n9:09 Caesar's Spark in 48 BC\n12:15 The Century of Decay\n15:22 The Final Shadow\n\nSources\n- Library of Alexandria: https://en.wikipedia.org/wiki/Library_of_Alexandria\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #documentary #ancienthistory",
+ "tags": [
+  "Library of Alexandria",
+  "what happened to the library of alexandria",
+  "who burned the library of alexandria",
+  "library of alexandria truth",
+  "ancient history documentary",
+  "history with me",
+  "myth busters history",
+  "julius caesar alexandria fire",
+  "ancient egypt history",
+  "ptolemy",
+  "ancient knowledge lost",
+  "history movies youtube",
+  "ancient alexandria",
+  "serapeum destruction 391 ad",
+  "how was the library of alexandria destroyed",
+  "history myths",
+  "history"
+ ],
+ "pinned_comment": "Do you think humanity lost more knowledge to sudden fires or slow societal neglect? Let's discuss in the comments below.",
+ "series": "Myth Busters",
+ "format": "investigation",
+ "topic": "The Library of Alexandria: What Really Destroyed It",
+ "idea": "m02-library-alexandria",
+ "idea_source": "plan",
+ "why": "Capitalizes on a famous historical mystery with broad international appeal while debunking a widespread misconception.",
+ "made": "2026-11-29T17:09:28.149929+05:30",
+ "duration": 1082.66,
+ "status": "waiting",
+ "caption": "🎬 <b>History movie ready</b> · 18.0 min · Myth Busters\n<b>Library of Alexandria: The Real Cause of Its Destruction</b>\nHook: “Flames light up the harbor while ancient texts burn to ash. For centuries, pop culture has blamed Julius Caesar in forty-eight BC for burnin”\nWhy now: Capitalizes on a famous historical mystery with broad international appeal while debunking a widespread misconception.\nFact check: high (10 fixes) · source: Library of Alexandria\nFormat: investigation · Shots: 72 free AI picture, 3 archive photo · Voice: gemini\n⚠️ AI video skipped: AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input toke\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.\n\n<b>Chapters</b>\n0:00 The Apocalyptic Myth\n2:46 The Factory of Knowledge\n5:33 The First Silent Bleed\n9:09 Caesar's Spark in 48 BC\n12:15 The Century of Decay\n15:22 The Final Shadow",
+ "fact_check": {
+  "changes": [
+   "Scene 5: Corrected description of the Muses to 'goddesses of the arts' as specified in the source text, and clarified that the Mouseion served as an early model for modern university campuses.",
+   "Scene 7: Hedged the shelf inscription with 'Legend says' to reflect the source text's note that this is based on a popular description.",
+   "Scene 9: Replaced vague/unsupported claims about 'mapping trade routes and cataloging constellations' with specific achievements documented in the source text (calculating Earth's size by Eratosthenes, creating book catalogs by Callimachus, and standardizing Homeric texts).",
+   "Scene 1: Hedged Demetrius and Ptolemy I's role in planning the library to reflect historical ambiguity; word count kept within 15% of original.",
+   "Scene 6: Hedged the claim that Callimachus's Pinakes was 'history's very first' catalog to 'often considered history's first comprehensive library catalog' as specified in the source text.",
+   "Scene 7: Fixed the claim that Eratosthenes calculated Earth's 'exact' circumference to 'with remarkable accuracy', as his calculation was within a few hundred kilometers of accuracy.",
+   "Hedged claims regarding total destruction during Caesar's civil war in Scene 13 to accurately reflect that only part of the collection was destroyed, and the Mouseion/Library survived long after 48 BC.",
+   "Refined dramatic claims in Scene 10 and 11 to reflect that scholarship in Alexandria slowed down gradually over centuries rather than instantly stopping completely.",
+   "Corrected image prompt in Scene 9 from 'parchment' to 'papyrus' to maintain historical precision.",
+   "Maintained all scene counts and verified narration word lengths stayed within 15% of originals."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Library of Alexandria",
+   "url": "https://en.wikipedia.org/wiki/Library_of_Alexandria"
+  }
+ ],
+ "warnings": [
+  "AI video skipped: AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input toke"
+ ],
+ "pictures": {
+  "free_ai": 72,
+  "archive": 3
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 462304486,
+  "assets": {
+   "video.mp4": 808171884,
+   "thumbnail.jpg": 808172343
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-5744ea979fb7f5e95480/video.mp4",
+   "thumbnail.jpg": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-5744ea979fb7f5e95480/thumbnail.jpg"
+  }
+ },
+ "message_id": 48
+}

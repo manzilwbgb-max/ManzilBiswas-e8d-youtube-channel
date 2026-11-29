@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:25:48.268413+05:30",
+ "updated": "2026-11-29T17:09:44.035062+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -54,10 +54,63 @@
    "title": "Sharks Are Older Than Trees: Prehistoric Reality",
    "id": "20261129-152430-loop",
    "error": ""
+  },
+  "movie": {
+   "at": "2026-11-29T17:09:44.034023+05:30",
+   "ok": true,
+   "title": "Library of Alexandria: The Real Cause of Its Destruction",
+   "id": "20261129-165240-movie",
+   "error": ""
   }
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261129-165240-movie",
+    "kind": "movie",
+    "title": "Library of Alexandria: The Real Cause of Its Destruction",
+    "topic": "The Library of Alexandria: What Really Destroyed It",
+    "series": "Myth Busters",
+    "format": "investigation",
+    "status": "waiting",
+    "made": "2026-11-29T17:09:28.149929+05:30",
+    "seconds": 1083,
+    "usd": 0.0,
+    "engine": "free AI pictures",
+    "video_id": null,
+    "published": null,
+    "why": "Capitalizes on a famous historical mystery with broad international appeal while debunking a widespread misconception.",
+    "warnings": [
+     "AI video skipped: AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input toke"
+    ],
+    "description": "Was the Library of Alexandria really destroyed in a single catastrophic fire by Julius Caesar? In this investigative documentary, we uncover the true timeline behind the loss of the ancient world's greatest center of knowledge.\n\nFrom the aggressive book-collecting policies of Ptolemy II to the political purges of 145 BC, Roman budget cuts, and street battles in 275 AD, explore how budget cuts, neglect, and political turmoil slowly erased thousands of priceless scrolls over centuries.\n\nChapters\n0:00 The Apocalyptic Myth\n2:46 The Factory of Knowledge\n5:33 The First Silent Bleed\n9:09 Caesar's Spark in 48 BC\n12:15 The Century of Decay\n15:22 The Final Shadow\n\nSources\n- Library of Alexandria: https://en.wikipedia.org/wiki/Library_of_Alexandria\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #documentary #ancienthistory",
+    "tags": [
+     "Library of Alexandria",
+     "what happened to the library of alexandria",
+     "who burned the library of alexandria",
+     "library of alexandria truth",
+     "ancient history documentary",
+     "history with me",
+     "myth busters history",
+     "julius caesar alexandria fire",
+     "ancient egypt history",
+     "ptolemy",
+     "ancient knowledge lost",
+     "history movies youtube",
+     "ancient alexandria",
+     "serapeum destruction 391 ad",
+     "how was the library of alexandria destroyed",
+     "history myths",
+     "history"
+    ],
+    "pinned_comment": "Do you think humanity lost more knowledge to sudden fires or slow societal neglect? Let's discuss in the comments below.",
+    "public": "",
+    "release": 462304486,
+    "assets": {
+     "video.mp4": 808171884,
+     "thumbnail.jpg": 808172343
+    }
+   },
    {
     "id": "20261129-152430-loop",
     "kind": "loop",
@@ -391,16 +444,16 @@
     "date": "2026-11-29"
    },
    {
-    "topic": "The Library of Alexandria: what really destroyed it",
-    "series": "Myth Busters",
-    "source": "plan",
-    "date": "2026-12-02"
-   },
-   {
     "topic": "The Indus Valley Civilization: the lost cities with plumbing before Rome",
     "series": "India's Genius",
     "source": "plan",
     "date": "2026-12-09"
+   },
+   {
+    "topic": "Gobekli Tepe: the temple that rewrote human history",
+    "series": "Dig Discoveries",
+    "source": "plan",
+    "date": "2026-12-13"
    }
   ]
  },
