@@ -1,0 +1,74 @@
+{
+ "id": "20261130-154416-loop",
+ "kind": "loop",
+ "title": "Mount Everest's secret: the ancient ocean at the summit",
+ "description": "Mount Everest's ancient sea floor is a geological marvel. The limestone rocks at twenty-nine thousand feet contain fossils from the Tethys Ocean, which existed millions of years ago before the Indian plate collided with Eurasia. Did you know the mountain is still growing taller every year?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Mount Everest: https://en.wikipedia.org/wiki/Mount_Everest\n- Tethys Ocean: https://en.wikipedia.org/wiki/Tethys_Ocean\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #everest #prehistoric",
+ "tags": [
+  "Mount Everest ancient sea floor",
+  "Everest fossils",
+  "Tethys Ocean",
+  "Sagarmāthā",
+  "Qomolangma",
+  "how was Mount Everest formed",
+  "why are there seashells on Everest",
+  "Himalayas",
+  "8848 meters",
+  "prehistoric giants",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "prehistoric animals",
+  "dinosaurs",
+  "paleontology",
+  "history with me"
+ ],
+ "pinned_comment": "If you found a seashell at 29,000 feet, would you leave it there or take it home as proof?",
+ "series": "Prehistoric Giants",
+ "format": "scale",
+ "topic": "Mount Everest's Ancient Sea Floor",
+ "idea": "l07-everest-seafloor",
+ "idea_source": "plan",
+ "why": "It uses the massive scale of Earth's highest peak to reveal a prehistoric secret that subverts expectations about geography and time.",
+ "made": "2026-11-30T15:46:27.319776+05:30",
+ "duration": 17.55,
+ "status": "waiting",
+ "caption": "🎬 <b>Loop Short ready</b> · 18 s · Prehistoric Giants\n<b>Mount Everest's secret: the ancient ocean at the summit</b>\nHook: “POV: You found seashells on Mount Everest”\nWhy now: It uses the massive scale of Earth's highest peak to reveal a prehistoric secret that subverts expectations about geography and time.\nFact check: high (4 fixes) · source: Mount Everest\nFormat: loop · Shots: 1 free AI picture, 1 archive photo · Voice: gemini\n⚠️ 18 s is long for a loop (aim 5-12 s)\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Changed 'sea shells' to 'marine fossils' in Scene 1 to more accurately reflect the crinoid and brachiopod fragments found in the summit's Qomolangma Limestone.",
+   "Updated Image Prompt 1 to remove 'ammonite' as they are not typically found at the summit; replaced with general marine fossils for historical accuracy.",
+   "Completed the sentence in Scene 2 to identify the 'Tethys Ocean' as specified in the source text.",
+   "Adjusted word counts to stay within the 15% length constraint of the original script."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Mount Everest",
+   "url": "https://en.wikipedia.org/wiki/Mount_Everest"
+  },
+  {
+   "title": "Tethys Ocean",
+   "url": "https://en.wikipedia.org/wiki/Tethys_Ocean"
+  }
+ ],
+ "warnings": [
+  "18 s is long for a loop (aim 5-12 s)"
+ ],
+ "pictures": {
+  "free_ai": 1,
+  "archive": 1
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 463198143,
+  "assets": {
+   "video.mp4": 812167195
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-85684d842ca4dbdd0147/video.mp4"
+  }
+ },
+ "message_id": 52
+}

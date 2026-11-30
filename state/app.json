@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:20:29.089010+05:30",
+ "updated": "2026-11-30T15:46:33.467732+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -38,21 +38,21 @@
   "month": "2026-11",
   "spent": 0,
   "cap": 10.0,
-  "google_video_down": false
+  "google_video_down": true
  },
  "runs": {
   "story": {
-   "at": "2026-11-29T15:21:54.437692+05:30",
+   "at": "2026-11-30T15:43:32.634720+05:30",
    "ok": true,
-   "title": "Rani ki Vav: The Underground Temple Buried for Centuries",
-   "id": "20261129-151617-story",
+   "title": "Roman Gladiators: Why They Rarely Died in the Arena",
+   "id": "20261130-153803-story",
    "error": ""
   },
   "loop": {
-   "at": "2026-11-29T15:25:16.777990+05:30",
+   "at": "2026-11-30T15:46:33.466400+05:30",
    "ok": true,
-   "title": "Sharks Are Older Than Trees: Prehistoric Reality",
-   "id": "20261129-152430-loop",
+   "title": "Mount Everest's secret: the ancient ocean at the summit",
+   "id": "20261130-154416-loop",
    "error": ""
   },
   "movie": {
@@ -65,6 +65,99 @@
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261130-154416-loop",
+    "kind": "loop",
+    "title": "Mount Everest's secret: the ancient ocean at the summit",
+    "topic": "Mount Everest's Ancient Sea Floor",
+    "series": "Prehistoric Giants",
+    "format": "scale",
+    "status": "waiting",
+    "made": "2026-11-30T15:46:27.319776+05:30",
+    "seconds": 18,
+    "usd": 0.0,
+    "engine": "free AI pictures",
+    "video_id": null,
+    "published": null,
+    "why": "It uses the massive scale of Earth's highest peak to reveal a prehistoric secret that subverts expectations about geography and time.",
+    "warnings": [
+     "18 s is long for a loop (aim 5-12 s)"
+    ],
+    "description": "Mount Everest's ancient sea floor is a geological marvel. The limestone rocks at twenty-nine thousand feet contain fossils from the Tethys Ocean, which existed millions of years ago before the Indian plate collided with Eurasia. Did you know the mountain is still growing taller every year?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Mount Everest: https://en.wikipedia.org/wiki/Mount_Everest\n- Tethys Ocean: https://en.wikipedia.org/wiki/Tethys_Ocean\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #everest #prehistoric",
+    "tags": [
+     "Mount Everest ancient sea floor",
+     "Everest fossils",
+     "Tethys Ocean",
+     "Sagarmāthā",
+     "Qomolangma",
+     "how was Mount Everest formed",
+     "why are there seashells on Everest",
+     "Himalayas",
+     "8848 meters",
+     "prehistoric giants",
+     "history",
+     "history facts",
+     "weird history",
+     "history shorts",
+     "prehistoric animals",
+     "dinosaurs",
+     "paleontology",
+     "history with me"
+    ],
+    "pinned_comment": "If you found a seashell at 29,000 feet, would you leave it there or take it home as proof?",
+    "public": "",
+    "release": 463198143,
+    "assets": {
+     "video.mp4": 812167195
+    }
+   },
+   {
+    "id": "20261130-153803-story",
+    "kind": "story",
+    "title": "Roman Gladiators: Why They Rarely Died in the Arena",
+    "topic": "Gladiator: The Myth of the Death Match",
+    "series": "Myth Busters",
+    "format": "trailer",
+    "status": "waiting",
+    "made": "2026-11-30T15:43:26.826224+05:30",
+    "seconds": 36,
+    "usd": 0.0,
+    "engine": "free AI pictures",
+    "video_id": null,
+    "published": null,
+    "why": "Ancient Rome is a high-performing niche for our demographic, and subverting the 'death match' trope provides a perfect cinematic hook.",
+    "warnings": [
+     "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on F",
+     "free AI video is used up for today",
+     "AI video unavailable (AI video is off or unavailable)"
+    ],
+    "description": "The truth about Ancient Roman Gladiators reveals a world of high-stakes business rather than just slaughter. In 80 AD, the Flavian Amphitheatre was a stage for elite athletes whose survival was protected by the Lanistae, the wealthy owners who managed them. Did you know that some gladiators became so famous they endorsed Roman products like modern athletes?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Gladiator: https://en.wikipedia.org/wiki/Gladiator\n- Colosseum: https://en.wikipedia.org/wiki/Colosseum\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #ancientrome #historymyths",
+    "tags": [
+     "gladiators",
+     "ancient rome",
+     "roman gladiator",
+     "colosseum",
+     "how many gladiators died",
+     "roman history",
+     "1st century ad",
+     "flavian amphitheatre",
+     "vespasian",
+     "gladiatorial games",
+     "history",
+     "history facts",
+     "weird history",
+     "history shorts",
+     "history myths",
+     "myths debunked",
+     "history with me"
+    ],
+    "pinned_comment": "If you were a Roman Emperor, would you spare a defeated hero or listen to the crowd? Let us know in the comments!",
+    "public": "",
+    "release": 463194896,
+    "assets": {
+     "video.mp4": 812158011
+    }
+   },
    {
     "id": "20261129-165240-movie",
     "kind": "movie",
@@ -386,12 +479,6 @@
     "date": "2026-11-28"
    },
    {
-    "topic": "POV: You're a gladiator walking into the Colosseum",
-    "series": "Myth Busters",
-    "source": "plan",
-    "date": "2026-11-29"
-   },
-   {
     "topic": "POV: The Black Death reaches your town, 1348",
     "series": "Timeline Twists",
     "source": "plan",
@@ -405,6 +492,12 @@
    },
    {
     "topic": "POV: You're watching Apollo 11 launch, 16 July 1969",
+    "series": "Timeline Twists",
+    "source": "plan",
+    "date": "2026-12-01"
+   },
+   {
+    "topic": "The Great Emu War of 1932",
     "series": "Timeline Twists",
     "source": "plan",
     "date": "2026-12-01"
@@ -430,8 +523,8 @@
     "date": ""
    },
    {
-    "topic": "The top of Mount Everest is made of rock that formed on an ancient sea floor",
-    "series": "Prehistoric Giants",
+    "topic": "The Eiffel Tower grows taller in summer heat",
+    "series": "Timeline Twists",
     "source": "plan",
     "date": ""
    }

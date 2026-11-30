@@ -1,0 +1,77 @@
+{
+ "id": "20261130-153803-story",
+ "kind": "story",
+ "title": "Roman Gladiators: Why They Rarely Died in the Arena",
+ "description": "The truth about Ancient Roman Gladiators reveals a world of high-stakes business rather than just slaughter. In 80 AD, the Flavian Amphitheatre was a stage for elite athletes whose survival was protected by the Lanistae, the wealthy owners who managed them. Did you know that some gladiators became so famous they endorsed Roman products like modern athletes?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Gladiator: https://en.wikipedia.org/wiki/Gladiator\n- Colosseum: https://en.wikipedia.org/wiki/Colosseum\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #ancientrome #historymyths",
+ "tags": [
+  "gladiators",
+  "ancient rome",
+  "roman gladiator",
+  "colosseum",
+  "how many gladiators died",
+  "roman history",
+  "1st century ad",
+  "flavian amphitheatre",
+  "vespasian",
+  "gladiatorial games",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "history myths",
+  "myths debunked",
+  "history with me"
+ ],
+ "pinned_comment": "If you were a Roman Emperor, would you spare a defeated hero or listen to the crowd? Let us know in the comments!",
+ "series": "Myth Busters",
+ "format": "trailer",
+ "topic": "Gladiator: The Myth of the Death Match",
+ "idea": "p03-gladiator-pov",
+ "idea_source": "plan",
+ "why": "Ancient Rome is a high-performing niche for our demographic, and subverting the 'death match' trope provides a perfect cinematic hook.",
+ "made": "2026-11-30T15:43:26.826224+05:30",
+ "duration": 35.75,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 36 s · Myth Busters\n<b>Roman Gladiators: Why They Rarely Died in the Arena</b>\nHook: “POV: You survived the Colosseum, 80 AD”\nWhy now: Ancient Rome is a high-performing niche for our demographic, and subverting the 'death match' trope provides a perfect cinematic hook.\nFact check: high (5 fixes) · source: Gladiator\nFormat: trailer · Shots: 5 free AI picture, 1 free AI video · Voice: gemini\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video is off or unavailable)\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Softened 'Hollywood lied' to 'Hollywood often gets it wrong' for historical objectivity.",
+   "Hedged the 'sacrificial lambs' claim to acknowledge their status as both slaves and stars.",
+   "Changed 'Owners' to 'Lanistas' to use the specific historical term for gladiator managers.",
+   "Hedged the 'best medical care' and 'nine out of ten' claims to reflect historical estimation rather than absolute certainty.",
+   "Updated Scene 4 image prompt to specify the 'Lanista' to match the narration change."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Gladiator",
+   "url": "https://en.wikipedia.org/wiki/Gladiator"
+  },
+  {
+   "title": "Colosseum",
+   "url": "https://en.wikipedia.org/wiki/Colosseum"
+  }
+ ],
+ "warnings": [
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)",
+  "free AI video is used up for today",
+  "AI video unavailable (AI video is off or unavailable)",
+  "5 shot(s) used pictures with camera moves (no AI video left for them)"
+ ],
+ "pictures": {
+  "free_ai": 5,
+  "free_video": 1
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 463194896,
+  "assets": {
+   "video.mp4": 812158011
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-d04f26f47efc9ad5f3bc/video.mp4"
+  }
+ },
+ "message_id": 50
+}
