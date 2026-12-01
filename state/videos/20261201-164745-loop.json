@@ -1,0 +1,73 @@
+{
+ "id": "20261201-164745-loop",
+ "kind": "loop",
+ "title": "Cleopatra lived closer to the Moon landing than the Pyramids",
+ "description": "Cleopatra lived closer to the 1969 Moon landing than the construction of the Great Pyramid. Born in 69 BC, the last Pharaoh of Egypt was actually a Macedonian Greek who was the first of her line to learn the Egyptian language. Does this change how you view the timeline of ancient history?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Cleopatra: https://en.wikipedia.org/wiki/Cleopatra\n- Great Pyramid of Giza: https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #cleopatra #historyfacts",
+ "tags": [
+  "Cleopatra",
+  "Cleopatra VII",
+  "Great Pyramid of Giza",
+  "Moon landing 1969",
+  "what year were the pyramids built",
+  "how old is cleopatra",
+  "Cleopatra timeline",
+  "ancient Egypt facts",
+  "Ptolemaic Kingdom",
+  "Giza pyramids",
+  "30 BC",
+  "2600 BC",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "history stories",
+  "history with me"
+ ],
+ "pinned_comment": "Which historical gap shocks you the most?",
+ "series": "Timeline Twists",
+ "format": "time-gap",
+ "topic": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid",
+ "idea": "l01-cleopatra-moon",
+ "idea_source": "plan",
+ "why": "This chronological shocker recontextualizes Egyptian history and provides a perfect 'time-gap' format to vary our recent output.",
+ "made": "2026-12-01T16:51:23.865407+05:30",
+ "duration": 19.85,
+ "status": "waiting",
+ "caption": "🎬 <b>Loop Short ready</b> · 20 s · Timeline Twists\n<b>Cleopatra lived closer to the Moon landing than the Pyramids</b>\nHook: “Cleopatra lived closer to the Moon landing”\nWhy now: This chronological shocker recontextualizes Egyptian history and provides a perfect 'time-gap' format to vary our recent output.\nFact check: high (3 fixes) · source: Cleopatra\nFormat: loop · Shots: 1 archive photo · Voice: gemini\n⚠️ shot 1 reused a neighbouring shot\n⚠️ 20 s is long for a loop (aim 5-12 s)\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Clarified that Cleopatra was herself a pharaoh, as the original script contrasted her against the 'age of the pharaohs' which she was part of.",
+   "Adjusted the image prompt for Scene 1 because the Great Pyramid is not visible from Alexandria (her capital); moved the setting to the Giza plateau for historical/geographical accuracy.",
+   "Maintained the mathematical claim as it is correct: ~2,570 years between the Pyramid and Cleopatra vs ~1,999 years between Cleopatra and the Moon landing."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Cleopatra",
+   "url": "https://en.wikipedia.org/wiki/Cleopatra"
+  },
+  {
+   "title": "Great Pyramid of Giza",
+   "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+  }
+ ],
+ "warnings": [
+  "shot 1 reused a neighbouring shot",
+  "20 s is long for a loop (aim 5-12 s)"
+ ],
+ "pictures": {
+  "archive": 1
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 464665965,
+  "assets": {
+   "video.mp4": 817097704
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-641fd4e7e568470b780e/video.mp4"
+  }
+ },
+ "message_id": 56
+}

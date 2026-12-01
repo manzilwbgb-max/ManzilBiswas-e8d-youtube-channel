@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:14:33.387366+05:30",
+ "updated": "2026-12-01T16:51:29.633023+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -38,21 +38,21 @@
   "month": "2026-12",
   "spent": 0,
   "cap": 10.0,
-  "google_video_down": false
+  "google_video_down": true
  },
  "runs": {
   "story": {
-   "at": "2026-11-30T15:43:32.634720+05:30",
+   "at": "2026-12-01T16:47:20.911660+05:30",
    "ok": true,
-   "title": "Roman Gladiators: Why They Rarely Died in the Arena",
-   "id": "20261130-153803-story",
+   "title": "Terracotta Army 1974: The Well That Found an Empire",
+   "id": "20261201-164124-story",
    "error": ""
   },
   "loop": {
-   "at": "2026-11-30T15:46:33.466400+05:30",
+   "at": "2026-12-01T16:51:29.631763+05:30",
    "ok": true,
-   "title": "Mount Everest's secret: the ancient ocean at the summit",
-   "id": "20261130-154416-loop",
+   "title": "Cleopatra lived closer to the Moon landing than the Pyramids",
+   "id": "20261201-164745-loop",
    "error": ""
   },
   "movie": {
@@ -65,6 +65,100 @@
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261201-164745-loop",
+    "kind": "loop",
+    "title": "Cleopatra lived closer to the Moon landing than the Pyramids",
+    "topic": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid",
+    "series": "Timeline Twists",
+    "format": "time-gap",
+    "status": "waiting",
+    "made": "2026-12-01T16:51:23.865407+05:30",
+    "seconds": 20,
+    "usd": 0.0,
+    "engine": "archive photos",
+    "video_id": null,
+    "published": null,
+    "why": "This chronological shocker recontextualizes Egyptian history and provides a perfect 'time-gap' format to vary our recent output.",
+    "warnings": [
+     "shot 1 reused a neighbouring shot",
+     "20 s is long for a loop (aim 5-12 s)"
+    ],
+    "description": "Cleopatra lived closer to the 1969 Moon landing than the construction of the Great Pyramid. Born in 69 BC, the last Pharaoh of Egypt was actually a Macedonian Greek who was the first of her line to learn the Egyptian language. Does this change how you view the timeline of ancient history?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Cleopatra: https://en.wikipedia.org/wiki/Cleopatra\n- Great Pyramid of Giza: https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #cleopatra #historyfacts",
+    "tags": [
+     "Cleopatra",
+     "Cleopatra VII",
+     "Great Pyramid of Giza",
+     "Moon landing 1969",
+     "what year were the pyramids built",
+     "how old is cleopatra",
+     "Cleopatra timeline",
+     "ancient Egypt facts",
+     "Ptolemaic Kingdom",
+     "Giza pyramids",
+     "30 BC",
+     "2600 BC",
+     "history",
+     "history facts",
+     "weird history",
+     "history shorts",
+     "history stories",
+     "history with me"
+    ],
+    "pinned_comment": "Which historical gap shocks you the most?",
+    "public": "",
+    "release": 464665965,
+    "assets": {
+     "video.mp4": 817097704
+    }
+   },
+   {
+    "id": "20261201-164124-story",
+    "kind": "story",
+    "title": "Terracotta Army 1974: The Well That Found an Empire",
+    "topic": "The Terracotta Army was found by farmers digging a well",
+    "series": "Dig Discoveries",
+    "format": "pov",
+    "status": "waiting",
+    "made": "2026-12-01T16:47:14.045325+05:30",
+    "seconds": 27,
+    "usd": 0.0,
+    "engine": "free AI video",
+    "video_id": null,
+    "published": null,
+    "why": "This story offers a cinematic 'discovery' moment that bridges the gap between ordinary life and epic ancient history, diversifying our series lineup.",
+    "warnings": [
+     "free AI video is used up for today",
+     "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on F",
+     "shot 3 reused a neighbouring shot"
+    ],
+    "description": "The true story of the Terracotta Army discovery. In 1974, farmer Yang Zhifa and his neighbors were digging a well near Xi’an during a drought when they stumbled upon the massive funerary complex of China's first emperor. This buried army includes 8,000 soldiers, 130 chariots, and even acrobats designed to serve Qin Shi Huang in the afterlife. If you found a buried empire in your backyard, would you tell the world?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Terracotta Army: https://en.wikipedia.org/wiki/Terracotta_Army\n- Qin Shi Huang: https://en.wikipedia.org/wiki/Qin_Shi_Huang\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #terracottaarmy #archaeology",
+    "tags": [
+     "Terracotta Army",
+     "Terracotta Warriors",
+     "Qin Shi Huang tomb",
+     "who found the terracotta army",
+     "how was the terracotta army discovered",
+     "Yang Zhifa",
+     "Xi'an China",
+     "1974 archaeology",
+     "210 BCE",
+     "history",
+     "history facts",
+     "weird history",
+     "history shorts",
+     "archaeology",
+     "ancient history",
+     "ancient discoveries",
+     "history with me"
+    ],
+    "pinned_comment": "Would you have kept digging, or would you have been too afraid of disturbing the Emperor?",
+    "public": "",
+    "release": 464661460,
+    "assets": {
+     "video.mp4": 817082109
+    }
+   },
    {
     "id": "20261130-154416-loop",
     "kind": "loop",
@@ -485,12 +579,6 @@
     "date": "2026-11-30"
    },
    {
-    "topic": "The Terracotta Army was found by farmers digging a well",
-    "series": "Dig Discoveries",
-    "source": "plan",
-    "date": "2026-11-30"
-   },
-   {
     "topic": "POV: You're watching Apollo 11 launch, 16 July 1969",
     "series": "Timeline Twists",
     "source": "plan",
@@ -501,15 +589,15 @@
     "series": "Timeline Twists",
     "source": "plan",
     "date": "2026-12-01"
+   },
+   {
+    "topic": "Megalodon, the biggest shark that ever lived",
+    "series": "Prehistoric Giants",
+    "source": "plan",
+    "date": "2026-12-03"
    }
   ],
   "loop": [
-   {
-    "topic": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid",
-    "series": "Timeline Twists",
-    "source": "plan",
-    "date": ""
-   },
    {
     "topic": "Oxford University is older than the Aztec capital Tenochtitlan",
     "series": "Timeline Twists",
@@ -524,6 +612,12 @@
    },
    {
     "topic": "The Eiffel Tower grows taller in summer heat",
+    "series": "Timeline Twists",
+    "source": "plan",
+    "date": ""
+   },
+   {
+    "topic": "The Roman Empire (in its eastern half) still existed when the printing press was invented",
     "series": "Timeline Twists",
     "source": "plan",
     "date": ""

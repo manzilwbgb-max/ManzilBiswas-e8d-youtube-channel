@@ -1,0 +1,74 @@
+{
+ "id": "20261201-164124-story",
+ "kind": "story",
+ "title": "Terracotta Army 1974: The Well That Found an Empire",
+ "description": "The true story of the Terracotta Army discovery. In 1974, farmer Yang Zhifa and his neighbors were digging a well near Xi’an during a drought when they stumbled upon the massive funerary complex of China's first emperor. This buried army includes 8,000 soldiers, 130 chariots, and even acrobats designed to serve Qin Shi Huang in the afterlife. If you found a buried empire in your backyard, would you tell the world?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Terracotta Army: https://en.wikipedia.org/wiki/Terracotta_Army\n- Qin Shi Huang: https://en.wikipedia.org/wiki/Qin_Shi_Huang\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #terracottaarmy #archaeology",
+ "tags": [
+  "Terracotta Army",
+  "Terracotta Warriors",
+  "Qin Shi Huang tomb",
+  "who found the terracotta army",
+  "how was the terracotta army discovered",
+  "Yang Zhifa",
+  "Xi'an China",
+  "1974 archaeology",
+  "210 BCE",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "archaeology",
+  "ancient history",
+  "ancient discoveries",
+  "history with me"
+ ],
+ "pinned_comment": "Would you have kept digging, or would you have been too afraid of disturbing the Emperor?",
+ "series": "Dig Discoveries",
+ "format": "pov",
+ "topic": "The Terracotta Army was found by farmers digging a well",
+ "idea": "s04-terracotta-army",
+ "idea_source": "plan",
+ "why": "This story offers a cinematic 'discovery' moment that bridges the gap between ordinary life and epic ancient history, diversifying our series lineup.",
+ "made": "2026-12-01T16:47:14.045325+05:30",
+ "duration": 27.3,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 27 s · Dig Discoveries\n<b>Terracotta Army 1974: The Well That Found an Empire</b>\nHook: “POV: You're a Chinese farmer in 1974”\nWhy now: This story offers a cinematic 'discovery' moment that bridges the gap between ordinary life and epic ancient history, diversifying our series lineup.\nFact check: high (4 fixes) · source: Terracotta Army\nFormat: pov · Shots: 2 free AI video · Voice: gemini\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)\n⚠️ shot 3 reused a neighbouring shot\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Changed 'clay head' to 'terracotta fragment' in Scene 1 to align with the source text's mention of 'pieces' and 'fragments' being the initial discovery.",
+   "Updated 'eight thousand' to 'over eight thousand' in Scene 3 to match the source text's estimate of 'more than 8,000' soldiers.",
+   "Corrected 'didn't find a well' to 'didn't find water' in Scene 3, as the farmers were actively digging a well but failed to reach water, finding the necropolis instead.",
+   "Maintained the mention of the 1974 drought as it is well-established historical context for the well-digging, though not explicitly in the provided source snippet."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Terracotta Army",
+   "url": "https://en.wikipedia.org/wiki/Terracotta_Army"
+  },
+  {
+   "title": "Qin Shi Huang",
+   "url": "https://en.wikipedia.org/wiki/Qin_Shi_Huang"
+  }
+ ],
+ "warnings": [
+  "free AI video is used up for today",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)",
+  "shot 3 reused a neighbouring shot"
+ ],
+ "pictures": {
+  "free_video": 2
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 464661460,
+  "assets": {
+   "video.mp4": 817082109
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-dae2db355a164e0ed837/video.mp4"
+  }
+ },
+ "message_id": 54
+}
