@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:30:04.174091+05:30",
+ "updated": "2026-12-02T01:30:58.603467+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -561,6 +561,12 @@
  "ideas": {
   "story": [
    {
+    "topic": "Napoleon crowned himself emperor (2 December 1804)",
+    "series": "Timeline Twists",
+    "source": "plan",
+    "date": "2026-12-02"
+   },
+   {
     "topic": "POV: You're a baby Tyrannosaurus, 67 million years ago",
     "series": "Prehistoric Giants",
     "source": "plan",
@@ -589,12 +595,6 @@
     "series": "Timeline Twists",
     "source": "plan",
     "date": "2026-12-01"
-   },
-   {
-    "topic": "Megalodon, the biggest shark that ever lived",
-    "series": "Prehistoric Giants",
-    "source": "plan",
-    "date": "2026-12-03"
    }
   ],
   "loop": [
