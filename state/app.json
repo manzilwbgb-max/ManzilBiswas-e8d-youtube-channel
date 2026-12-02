@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:08:50.965775+05:30",
+ "updated": "2026-12-02T16:54:40.530238+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -38,21 +38,21 @@
   "month": "2026-12",
   "spent": 0,
   "cap": 10.0,
-  "google_video_down": false
+  "google_video_down": true
  },
  "runs": {
   "story": {
-   "at": "2026-12-01T16:47:20.911660+05:30",
+   "at": "2026-12-02T16:50:42.934500+05:30",
    "ok": true,
-   "title": "Terracotta Army 1974: The Well That Found an Empire",
-   "id": "20261201-164124-story",
+   "title": "Napoleon's Coronation: The Truth Behind the Crown Snatch",
+   "id": "20261202-164458-story",
    "error": ""
   },
   "loop": {
-   "at": "2026-12-01T16:51:29.631763+05:30",
+   "at": "2026-12-02T16:54:40.528634+05:30",
    "ok": true,
-   "title": "Cleopatra lived closer to the Moon landing than the Pyramids",
-   "id": "20261201-164745-loop",
+   "title": "Oxford University Is Older Than the Aztec Empire",
+   "id": "20261202-165312-loop",
    "error": ""
   },
   "movie": {
@@ -65,6 +65,97 @@
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261202-165312-loop",
+    "kind": "loop",
+    "title": "Oxford University Is Older Than the Aztec Empire",
+    "topic": "Oxford University and the Aztec Empire",
+    "series": "Timeline Twists",
+    "format": "time-gap",
+    "status": "waiting",
+    "made": "2026-12-02T16:54:35.519014+05:30",
+    "seconds": 16,
+    "usd": 0.0,
+    "engine": "free AI pictures",
+    "video_id": null,
+    "published": null,
+    "why": "This juxtaposition shatters the common misconception that the Aztec Empire was 'ancient' compared to European institutions.",
+    "warnings": [
+     "shot 2 reused a neighbouring shot",
+     "16 s is long for a loop (aim 5-12 s)"
+    ],
+    "description": "Is Oxford University older than the Aztec Empire? Teaching at Oxford existed as early as 1096 in England, while the Aztec capital of Tenochtitlan was founded on Lake Texcoco around 1325. By the time King Henry III granted Oxford a royal charter in 1248, the Mexica people had not yet constructed their floating city. Which ancient timeline surprise blew your mind the most?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- University of Oxford: https://en.wikipedia.org/wiki/University_of_Oxford\n- Tenochtitlan: https://en.wikipedia.org/wiki/Tenochtitlan\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #timelinetwists #historyfacts",
+    "tags": [
+     "oxford university older than aztec empire",
+     "oxford university history",
+     "aztec empire founding",
+     "is oxford older than the aztecs",
+     "when was oxford university founded",
+     "when was tenochtitlan founded",
+     "what is older oxford or aztecs",
+     "tenochtitlan",
+     "lake texcoco",
+     "1096",
+     "1325",
+     "history",
+     "history facts",
+     "timeline twists",
+     "history shorts",
+     "history stories",
+     "history with me"
+    ],
+    "pinned_comment": "Did you assume the Aztec Empire was much older than a medieval English university?",
+    "public": "",
+    "release": 466201274,
+    "assets": {
+     "video.mp4": 821927201
+    }
+   },
+   {
+    "id": "20261202-164458-story",
+    "kind": "story",
+    "title": "Napoleon's Coronation: The Truth Behind the Crown Snatch",
+    "topic": "Napoleon crowned himself emperor (2 December 1804)",
+    "series": "Timeline Twists",
+    "format": "trailer",
+    "status": "waiting",
+    "made": "2026-12-02T16:50:36.311876+05:30",
+    "seconds": 34,
+    "usd": 0.0,
+    "engine": "free AI video",
+    "video_id": null,
+    "published": null,
+    "why": "Flips history's most famous coronation myth with high-stakes cinematic visuals and advertiser-friendly political drama.",
+    "warnings": [
+     "free AI video is used up for today",
+     "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tie",
+     "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on F"
+    ],
+    "description": "Napoleon's Coronation in 1804 was a masterclass in political stagecraft. The ceremony took place at Notre-Dame de Paris on December 2, where the Emperor introduced a new rite that combined Roman tradition with the French Revolution. Do you think Napoleon was right to keep the Church at a distance?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Coronation of Napoleon: https://en.wikipedia.org/wiki/Coronation_of_Napoleon\n- Napoleon: https://en.wikipedia.org/wiki/Napoleon\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #napoleon #historyfacts",
+    "tags": [
+     "Napoleon's Coronation",
+     "Napoleon Bonaparte",
+     "Emperor Napoleon",
+     "Coronation of 1804",
+     "did Napoleon crown himself",
+     "Napoleon Pope Pius VII",
+     "Notre-Dame Paris 1804",
+     "French history",
+     "Napoleonic Wars",
+     "history",
+     "history facts",
+     "weird history",
+     "history shorts",
+     "history stories",
+     "history with me"
+    ],
+    "pinned_comment": "If you had total power, would you crown yourself or let someone else do it?",
+    "public": "",
+    "release": 466197024,
+    "assets": {
+     "video.mp4": 821913612
+    }
+   },
    {
     "id": "20261201-164745-loop",
     "kind": "loop",
@@ -561,12 +652,6 @@
  "ideas": {
   "story": [
    {
-    "topic": "Napoleon crowned himself emperor (2 December 1804)",
-    "series": "Timeline Twists",
-    "source": "plan",
-    "date": "2026-12-02"
-   },
-   {
     "topic": "POV: You're a baby Tyrannosaurus, 67 million years ago",
     "series": "Prehistoric Giants",
     "source": "plan",
@@ -595,15 +680,15 @@
     "series": "Timeline Twists",
     "source": "plan",
     "date": "2026-12-01"
+   },
+   {
+    "topic": "Megalodon, the biggest shark that ever lived",
+    "series": "Prehistoric Giants",
+    "source": "plan",
+    "date": "2026-12-03"
    }
   ],
   "loop": [
-   {
-    "topic": "Oxford University is older than the Aztec capital Tenochtitlan",
-    "series": "Timeline Twists",
-    "source": "plan",
-    "date": ""
-   },
    {
     "topic": "You cannot see the Great Wall of China from space with the naked eye",
     "series": "Myth Busters",
@@ -619,6 +704,12 @@
    {
     "topic": "The Roman Empire (in its eastern half) still existed when the printing press was invented",
     "series": "Timeline Twists",
+    "source": "plan",
+    "date": ""
+   },
+   {
+    "topic": "Indus Valley cities had covered drains and private bathrooms 4,500 years ago",
+    "series": "India's Genius",
     "source": "plan",
     "date": ""
    }

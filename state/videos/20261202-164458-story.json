@@ -1,0 +1,74 @@
+{
+ "id": "20261202-164458-story",
+ "kind": "story",
+ "title": "Napoleon's Coronation: The Truth Behind the Crown Snatch",
+ "description": "Napoleon's Coronation in 1804 was a masterclass in political stagecraft. The ceremony took place at Notre-Dame de Paris on December 2, where the Emperor introduced a new rite that combined Roman tradition with the French Revolution. Do you think Napoleon was right to keep the Church at a distance?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Coronation of Napoleon: https://en.wikipedia.org/wiki/Coronation_of_Napoleon\n- Napoleon: https://en.wikipedia.org/wiki/Napoleon\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #napoleon #historyfacts",
+ "tags": [
+  "Napoleon's Coronation",
+  "Napoleon Bonaparte",
+  "Emperor Napoleon",
+  "Coronation of 1804",
+  "did Napoleon crown himself",
+  "Napoleon Pope Pius VII",
+  "Notre-Dame Paris 1804",
+  "French history",
+  "Napoleonic Wars",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "history stories",
+  "history with me"
+ ],
+ "pinned_comment": "If you had total power, would you crown yourself or let someone else do it?",
+ "series": "Timeline Twists",
+ "format": "trailer",
+ "topic": "Napoleon crowned himself emperor (2 December 1804)",
+ "idea": "s06-napoleon-crown",
+ "idea_source": "plan",
+ "why": "Flips history's most famous coronation myth with high-stakes cinematic visuals and advertiser-friendly political drama.",
+ "made": "2026-12-02T16:50:36.311876+05:30",
+ "duration": 33.98,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 34 s · Timeline Twists\n<b>Napoleon's Coronation: The Truth Behind the Crown Snatch</b>\nHook: “POV: You're at Napoleon's Coronation, 1804”\nWhy now: Flips history's most famous coronation myth with high-stakes cinematic visuals and advertiser-friendly political drama.\nFact check: high (4 fixes) · source: Coronation of Napoleon\nFormat: trailer · Shots: 3 free AI video, 3 free AI picture · Voice: gemini\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Hedged the claim that history calls it defiance by using 'Legend calls it', as the source notes it was a masterminded piece of propaganda.",
+   "Corrected the timeline in Scene 4 to reflect that negotiations for the specific French elements happened after the Pope's arrival in Paris.",
+   "Clarified in Scene 5 that the rite was specifically designed to allow Napoleon to crown himself and remain seated.",
+   "Replaced 'most expensive PR stunt' with 'staged display of imperial legitimacy' to align with the source text's focus on establishing a new dynasty."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Coronation of Napoleon",
+   "url": "https://en.wikipedia.org/wiki/Coronation_of_Napoleon"
+  },
+  {
+   "title": "Napoleon",
+   "url": "https://en.wikipedia.org/wiki/Napoleon"
+  }
+ ],
+ "warnings": [
+  "free AI video is used up for today",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)",
+  "3 shot(s) used pictures with camera moves (no AI video left for them)"
+ ],
+ "pictures": {
+  "free_video": 3,
+  "free_ai": 3
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 466197024,
+  "assets": {
+   "video.mp4": 821913612
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-8ca429b716e4130a4e5d/video.mp4"
+  }
+ },
+ "message_id": 58
+}
