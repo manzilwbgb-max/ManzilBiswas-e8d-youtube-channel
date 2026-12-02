@@ -1,0 +1,127 @@
+{
+ "id": "20261202-183504-movie",
+ "kind": "movie",
+ "title": "Indus Valley Civilization: The Empire That Disappeared Without a Trace",
+ "description": "Discover the incredible true story of the Indus Valley Civilization, the Bronze Age masters of urban planning. Five thousand years ago, while much of the world lived in simple huts, the people of Mohenjo-daro and Harappa were building multi-story brick houses with private baths and a sophisticated city-wide sewage system.\n\nThis documentary explores the rise of this mysterious empire, their advanced engineering, and the chilling theories behind their sudden disappearance. From the discovery of the 'Mound of the Dead' to the undeciphered script that keeps their secrets locked away, we dive deep into the heart of ancient India's greatest mystery.\n\nChapters\n0:00 The Mound of Death\n2:23 The First Grid\n5:22 Secrets of the Water\n8:23 The Silent Empire\n11:19 The Great Drying\n13:55 The Vanishing\n\nSources\n- Indus Valley Civilisation: https://en.wikipedia.org/wiki/Indus_Valley_Civilisation\n- Mohenjo-daro: https://en.wikipedia.org/wiki/Mohenjo-daro\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #documentary #indusvalley",
+ "tags": [
+  "Indus Valley Civilization",
+  "Mohenjo-daro",
+  "Harappa",
+  "Ancient India",
+  "History of India",
+  "Ancient Engineering",
+  "Lost Civilizations",
+  "Archaeology",
+  "Bronze Age",
+  "R.D. Banerji",
+  "John Marshall",
+  "Great Bath",
+  "Ancient Plumbing",
+  "Indian History documentary",
+  "Dholavira",
+  "Lothal",
+  "Indus Script",
+  "Civilization Collapse",
+  "Ancient Mysteries",
+  "indian history",
+  "india history facts",
+  "history",
+  "history with me"
+ ],
+ "pinned_comment": "If you could go back 4,500 years, would you rather live in the Indus Valley with plumbing and grid cities, or in Ancient Egypt with the pyramids? Tell us why in the comments!",
+ "series": "India's Genius",
+ "format": "rise and fall",
+ "topic": "The Indus Valley Civilization: the lost cities with plumbing before Rome",
+ "idea": "m04-indus-valley",
+ "idea_source": "plan",
+ "why": "It combines advanced ancient technology with an unsolved mystery, appealing to both the core Indian demographic and global history fans.",
+ "made": "2026-12-02T19:10:12.912351+05:30",
+ "duration": 1040.93,
+ "status": "waiting",
+ "caption": "🎬 <b>History movie ready</b> · 17.3 min · India's Genius\n<b>Indus Valley Civilization: The Empire That Disappeared Without a Trace</b>\nHook: “Over four thousand years ago, a civilization built advanced drainage systems long before the rise of Rome.”\nWhy now: It combines advanced ancient technology with an unsolved mystery, appealing to both the core Indian demographic and global history fans.\nFact check: high (10 fixes) · source: Indus Valley Civilisation\nFormat: rise and fall · Shots: 10 archive photo, 28 free AI picture · Voice: gemini\n⚠️ scene 1 reused a neighbouring picture\n⚠️ scene 2 reused a neighbouring picture\n⚠️ scene 4 reused a neighbouring picture\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.\n\n<b>Chapters</b>\n0:00 The Mound of Death\n2:23 The First Grid\n5:22 Secrets of the Water\n8:23 The Silent Empire\n11:19 The Great Drying\n13:55 The Vanishing",
+ "fact_check": {
+  "changes": [
+   "Changed 'Five thousand years ago' to 'Over four thousand years ago' to accurately reflect the Mature Harappan period (c. 2600 BCE).",
+   "Changed 'empire' to 'civilization' as there is no evidence of an imperial structure.",
+   "Hedged 'without a single recorded war' to 'little evidence of war' because the script is undeciphered and absence of evidence is not evidence of absence.",
+   "Adjusted R.D. Banerji's discovery date to 'early nineteen-twenties' to align with his 1919-1920 visits and 1922-1923 reports.",
+   "Corrected the stupa date to 'second to fifth century C-E' per the source text (150-500 CE).",
+   "Hedged 'without kings' to 'without clear evidence of kings' as the political structure remains a subject of scholarly debate.",
+   "Corrected 'one million square miles' to 'one million square kilometers' as the former is roughly 2.5x the actual size of the civilization.",
+   "Updated 'five thousand years ago' to 'over four thousand years ago' to accurately reflect the Mature Harappan period (c. 2600–1900 BCE).",
+   "Changed 'empire' to 'civilization' in several places as there is no evidence of an imperial structure or single ruling dynasty.",
+   "Hedged the claim about the lack of an army, as the source notes the functioning of administrative centers remains unclear."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Indus Valley Civilisation",
+   "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+  },
+  {
+   "title": "Mohenjo-daro",
+   "url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+  }
+ ],
+ "warnings": [
+  "scene 1 reused a neighbouring picture",
+  "scene 2 reused a neighbouring picture",
+  "scene 4 reused a neighbouring picture",
+  "scene 5 reused a neighbouring picture",
+  "scene 7 reused a neighbouring picture",
+  "scene 9 reused a neighbouring picture",
+  "scene 10 reused a neighbouring picture",
+  "scene 11 reused a neighbouring picture",
+  "scene 12 reused a neighbouring picture",
+  "scene 13 reused a neighbouring picture",
+  "scene 15 reused a neighbouring picture",
+  "scene 17 reused a neighbouring picture",
+  "scene 18 reused a neighbouring picture",
+  "scene 19 reused a neighbouring picture",
+  "scene 20 reused a neighbouring picture",
+  "scene 22 reused a neighbouring picture",
+  "scene 23 reused a neighbouring picture",
+  "scene 24 reused a neighbouring picture",
+  "scene 25 reused a neighbouring picture",
+  "scene 26 reused a neighbouring picture",
+  "scene 27 reused a neighbouring picture",
+  "scene 28 reused a neighbouring picture",
+  "scene 29 reused a neighbouring picture",
+  "scene 30 reused a neighbouring picture",
+  "scene 31 reused a neighbouring picture",
+  "scene 32 reused a neighbouring picture",
+  "scene 33 reused a neighbouring picture",
+  "scene 34 reused a neighbouring picture",
+  "scene 35 reused a neighbouring picture",
+  "scene 36 reused a neighbouring picture",
+  "scene 37 reused a neighbouring picture",
+  "scene 38 reused a neighbouring picture",
+  "scene 39 reused a neighbouring picture",
+  "scene 43 reused a neighbouring picture",
+  "scene 58 reused a neighbouring picture",
+  "scene 59 reused a neighbouring picture",
+  "scene 60 reused a neighbouring picture",
+  "scene 62 reused a neighbouring picture",
+  "scene 64 reused a neighbouring picture",
+  "scene 65 reused a neighbouring picture",
+  "AI video skipped: AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input toke"
+ ],
+ "pictures": {
+  "archive": 10,
+  "free_ai": 28
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 466363245,
+  "assets": {
+   "video.mp4": 822420965,
+   "thumbnail.jpg": 822422394
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-e402179853ada679a384/video.mp4",
+   "thumbnail.jpg": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-e402179853ada679a384/thumbnail.jpg"
+  }
+ },
+ "message_id": 63
+}

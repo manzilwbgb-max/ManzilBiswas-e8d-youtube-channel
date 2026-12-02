@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:44:58.564494+05:30",
+ "updated": "2026-12-02T19:10:38.663882+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -56,15 +56,69 @@
    "error": ""
   },
   "movie": {
-   "at": "2026-11-29T17:09:44.034023+05:30",
+   "at": "2026-12-02T19:10:38.662285+05:30",
    "ok": true,
-   "title": "Library of Alexandria: The Real Cause of Its Destruction",
-   "id": "20261129-165240-movie",
+   "title": "Indus Valley Civilization: The Empire That Disappeared Without a Trace",
+   "id": "20261202-183504-movie",
    "error": ""
   }
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261202-183504-movie",
+    "kind": "movie",
+    "title": "Indus Valley Civilization: The Empire That Disappeared Without a Trace",
+    "topic": "The Indus Valley Civilization: the lost cities with plumbing before Rome",
+    "series": "India's Genius",
+    "format": "rise and fall",
+    "status": "waiting",
+    "made": "2026-12-02T19:10:12.912351+05:30",
+    "seconds": 1041,
+    "usd": 0.0,
+    "engine": "free AI pictures",
+    "video_id": null,
+    "published": null,
+    "why": "It combines advanced ancient technology with an unsolved mystery, appealing to both the core Indian demographic and global history fans.",
+    "warnings": [
+     "scene 1 reused a neighbouring picture",
+     "scene 2 reused a neighbouring picture",
+     "scene 4 reused a neighbouring picture"
+    ],
+    "description": "Discover the incredible true story of the Indus Valley Civilization, the Bronze Age masters of urban planning. Five thousand years ago, while much of the world lived in simple huts, the people of Mohenjo-daro and Harappa were building multi-story brick houses with private baths and a sophisticated city-wide sewage system.\n\nThis documentary explores the rise of this mysterious empire, their advanced engineering, and the chilling theories behind their sudden disappearance. From the discovery of the 'Mound of the Dead' to the undeciphered script that keeps their secrets locked away, we dive deep into the heart of ancient India's greatest mystery.\n\nChapters\n0:00 The Mound of Death\n2:23 The First Grid\n5:22 Secrets of the Water\n8:23 The Silent Empire\n11:19 The Great Drying\n13:55 The Vanishing\n\nSources\n- Indus Valley Civilisation: https://en.wikipedia.org/wiki/Indus_Valley_Civilisation\n- Mohenjo-daro: https://en.wikipedia.org/wiki/Mohenjo-daro\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #documentary #indusvalley",
+    "tags": [
+     "Indus Valley Civilization",
+     "Mohenjo-daro",
+     "Harappa",
+     "Ancient India",
+     "History of India",
+     "Ancient Engineering",
+     "Lost Civilizations",
+     "Archaeology",
+     "Bronze Age",
+     "R.D. Banerji",
+     "John Marshall",
+     "Great Bath",
+     "Ancient Plumbing",
+     "Indian History documentary",
+     "Dholavira",
+     "Lothal",
+     "Indus Script",
+     "Civilization Collapse",
+     "Ancient Mysteries",
+     "indian history",
+     "india history facts",
+     "history",
+     "history with me"
+    ],
+    "pinned_comment": "If you could go back 4,500 years, would you rather live in the Indus Valley with plumbing and grid cities, or in Ancient Egypt with the pyramids? Tell us why in the comments!",
+    "public": "",
+    "release": 466363245,
+    "assets": {
+     "video.mp4": 822420965,
+     "thumbnail.jpg": 822422394
+    }
+   },
    {
     "id": "20261202-165312-loop",
     "kind": "loop",
@@ -722,16 +776,16 @@
     "date": "2026-11-29"
    },
    {
-    "topic": "The Indus Valley Civilization: the lost cities with plumbing before Rome",
-    "series": "India's Genius",
-    "source": "plan",
-    "date": "2026-12-09"
-   },
-   {
     "topic": "Gobekli Tepe: the temple that rewrote human history",
     "series": "Dig Discoveries",
     "source": "plan",
     "date": "2026-12-13"
+   },
+   {
+    "topic": "The fall of the Western Roman Empire: what really broke it",
+    "series": "Timeline Twists",
+    "source": "plan",
+    "date": "2026-12-16"
    }
   ]
  },
