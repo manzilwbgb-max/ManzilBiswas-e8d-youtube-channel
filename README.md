@@ -52,8 +52,11 @@ The app talks to the agent through small files in `commands/` (the *App commands
 repository owner's own pushes only) and reads `state/app.json`, which every run refreshes.
 
 The Claude app needs claude.ai in a browser: inside the Claude phone app its buttons can't reach your connections.
-For your phone there is also an **n8n version in SDK format** in [`n8n/`](n8n/README.md): the same buttons as a
-private web page, which uploads straight to YouTube and sets the AI label itself. It needs an active n8n plan.
+For your phone there are two more versions of the same buttons as a private web page, both uploading straight to
+YouTube (big movies too) and setting the AI label themselves:
+
+- **Free:** [`google-studio/`](google-studio/README.md), a Google Apps Script web app under your own Google account.
+- **n8n (SDK format):** [`n8n/`](n8n/README.md). It needs an active n8n plan.
 
 ## Free or paid — your choice, any time
 

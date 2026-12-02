@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<base target="_top">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e1014">
+<title>History with Me Studio</title>
+<style>
+:root{--bg:#0e1014;--card:#161a21;--line:#2a303b;--ink:#f6efe0;--mute:#b9b2a2;--red:#e4572e;--gold:#f2b134;--green:#3fb37f;--blue:#5aa9e6}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--gold)}
+header{position:sticky;top:0;z-index:5;background:linear-gradient(180deg,#14171d,#0e1014);border-bottom:1px solid var(--line);padding:14px 16px 12px}
+.clap{height:10px;margin:-14px -16px 12px;background:repeating-linear-gradient(135deg,#f6efe0 0 14px,#111 14px 28px);opacity:.9}
+.top{display:flex;align-items:center;gap:12px}
+.top h1{font-size:20px;margin:0;letter-spacing:.3px;flex:1}
+.top h1 small{display:block;font-size:12px;font-weight:400;color:var(--mute);margin-top:2px}
+.days{background:var(--red);color:#fff;border-radius:12px;padding:6px 10px;text-align:center;font-weight:800;font-size:20px;line-height:1}
+.days span{display:block;font-size:10px;font-weight:600;letter-spacing:.4px;margin-top:3px}
+.icon{background:none;border:1px solid var(--line);color:var(--ink);border-radius:10px;width:40px;height:40px;font-size:18px}
+main{padding:14px 14px 110px;max-width:640px;margin:0 auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px}
+.card h2{font-size:17px;margin:0 0 10px}
+.card h3{font-size:15px;margin:14px 0 6px;color:var(--mute);font-weight:600}
+.mute{color:var(--mute);font-size:14px}
+.warn{border-color:#7a4a1c;background:#20180f}
+.bad{border-color:#7a2a1c;background:#221210}
+.ok{color:var(--green)}
+.bar{height:12px;border-radius:8px;background:#2a2e36;overflow:hidden;margin:8px 0}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--red),var(--gold));width:0;transition:width .4s}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.row>*{flex:1 1 0}
+button,.btn{appearance:none;border:0;border-radius:12px;min-height:48px;padding:10px 14px;font-family:inherit;font-size:15px;font-weight:600;line-height:1.2;color:#14110a;background:var(--gold);cursor:pointer}
+button.alt{background:#262b34;color:var(--ink);border:1px solid var(--line)}
+button.red{background:var(--red);color:#fff}
+button.ghost{background:none;color:var(--mute);border:1px dashed var(--line)}
+button:disabled{opacity:.55}
+button.wide{width:100%}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.chip{border:1px solid var(--line);background:#1c2028;color:var(--ink);border-radius:999px;padding:9px 13px;font-family:inherit;font-size:14px;font-weight:500;min-height:0}
+.chip.on{background:var(--gold);color:#14110a;border-color:var(--gold)}
+.seg{display:flex;background:#1c2028;border:1px solid var(--line);border-radius:14px;padding:4px;gap:4px}
+.seg button{flex:1;background:none;color:var(--ink);min-height:44px}
+.seg button.on{background:var(--gold);color:#14110a}
+input,textarea,select{width:100%;background:#0e1014;color:var(--ink);border:1px solid #3a414e;border-radius:12px;padding:12px;font-family:inherit;font-size:16px;margin:6px 0}
+textarea{min-height:90px;resize:vertical}
+label{font-size:14px;color:var(--mute)}
+.badge{display:inline-block;font-size:12px;border-radius:999px;padding:2px 8px;background:#262b34;color:var(--mute);margin-right:6px}
+.vtitle{font-size:17px;font-weight:700;margin:4px 0 6px}
+.pack{background:#0f1217;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0;font-size:14px}
+.pack b{color:var(--mute);font-weight:600}
+.pack .line{display:flex;gap:8px;align-items:flex-start;justify-content:space-between;margin:6px 0}
+.copy{background:none;border:1px solid var(--line);color:var(--gold);min-height:32px;padding:4px 10px;font-size:13px;border-radius:9px;flex:0 0 auto}
+details summary{cursor:pointer;color:var(--gold);font-size:14px}
+.list{margin:0;padding-left:18px}
+.list li{margin:6px 0}
+.trend{border-top:1px solid var(--line);padding:12px 0}
+.trend:first-child{border-top:0;padding-top:0}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:6;display:flex;background:#12151b;border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+nav button{flex:1;background:none;color:var(--mute);min-height:56px;font-size:12px;font-weight:600;border-radius:12px;position:relative}
+nav button span{display:block;font-size:20px;margin-bottom:2px}
+nav button.on{color:var(--ink);background:#1d222b}
+nav .dot{position:absolute;top:4px;right:calc(50% - 22px);background:var(--red);color:#fff;border-radius:999px;font-size:11px;min-width:18px;padding:1px 5px}
+#toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);max-width:92%;background:#262b34;border:1px solid var(--line);color:var(--ink);padding:12px 16px;border-radius:12px;font-size:14px;display:none;z-index:9}
+#toast.bad{border-color:var(--red)}
+#sheet{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:flex-end;z-index:8}
+#sheet .box{background:var(--card);border-top:1px solid var(--line);border-radius:18px 18px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom));width:100%;max-width:640px;margin:0 auto}
+.spin{display:inline-block;width:16px;height:16px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:s .8s linear infinite;vertical-align:-3px;margin-right:6px}
+@keyframes s{to{transform:rotate(360deg)}}
+.big{font-size:28px;font-weight:800}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{background:#0f1217;border:1px solid var(--line);border-radius:12px;padding:10px}
+.stat .mute{font-size:12px}
+.errline{color:#ffb4a2;font-size:14px;margin:8px 0}
+</style>
+</head>
+<body>
+<header>
+  <div class="clap"></div>
+  <div class="top">
+    <h1>🎬 History with Me Studio<small id="status">Loading your agent…</small></h1>
+    <button class="icon" id="refresh" aria-label="Refresh">↻</button>
+    <div class="days"><b id="days">–</b><span>DAYS LEFT</span></div>
+  </div>
+</header>
+<main id="main"><div class="card"><span class="spin"></span>Opening your Studio…</div></main>
+<nav id="nav">
+  <button data-tab="home" class="on"><span>🏠</span>Home</button>
+  <button data-tab="make"><span>🎬</span>Make</button>
+  <button data-tab="upload"><span>⬆️</span>Upload<i class="dot" id="wcount" hidden></i></button>
+  <button data-tab="ideas"><span>💡</span>Ideas</button>
+  <button data-tab="settings"><span>⚙️</span>Settings</button>
+</nav>
+<div id="toast"></div>
+<div id="sheet"><div class="box" id="sheetBox"></div></div>
+<script>
+const $ = (s, el) => (el || document).querySelector(s);
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const N = (n) => n == null ? '?' : Number(n).toLocaleString('en-IN');
+const MB = (b) => (b / 1048576).toFixed(b < 10485760 ? 1 : 0) + ' MB';
+const KIND = { story: 'Short', loop: 'Loop Short', movie: 'History movie' };
+const STYLES = [['', '🧠 Strategist'], ['pov', '👁 POV'], ['trailer', '🎬 Trailer'], ['timetraveler', '⏳ Time-traveller']];
+const S = { tab: 'home', data: null, err: '', kind: 'story', style: '', form: {}, jobs: {}, results: {}, upErr: {}, trends: null, trendErr: '', loading: false, arm: '' };
+const FIELDS = ['topic', 'idea', 'ideaKind', 'angle', 'token'];
+
+function call(fn) {
+  const args = Array.prototype.slice.call(arguments, 1);
+  return new Promise((resolve, reject) => {
+    const r = google.script.run.withSuccessHandler(resolve).withFailureHandler(reject);
+    r[fn].apply(r, args);
+  });
+}
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const why = (e) => String((e && e.message) || e || 'Something went wrong').replace(/^Error:\s*/, '').replace(/^NEEDS_GITHUB:\s*/, '');
+let toastTimer;
+function toast(text, bad) {
+  const t = $('#toast');
+  t.textContent = text;
+  t.className = bad ? 'bad' : '';
+  t.style.display = 'block';
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { t.style.display = 'none'; }, bad ? 7000 : 3500);
+}
+function ago(iso) {
+  const t = Date.parse(iso || '');
+  if (!t) return '';
+  const m = Math.round((Date.now() - t) / 60000);
+  if (m < 1) return 'just now';
+  if (m < 60) return m + ' min ago';
+  const h = Math.round(m / 60);
+  return h < 48 ? h + ' h ago' : Math.round(h / 24) + ' days ago';
+}
+function ist(iso) {
+  const t = Date.parse(iso || '');
+  if (!t) return '';
+  return new Date(t).toLocaleString('en-IN', { timeZone: 'Asia/Kolkata', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' });
+}
+function dur(s) { s = Math.round(s || 0); return s >= 90 ? Math.round(s / 60) + ' min' : s + ' s'; }
+
+async function load(quiet) {
+  if (S.loading) return;
+  S.loading = true;
+  if (!quiet) $('#status').textContent = 'Checking your agent…';
+  try {
+    S.data = await call('getStudio');
+    S.err = '';
+    const done = S.data.done || {};
+    Object.keys(done).forEach((id) => { if (!S.results[id]) S.results[id] = done[id]; delete S.jobs[id]; });
+    (S.data.uploads || []).forEach((j) => { if (!S.jobs[j.id]) S.jobs[j.id] = { phase: 'paused', offset: j.offset, size: j.size, title: j.title, started: true }; });
+  } catch (e) {
+    S.err = why(e);
+  }
+  S.loading = false;
+  render();
+}
+
+function header() {
+  const d = S.data || {};
+  $('#days').textContent = d.daysLeft == null ? '–' : d.daysLeft;
+  const a = d.agent;
+  let line = 'Loading your agent…';
+  if (S.err) line = '⚠️ ' + S.err;
+  else if (d.needsGithub) line = 'Connect your agent in ⚙️ Settings';
+  else if (d.githubError) line = '⚠️ ' + d.githubError;
+  else if (a) line = (a.paused ? '⏸ Daily videos paused' : '▶️ Agent on') + (a.free_video ? ' · free AI video' : '') + (d.updated ? ' · updated ' + ago(d.updated) : '');
+  $('#status').textContent = line;
+  const w = (d.waiting || []).filter((v) => !S.results[v.id]).length;
+  const dot = $('#wcount');
+  dot.hidden = !w;
+  dot.textContent = w;
+  document.querySelectorAll('nav button').forEach((b) => b.classList.toggle('on', b.dataset.tab === S.tab));
+}
+
+function channelCard(c) {
+  if (!c) return '';
+  if (c.ok) return '';
+  const text = c.error ? 'Could not read your YouTube channel: ' + c.error
+    : 'This Google account’s channel is “' + c.name + '”, not History with Me. Uploads are blocked. Open the Studio while signed in to the Google account that owns History with Me.';
+  return '<div class="card bad"><h2>⚠️ Check your YouTube account</h2><p class="mute">' + esc(text) + '</p></div>';
+}
+
+function homeTab() {
+  const d = S.data || {};
+  const c = d.channel || {};
+  const subs = c.ok ? c.subs : null;
+  const need = subs == null ? null : Math.max(0, 1000 - subs);
+  const days = Math.max(d.daysLeft || 1, 1);
+  let h = channelCard(c);
+  if (d.needsGithub) {
+    h += '<div class="card warn"><h2>👋 One-time setup</h2><p class="mute">Paste your GitHub token in ⚙️ Settings so the Studio can talk to your agent.</p><button class="wide" data-tab-go="settings">Open Settings</button></div>';
+  }
+  h += '<div class="card"><h2>🎯 Monetization goal</h2>';
+  h += '<div class="grid2"><div class="stat"><div class="big">' + N(subs) + '</div><div class="mute">subscribers of 1,000</div></div>'
+    + '<div class="stat"><div class="big">' + (need == null ? '?' : need ? Math.ceil(need / days) : '✅') + '</div><div class="mute">' + (need ? 'new subscribers a day needed' : 'subscriber goal reached') + '</div></div></div>';
+  h += '<div class="bar"><i style="width:' + Math.min(100, (subs || 0) / 10).toFixed(1) + '%"></i></div>';
+  h += '<p class="mute">Full monetization until 31 Jan 2027: 1,000 subscribers plus 4,000 public watch hours in 12 months, or 10M Shorts views in 90 days. Check hours and views in YouTube Studio → Earn.</p>';
+  h += '<p class="mute">Fan funding (memberships, Super Thanks): 500 subscribers ' + (subs != null && subs >= 500 ? '<span class="ok">✅ done</span>' : '') + ', 3 public uploads in 90 days, and 3,000 watch hours or 3M Shorts views.</p>';
+  if (c.ok) h += '<p class="mute">' + esc(c.name) + ' · ' + N(c.views) + ' views · ' + N(c.videos) + ' videos</p>';
+  h += '</div>';
+  const a = d.agent || {};
+  const b = d.budget || {};
+  if (d.agent) {
+    h += '<div class="card"><h2>🤖 Your agent</h2><ul class="list">'
+      + '<li>Daily videos: <b>' + (a.paused ? '⏸ paused' : '▶️ on') + '</b>' + (a.schedule && a.schedule.shorts ? ' · ' + esc(a.schedule.shorts) : '') + '</li>'
+      + '<li>Free AI video: ' + (a.free_video ? 'on' : 'off') + ' · Paid Google key: ' + (a.paid_key ? 'added' : 'not added') + '</li>'
+      + '<li>Paid AI this month: $' + Number(b.spent || 0).toFixed(2) + ' of $' + Number(b.cap || 10).toFixed(0) + '</li></ul>';
+    const runs = Object.keys(d.runs || {}).map((k) => {
+      const r = d.runs[k];
+      return '<li>' + (r.ok ? '✅' : '❌') + ' ' + esc(KIND[k] || k) + ', ' + esc(ist(r.at)) + (r.title ? ': ' + esc(r.title) : '') + (!r.ok && r.error ? '<br><span class="mute">' + esc(String(r.error).slice(0, 160)) + '</span>' : '') + '</li>';
+    });
+    if (runs.length) h += '<h3>Latest runs</h3><ul class="list">' + runs.join('') + '</ul>';
+    h += '</div>';
+  }
+  const w = (d.waiting || []).filter((v) => !S.results[v.id]);
+  if (w.length) h += '<div class="card"><h2>📬 ' + w.length + ' video' + (w.length > 1 ? 's' : '') + ' waiting for you</h2><p class="mute">' + w.map((v) => esc(v.title)).join('<br>') + '</p><button class="wide" data-tab-go="upload">Upload to YouTube</button></div>';
+  const rec = (d.recent || []).filter((r) => r.videoId);
+  if (rec.length) h += '<div class="card"><h2>📺 Recently uploaded</h2><ul class="list">' + rec.map((r) => '<li><a target="_blank" rel="noopener" href="https://youtu.be/' + encodeURIComponent(r.videoId) + '">' + esc(r.title) + '</a> <span class="mute">' + esc(r.status) + '</span></li>').join('') + '</ul></div>';
+  return h;
+}
+
+function makeTab() {
+  const d = S.data || {};
+  const ideas = ((d.ideas || {})[S.kind] || []).filter((x) => x && x.topic).slice(0, 6);
+  let h = '<div class="card"><h2>🎬 Make a video</h2><div class="seg">'
+    + ['story', 'loop', 'movie'].map((k) => '<button data-kind="' + k + '" class="' + (S.kind === k ? 'on' : '') + '">' + { story: '🎬 Short', loop: '🔁 Loop', movie: '🎞 Movie' }[k] + '</button>').join('') + '</div>';
+  h += '<p class="mute">' + { story: 'A 40–60 second cinematic Short with AI video and voice.', loop: 'A short seamless loop Short that replays perfectly.', movie: 'A 15-minute history movie for watch hours (takes about 40 minutes).' }[S.kind] + '</p>';
+  if (S.kind !== 'movie') {
+    h += '<label>Style</label><div class="chips">' + STYLES.map((s) => '<button class="chip ' + (S.style === s[0] ? 'on' : '') + '" data-style="' + s[0] + '">' + s[1] + '</button>').join('') + '</div>';
+  }
+  h += '<label for="topic">Topic (leave empty and the strategist picks the most viral one)</label><input id="topic" maxlength="200" placeholder="e.g. Why the Great Wall was never one wall" value="' + esc(S.form.topic || '') + '">';
+  if (ideas.length) h += '<h3>🧠 Strategist’s picks — tap one</h3><div class="chips">' + ideas.map((x) => '<button class="chip" data-pick="' + esc(x.topic) + '">' + esc(x.topic) + '</button>').join('') + '</div>';
+  h += '<button class="wide" id="makeBtn" ' + (d.needsGithub ? 'disabled' : '') + '>🎬 Make it</button>';
+  if (d.agent && !d.agent.paid_key) h += '<p class="mute">Free AI plan: if Google’s free daily allowance is used up, Telegram tells you and it works again after 1:30 pm IST.</p>';
+  h += '</div><div class="card"><h2>🔥 Not sure what to make?</h2><p class="mute">See which history Shorts are taking off on YouTube right now and make your own version.</p><button class="alt wide" data-tab-go="ideas">Find a viral topic</button></div>';
+  return h;
+}
+
+function packLine(label, text) {
+  return '<div class="line"><div><b>' + label + '</b><br>' + esc(text) + '</div><button class="copy" data-copy="' + esc(text) + '">Copy</button></div>';
+}
+
+function uploadTab() {
+  const d = S.data || {};
+  let h = channelCard(d.channel);
+  const waiting = d.waiting || [];
+  const ids = waiting.map((v) => v.id);
+  Object.keys(S.results).forEach((id) => { if (ids.indexOf(id) < 0) waiting.push({ id: id, title: S.results[id].title, done: true }); });
+  Object.keys(S.jobs).forEach((id) => { if (ids.indexOf(id) < 0 && !S.results[id]) waiting.push({ id: id, title: S.jobs[id].title || 'Upload in progress', orphan: true }); });
+  if (!waiting.length) {
+    return h + '<div class="card"><h2>📭 Nothing waiting</h2><p class="mute">New Shorts arrive every day at 2:11 pm IST, and movies on Wednesdays and Sundays. Or make one now.</p><button class="wide" data-tab-go="make">Make a video</button></div>';
+  }
+  waiting.forEach((v) => {
+    const r = S.results[v.id];
+    const j = S.jobs[v.id];
+    const err = !r && S.upErr[v.id] ? '<p class="errline">⚠️ ' + esc(S.upErr[v.id]) + '</p>' : '';
+    h += '<div class="card">';
+    if (r) {
+      h += '<h2>✅ Uploaded</h2><div class="vtitle">' + esc(r.title) + '</div><p class="mute">It ' + esc(r.whenText) + '.</p>'
+        + '<div class="row"><a class="btn" target="_blank" rel="noopener" href="' + esc(r.url) + '" style="text-align:center;text-decoration:none;padding-top:14px">▶️ Open video</a><a class="btn" target="_blank" rel="noopener" href="' + esc(r.studio) + '" style="text-align:center;text-decoration:none;padding-top:14px;background:#262b34;color:var(--ink)">YouTube Studio</a></div><ul class="list">'
+        + '<li>' + (r.aiLabel ? '✅ Labelled as AI-made' : '⚠️ In YouTube Studio set <b>Altered or synthetic content</b> to Yes') + '</li>'
+        + (r.commentPosted ? '<li>💬 Comment posted. Pin it in YouTube Studio → Comments (apps can’t pin)</li>' : (r.comment ? '<li>💬 Add and pin this comment: <i>' + esc(r.comment) + '</i></li>' : ''))
+        + (r.thumbnail ? '<li>🖼 Thumbnail set</li>' : '')
+        + (r.told ? '<li>🤖 Your agent marks it uploaded in a minute</li>' : '')
+        + (r.notes || []).map((n) => '<li class="mute">' + esc(n) + '</li>').join('') + '</ul></div>';
+      return;
+    }
+    h += '<span class="badge">' + esc(KIND[v.kind] || 'Video') + '</span>' + (v.seconds ? '<span class="badge">' + dur(v.seconds) + '</span>' : '') + (v.made ? '<span class="badge">made ' + esc(ago(v.made)) + '</span>' : '');
+    h += '<div class="vtitle">' + esc(v.title) + '</div>';
+    if (j) {
+      const pct = j.size ? Math.round(100 * j.offset / j.size) : 0;
+      const label = j.phase === 'start' ? 'Starting the upload…' : j.phase === 'finish' ? 'Adding the AI label, thumbnail and comment…'
+        : j.phase === 'paused' ? 'Upload paused at ' + pct + '% — tap Resume' : 'Sending to YouTube: ' + MB(j.offset) + ' of ' + MB(j.size);
+      h += '<div class="bar"><i style="width:' + pct + '%"></i></div><p class="mute">' + (j.phase === 'paused' ? '' : '<span class="spin"></span>') + esc(label) + '</p>' + err;
+      if (j.phase === 'paused') h += '<div class="row"><button data-resume="' + esc(v.id) + '">▶️ Resume upload</button><button class="ghost" data-cancel="' + esc(v.id) + '">Cancel</button></div>';
+      else h += '<p class="mute">Keep this page open until it says Uploaded. If you close it, open the Studio again and tap Resume.</p>';
+      h += '</div>';
+      return;
+    }
+    if (v.orphan) { h += '</div>'; return; }
+    h += '<div class="pack">' + packLine('Title', v.title)
+      + '<details><summary>Description</summary><p style="white-space:pre-wrap">' + esc(v.description) + '</p><button class="copy" data-copy="' + esc(v.description) + '">Copy description</button></details>'
+      + (v.tags && v.tags.length ? packLine('Tags', v.tags.join(', ')) : '')
+      + (v.comment ? packLine('Comment to pin', v.comment) : '') + '</div>' + err;
+    if (!v.hasFile) {
+      h += '<p class="mute">⚠️ The video file is missing on GitHub. Remake it.</p>';
+    } else {
+      const slot = { story: '7 pm', loop: '12:30 pm', movie: '6:30 pm' }[v.kind] || '7 pm';
+      h += '<div class="row"><button data-up="' + esc(v.id) + '" data-when="now">🚀 Publish now</button><button data-up="' + esc(v.id) + '" data-when="schedule">🗓 ' + slot + ' IST</button></div>'
+        + '<div class="row" style="margin-top:8px"><button class="alt" data-up="' + esc(v.id) + '" data-when="private">🔒 Upload private</button></div>';
+    }
+    const armed = S.arm === v.id;
+    h += '<div class="row" style="margin-top:8px"><button class="alt" data-remake="' + esc(v.id) + '">🔄 Remake</button><button class="' + (armed ? 'red' : 'alt') + '" data-discard="' + esc(v.id) + '">' + (armed ? 'Tap again to discard' : '🗑 Discard') + '</button></div></div>';
+  });
+  return h;
+}
+
+function ideasTab() {
+  const d = S.data || {};
+  let h = '<div class="card"><h2>🔥 Viral right now</h2><p class="mute">History Shorts gaining views fastest on YouTube this fortnight, beating their channel’s size. Your agent makes its own original version, never a copy.</p>';
+  if (S.trends === 'loading') h += '<p><span class="spin"></span>Searching YouTube…</p>';
+  else if (S.trends && S.trends.items) {
+    if (!S.trends.items.length) h += '<p class="mute">Nothing stood out right now. Try again later.</p>';
+    S.trends.items.forEach((t) => {
+      h += '<div class="trend"><div class="vtitle" style="font-size:15px">' + esc(t.title) + '</div><p class="mute">' + N(t.viewsPerDay) + ' views a day · ' + esc(t.outlier) + '× its channel’s size · <a target="_blank" rel="noopener" href="' + esc(t.url) + '">watch</a></p>'
+        + '<div class="row"><button data-trend="' + esc(t.title) + '" data-tkind="story">🎬 Make my Short</button><button class="alt" data-trend="' + esc(t.title) + '" data-tkind="loop">🔁 Loop</button></div></div>';
+    });
+    h += '<p class="mute">Checked ' + esc(ago(S.trends.scannedAt)) + '.</p>';
+  }
+  if (S.trendErr) h += '<p class="mute">⚠️ ' + esc(S.trendErr) + '</p>';
+  h += '<button class="' + (S.trends && S.trends.items ? 'alt ' : '') + 'wide" id="trendBtn">' + (S.trends && S.trends.items ? '↻ Check again' : '🔥 Find viral topics') + '</button></div>';
+  const q = d.ideas || {};
+  const lists = ['story', 'loop', 'movie'].map((k) => [k, (q[k] || []).filter((x) => x && x.topic).slice(0, 5)]).filter((x) => x[1].length);
+  if (lists.length) {
+    h += '<div class="card"><h2>🧠 Strategist’s queue</h2>';
+    lists.forEach((x) => {
+      h += '<h3>' + KIND[x[0]] + 's</h3>' + x[1].map((i) => '<div class="trend"><div>' + esc(i.topic) + (i.series ? ' <span class="mute">· ' + esc(i.series) + '</span>' : '') + '</div><button class="alt" style="margin-top:8px;min-height:40px" data-trend="' + esc(i.topic) + '" data-tkind="' + x[0] + '">Make this now</button></div>').join('');
+    });
+    h += '</div>';
+  }
+  h += '<div class="card"><h2>💡 Save your idea</h2><textarea id="idea" maxlength="200" placeholder="e.g. The dancing plague of 1518"></textarea>'
+    + '<label>Make it as</label><select id="ideaKind"><option value="story">🎬 a Short</option><option value="loop">🔁 a loop Short</option><option value="movie">🎞 a 15-minute movie</option></select>'
+    + '<input id="angle" maxlength="200" placeholder="Hook or angle (optional)"><button class="wide" id="ideaBtn">💾 Save it</button></div>';
+  return h;
+}
+
+function settingsTab() {
+  const d = S.data || {};
+  const c = d.channel || {};
+  const a = d.agent || {};
+  let h = '<div class="card"><h2>🔗 Your agent on GitHub</h2>';
+  if (d.needsGithub) h += '<p class="mute">Not connected yet.</p>';
+  else if (d.githubError) h += '<p>⚠️ ' + esc(d.githubError) + '</p>';
+  else h += '<p class="ok">✅ Connected to ManzilBiswas-e8d-youtube-channel</p>';
+  h += '<details' + (d.needsGithub ? ' open' : '') + '><summary>How to make the token</summary><ol class="list mute">'
+    + '<li>On github.com: Settings → Developer settings → Personal access tokens → <b>Fine-grained tokens</b> → Generate new token.</li>'
+    + '<li>Repository access: <b>Only select repositories</b> → ManzilBiswas-e8d-youtube-channel.</li>'
+    + '<li>Permissions → Repository permissions → <b>Contents: Read and write</b>.</li>'
+    + '<li>Generate, copy it, and paste it here. It is stored only in your own Google script.</li></ol></details>'
+    + '<input id="token" type="password" autocomplete="off" placeholder="github_pat_…"><div class="row"><button id="tokenBtn">Save token</button>'
+    + (d.needsGithub ? '' : '<button class="ghost" id="forgetBtn">Forget token</button>') + '</div></div>';
+  h += '<div class="card"><h2>▶️ Daily videos</h2><p class="mute">Right now: <b>' + (a.paused ? 'paused' : 'on') + '</b>' + (a.schedule && a.schedule.shorts ? ' (' + esc(a.schedule.shorts) + ')' : '') + '.</p>'
+    + '<button class="' + (a.paused ? '' : 'alt ') + 'wide" id="pauseBtn" ' + (d.needsGithub ? 'disabled' : '') + '>' + (a.paused ? '▶️ Resume daily videos' : '⏸ Pause daily videos') + '</button></div>';
+  h += '<div class="card"><h2>📺 YouTube</h2><p class="' + (c.ok ? 'ok' : 'mute') + '">' + (c.ok ? '✅ Uploading to ' + esc(c.name) : c.error ? '⚠️ ' + esc(c.error) : '⚠️ This Google account’s channel is “' + esc(c.name) + '”, not History with Me.') + '</p>'
+    + '<p class="mute">Uploads use your own Google login. Big videos go in 16 MB pieces, so 15-minute movies of several hundred MB upload fine. Every upload is labelled AI-made (altered or synthetic content), Education, not made for kids.</p></div>';
+  h += '<div class="card"><p class="mute">Free version of your Studio: it runs on Google Apps Script under your own Google account, and only you can open it.</p></div>';
+  return h;
+}
+
+function render() {
+  header();
+  const tabs = { home: homeTab, make: makeTab, upload: uploadTab, ideas: ideasTab, settings: settingsTab };
+  let h = '';
+  if (S.err && !S.data) h = '<div class="card bad"><h2>⚠️ Couldn’t open your Studio</h2><p class="mute">' + esc(S.err) + '</p><button class="wide" id="retry">Try again</button></div>';
+  else if (!S.data) h = '<div class="card"><span class="spin"></span>Opening your Studio…</div>';
+  else h = tabs[S.tab]();
+  // Re-drawing must never wipe what you are typing (the page refreshes itself every 2 minutes).
+  const ae = document.activeElement;
+  const focusId = ae && FIELDS.indexOf(ae.id) >= 0 ? ae.id : '';
+  let sel = null;
+  try { if (focusId && typeof ae.selectionStart === 'number') sel = [ae.selectionStart, ae.selectionEnd]; } catch (e) { sel = null; }
+  $('#main').innerHTML = h;
+  FIELDS.forEach((id) => { const el = document.getElementById(id); if (el && S.form[id] != null) el.value = S.form[id]; });
+  if (focusId) {
+    const el = document.getElementById(focusId);
+    if (el) {
+      el.focus({ preventScroll: true });
+      try { if (sel) el.setSelectionRange(sel[0], sel[1]); } catch (e) { /* not a text box */ }
+    }
+  }
+}
+
+function keepField(ev) {
+  const el = ev.target;
+  if (el && FIELDS.indexOf(el.id) >= 0) S.form[el.id] = el.value;
+}
+document.addEventListener('input', keepField);
+document.addEventListener('change', keepField);
+function setField(id, value) {
+  S.form[id] = value;
+  const el = document.getElementById(id);
+  if (el) el.value = value;
+}
+
+function confirmSheet(html, yes, onYes) {
+  $('#sheetBox').innerHTML = html + '<div class="row" style="margin-top:14px"><button class="alt" id="no">Cancel</button><button id="yes">' + yes + '</button></div>';
+  $('#sheet').style.display = 'flex';
+  $('#no').onclick = () => { $('#sheet').style.display = 'none'; };
+  $('#yes').onclick = () => { $('#sheet').style.display = 'none'; onYes(); };
+}
+
+async function send(cmd, ok, btn) {
+  if (btn) { btn.disabled = true; btn.dataset.label = btn.innerHTML; btn.innerHTML = '<span class="spin"></span>Sending…'; }
+  try {
+    await call('sendCommand', cmd);
+    toast(ok);
+    return true;
+  } catch (e) {
+    toast(why(e), true);
+    return false;
+  } finally {
+    if (btn && btn.isConnected) { btn.disabled = false; btn.innerHTML = btn.dataset.label; }
+  }
+}
+
+async function runUpload(id) {
+  const j = S.jobs[id];
+  try {
+    let job = j.started ? null : await call('startUpload', id, j.when);
+    j.started = true;
+    if (job) { j.offset = job.offset; j.size = job.size; }
+    j.phase = 'send';
+    render();
+    while (!job || !job.done) {
+      job = await call('uploadChunks', id, 3);
+      if (job.busy) { await sleep(4000); continue; }
+      j.offset = job.offset;
+      j.size = job.size;
+      if (S.tab === 'upload') render();
+    }
+    j.phase = 'finish';
+    render();
+    const r = await call('finishUpload', id);
+    S.results[id] = r;
+    delete S.jobs[id];
+    toast('✅ ' + r.title + ' is on YouTube');
+    render();
+    setTimeout(() => load(true), 90000);
+  } catch (e) {
+    const msg = why(e);
+    if (j.started) j.phase = 'paused'; else delete S.jobs[id];  // refused before it began: show the normal buttons again
+    S.upErr[id] = msg;
+    toast(msg, true);
+    render();
+    load(true);
+  }
+}
+
+function startUpload(id, when) {
+  const v = ((S.data || {}).waiting || []).filter((x) => x.id === id)[0] || {};
+  const slot = { story: '7 pm', loop: '12:30 pm', movie: '6:30 pm' }[v.kind] || '7 pm';
+  const text = { now: 'It goes public right away and your subscribers are notified.', schedule: 'It uploads now and goes public at the next ' + slot + ' IST.', private: 'It uploads as private. You publish it yourself in YouTube Studio.' }[when];
+  confirmSheet('<h2 style="margin-top:0">⬆️ Upload to YouTube?</h2><div class="vtitle">' + esc(v.title) + '</div><p class="mute">' + text + ' Labelled as AI-made, Education, not made for kids. The thumbnail and the comment to pin are added for you.</p>', 'Upload', () => {
+    if (S.jobs[id]) return;  // already uploading (double tap)
+    delete S.upErr[id];
+    S.jobs[id] = { phase: 'start', offset: 0, size: 0, when: when, title: v.title };
+    render();
+    runUpload(id);
+  });
+}
+
+document.addEventListener('click', async (ev) => {
+  const t = ev.target.closest('button,a');
+  if (!t) return;
+  const ds = t.dataset;
+  if (ds.tab || ds.tabGo) { S.tab = ds.tab || ds.tabGo; S.arm = ''; render(); window.scrollTo(0, 0); return; }
+  if (t.id === 'refresh' || t.id === 'retry') { load(); return; }
+  if (ds.kind) { S.kind = ds.kind; render(); return; }
+  if (ds.style !== undefined && t.classList.contains('chip')) { S.style = ds.style; render(); return; }
+  if (ds.pick) { setField('topic', ds.pick); return; }
+  if (ds.copy !== undefined) {
+    try { await navigator.clipboard.writeText(ds.copy); toast('Copied'); } catch (e) {
+      const ta = document.createElement('textarea'); ta.value = ds.copy; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); toast('Copied'); } catch (x) { toast('Couldn’t copy. Long-press the text to copy it.', true); }
+      ta.remove();
+    }
+    return;
+  }
+  if (t.id === 'makeBtn') {
+    const topic = String(S.form.topic || '').trim();
+    const cmd = S.kind === 'movie' ? { action: 'movie', topic: topic } : { action: 'make', kind: S.kind, topic: topic, format: S.style };
+    const mins = S.kind === 'movie' ? 40 : 10;
+    if (await send(cmd, '🎬 On its way! It arrives on Telegram in about ' + mins + ' minutes.', t)) setField('topic', '');
+    return;
+  }
+  if (ds.trend) {
+    const k = ds.tkind;
+    const cmd = k === 'movie' ? { action: 'movie', topic: ds.trend } : { action: 'make', kind: k, topic: ds.trend };
+    send(cmd, '🎬 Making it now. It arrives on Telegram in about ' + (k === 'movie' ? 40 : 10) + ' minutes.', t);
+    return;
+  }
+  if (t.id === 'trendBtn') {
+    const fresh = !!(S.trends && S.trends.items);
+    S.trends = 'loading'; S.trendErr = ''; render();
+    try { S.trends = await call('findTrends', fresh); } catch (e) { S.trends = null; S.trendErr = why(e); }
+    render();
+    return;
+  }
+  if (t.id === 'ideaBtn') {
+    const topic = String(S.form.idea || '').trim();
+    if (!topic) { toast('Type the idea first', true); return; }
+    const cmd = { action: 'idea', topic: topic, kind: S.form.ideaKind || 'story', angle: String(S.form.angle || '').trim() };
+    if (await send(cmd, '💡 Saved for the strategist.', t)) { setField('idea', ''); setField('angle', ''); }
+    return;
+  }
+  if (t.id === 'tokenBtn') {
+    const v = String(S.form.token || '').trim();
+    if (!v) { toast('Paste the token first', true); return; }
+    t.disabled = true; t.innerHTML = '<span class="spin"></span>Checking…';
+    try { await call('saveGithubToken', v); setField('token', ''); toast('✅ Connected to your agent'); S.data = null; await load(); }
+    catch (e) { toast(why(e), true); t.disabled = false; t.textContent = 'Save token'; }
+    return;
+  }
+  if (t.id === 'pauseBtn') {
+    const paused = !!((S.data || {}).agent || {}).paused;
+    if (await send({ action: paused ? 'resume' : 'pause' }, paused ? '▶️ Daily videos resume.' : '⏸ Daily videos paused.', t)) { S.data.agent.paused = !paused; render(); }
+    return;
+  }
+  if (ds.up) { startUpload(ds.up, ds.when); return; }
+  if (ds.resume) {
+    const j = S.jobs[ds.resume];
+    if (!j || j.phase !== 'paused') return;
+    j.phase = 'send'; j.started = true; delete S.upErr[ds.resume];
+    render(); runUpload(ds.resume); return;
+  }
+  if (ds.cancel) {
+    try { await call('cancelUpload', ds.cancel); } catch (e) { toast(why(e), true); return; }
+    delete S.jobs[ds.cancel]; delete S.upErr[ds.cancel]; toast('Upload cancelled'); render(); return;
+  }
+  if (t.id === 'forgetBtn') {
+    try { await call('forgetGithubToken'); toast('Token removed'); } catch (e) { toast(why(e), true); }
+    load(); return;
+  }
+  if (ds.remake) { send({ action: 'remake', id: ds.remake }, '🔄 Remaking it with fresh AI shots. It arrives on Telegram.', t); return; }
+  if (ds.discard) {
+    if (S.arm !== ds.discard) { S.arm = ds.discard; render(); setTimeout(() => { if (S.arm === ds.discard) { S.arm = ''; render(); } }, 4000); return; }
+    S.arm = '';
+    if (await send({ action: 'discard', id: ds.discard }, '🗑 Discarded. Nothing goes to YouTube.', t)) {
+      S.data.waiting = (S.data.waiting || []).filter((v) => v.id !== ds.discard); render();
+    }
+  }
+});
+load();
+setInterval(() => { if (!document.hidden && !Object.keys(S.jobs).some((k) => S.jobs[k].phase !== 'paused')) load(true); }, 120000);
+</script>
+</body>
+</html>

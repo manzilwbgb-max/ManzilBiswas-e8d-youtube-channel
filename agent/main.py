@@ -673,11 +673,12 @@ def run_command(c, p):
         store.forget(rec["release"]["id"], tag=f"pending-{rid}" if rec.get("public") else None)
         when = str(c.get("publish_at") or "")[:30]
         privacy = "private" if str(c.get("privacy") or "public").lower() == "private" else "public"
-        via = "n8n" if str(c.get("via") or "").lower() == "n8n" else "vidIQ"
+        via = str(c.get("via") or "").lower()
+        via = via if via in ("n8n", "google") else "vidIQ"
         vid = str(c.get("video_id") or "")
         vid = vid if re.fullmatch(r"[A-Za-z0-9_-]{11}", vid) else ""
-        labelled = via == "n8n" and c.get("ai_label") is True
-        commented = via == "n8n" and c.get("comment_posted") is True
+        labelled = via != "vidIQ" and c.get("ai_label") is True
+        commented = via != "vidIQ" and c.get("comment_posted") is True
         status = ("scheduled" if when else "published" if privacy == "public" else "private") if vid else "uploaded"
         rec.update(status=status, release=None, public=None, uploaded=now().isoformat(), uploaded_via=via,
                    youtube_post=str(c.get("post_id") or "")[:80], privacy=privacy, publish_at=when or None)
@@ -691,7 +692,7 @@ def run_command(c, p):
         todo.append(f"Pin the comment I posted: {comment}" if commented else f"Pin this comment: {comment}")
         where = f"scheduled for {when}" if when else privacy
         line = (f"✅ Uploaded from your Studio ({where})" + (f": https://youtu.be/{vid}" if vid else ".")
-                if via == "n8n" else f"✅ Sent to YouTube from the app ({'scheduled ' + when if when else privacy}). "
+                if via != "vidIQ" else f"✅ Sent to YouTube from the app ({'scheduled ' + when if when else privacy}). "
                 "In YouTube Studio set Altered or synthetic content: Yes, and pin the comment below.")
         if rec.get("message_id"):
             try:
