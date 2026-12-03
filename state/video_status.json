@@ -1,4 +1,4 @@
 {
  "dead": "429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.\",\"code\":\"too_many_",
- "at": "2026-12-02T19:04:33.397968+05:30"
+ "at": "2026-12-03T16:44:50.886804+05:30"
 }

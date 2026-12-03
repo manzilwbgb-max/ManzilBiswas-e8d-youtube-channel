@@ -1,0 +1,69 @@
+{
+ "id": "20261203-164418-story",
+ "kind": "story",
+ "title": "Tyrannosaurus Rex: The Brutal Science of Growing Up",
+ "description": "Tyrannosaurus rex growth rings reveal the shocking survival rate of the world's most famous predator. In western North America 67 million years ago, specimens like Sue and Stan show that these giants reached full size by age nineteen. Could you have survived the most dangerous adolescence in Earth's history?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Tyrannosaurus: https://en.wikipedia.org/wiki/Tyrannosaurus\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #dinosaurs #prehistoric",
+ "tags": [
+  "Tyrannosaurus rex",
+  "T-Rex growth",
+  "T. rex biology",
+  "how fast did T-rex grow",
+  "Tyrannosaurus life cycle",
+  "Laramidia",
+  "Hell Creek Formation",
+  "Cretaceous period",
+  "dinosaur growth rings",
+  "paleontology facts",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "prehistoric animals",
+  "dinosaurs",
+  "paleontology",
+  "history with me"
+ ],
+ "pinned_comment": "If you were a T. rex, would you rather be the fastest runner or have the strongest bite?",
+ "series": "Prehistoric Giants",
+ "format": "pov",
+ "topic": "POV: You're a baby Tyrannosaurus, 67 million years ago",
+ "idea": "p02-trex-hatchling-pov",
+ "idea_source": "plan",
+ "why": "Combines raw prehistoric fascination with real paleontology science in a high-retention POV format.",
+ "made": "2026-12-03T16:45:37.747592+05:30",
+ "duration": 27.93,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 28 s · Prehistoric Giants\n<b>Tyrannosaurus Rex: The Brutal Science of Growing Up</b>\nHook: “POV: You're a baby T. rex, 67 million years ago”\nWhy now: Combines raw prehistoric fascination with real paleontology science in a high-retention POV format.\nFact check: high (1 fixes) · source: Tyrannosaurus\nFormat: pov · Shots: 3 free AI picture · Voice: gemini\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Corrected the growth rate claim in Scene 2. T. rex did not gain 5 pounds a day for ten years starting from birth; research (such as the study of specimen 'Sue') indicates this massive growth rate occurred specifically during an exponential adolescent growth spurt between ages 14 and 18."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Tyrannosaurus",
+   "url": "https://en.wikipedia.org/wiki/Tyrannosaurus"
+  }
+ ],
+ "warnings": [
+  "free AI video is used up for today",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))",
+  "3 shot(s) used pictures with camera moves (no AI video left for them)"
+ ],
+ "pictures": {
+  "free_ai": 3
+ },
+ "video_usd": -0.0,
+ "release": {
+  "id": 467630254,
+  "assets": {
+   "video.mp4": 826845362
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-33b8da0ac17cb40e16ca/video.mp4"
+  }
+ },
+ "message_id": 65
+}

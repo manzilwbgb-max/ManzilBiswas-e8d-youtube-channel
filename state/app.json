@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:18:25.748224+05:30",
+ "updated": "2026-12-03T16:48:26.175121+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -38,21 +38,21 @@
   "month": "2026-12",
   "spent": 0,
   "cap": 10.0,
-  "google_video_down": false
+  "google_video_down": true
  },
  "runs": {
   "story": {
-   "at": "2026-12-02T16:50:42.934500+05:30",
+   "at": "2026-12-03T16:45:44.693419+05:30",
    "ok": true,
-   "title": "Napoleon's Coronation: The Truth Behind the Crown Snatch",
-   "id": "20261202-164458-story",
+   "title": "Tyrannosaurus Rex: The Brutal Science of Growing Up",
+   "id": "20261203-164418-story",
    "error": ""
   },
   "loop": {
-   "at": "2026-12-02T16:54:40.528634+05:30",
+   "at": "2026-12-03T16:48:26.173237+05:30",
    "ok": true,
-   "title": "Oxford University Is Older Than the Aztec Empire",
-   "id": "20261202-165312-loop",
+   "title": "The Last Roman Emperor and the Printing Press",
+   "id": "20261203-164639-loop",
    "error": ""
   },
   "movie": {
@@ -65,6 +65,99 @@
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261203-164639-loop",
+    "kind": "loop",
+    "title": "The Last Roman Emperor and the Printing Press",
+    "topic": "The Roman Empire and the Printing Press",
+    "series": "Timeline Twists",
+    "format": "time-gap",
+    "status": "waiting",
+    "made": "2026-12-03T16:48:20.555695+05:30",
+    "seconds": 19,
+    "usd": 0.0,
+    "engine": "archive photos",
+    "video_id": null,
+    "published": null,
+    "why": "This shatters the mental wall between the 'Ancient' and 'Modern' eras by overlapping them.",
+    "warnings": [
+     "19 s is long for a loop (aim 5-12 s)"
+    ],
+    "description": "The Roman Empire and the Printing Press shared a surprising moment in history. In 1453, the last Roman Emperor, Constantine XI, died during the Ottoman siege of Constantinople while Johannes Gutenberg was perfecting his movable type in Mainz, Germany. Did you know these two era-defining events happened at the exact same time?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Byzantine Empire: https://en.wikipedia.org/wiki/Byzantine_Empire\n- Johannes Gutenberg: https://en.wikipedia.org/wiki/Johannes_Gutenberg\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #romanempire #historyfacts",
+    "tags": [
+     "Roman Empire",
+     "Byzantine Empire",
+     "Eastern Roman Empire",
+     "Johannes Gutenberg",
+     "Fall of Constantinople 1453",
+     "Gutenberg printing press",
+     "when did the roman empire end",
+     "what did gutenberg invent",
+     "1453 history",
+     "Constantine XI",
+     "Mainz 1450s",
+     "history",
+     "history facts",
+     "weird history",
+     "history shorts",
+     "history stories",
+     "history with me"
+    ],
+    "pinned_comment": "Which historical event do you think marked the true end of the Middle Ages: the fall of Rome or the invention of the press?",
+    "public": "",
+    "release": 467633181,
+    "assets": {
+     "video.mp4": 826854388
+    }
+   },
+   {
+    "id": "20261203-164418-story",
+    "kind": "story",
+    "title": "Tyrannosaurus Rex: The Brutal Science of Growing Up",
+    "topic": "POV: You're a baby Tyrannosaurus, 67 million years ago",
+    "series": "Prehistoric Giants",
+    "format": "pov",
+    "status": "waiting",
+    "made": "2026-12-03T16:45:37.747592+05:30",
+    "seconds": 28,
+    "usd": 0.0,
+    "engine": "free AI pictures",
+    "video_id": null,
+    "published": null,
+    "why": "Combines raw prehistoric fascination with real paleontology science in a high-retention POV format.",
+    "warnings": [
+     "free AI video is used up for today",
+     "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on F",
+     "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tie"
+    ],
+    "description": "Tyrannosaurus rex growth rings reveal the shocking survival rate of the world's most famous predator. In western North America 67 million years ago, specimens like Sue and Stan show that these giants reached full size by age nineteen. Could you have survived the most dangerous adolescence in Earth's history?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Tyrannosaurus: https://en.wikipedia.org/wiki/Tyrannosaurus\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #dinosaurs #prehistoric",
+    "tags": [
+     "Tyrannosaurus rex",
+     "T-Rex growth",
+     "T. rex biology",
+     "how fast did T-rex grow",
+     "Tyrannosaurus life cycle",
+     "Laramidia",
+     "Hell Creek Formation",
+     "Cretaceous period",
+     "dinosaur growth rings",
+     "paleontology facts",
+     "history",
+     "history facts",
+     "weird history",
+     "history shorts",
+     "prehistoric animals",
+     "dinosaurs",
+     "paleontology",
+     "history with me"
+    ],
+    "pinned_comment": "If you were a T. rex, would you rather be the fastest runner or have the strongest bite?",
+    "public": "",
+    "release": 467630254,
+    "assets": {
+     "video.mp4": 826845362
+    }
+   },
    {
     "id": "20261202-183504-movie",
     "kind": "movie",
@@ -706,12 +799,6 @@
  "ideas": {
   "story": [
    {
-    "topic": "POV: You're a baby Tyrannosaurus, 67 million years ago",
-    "series": "Prehistoric Giants",
-    "source": "plan",
-    "date": "2026-11-28"
-   },
-   {
     "topic": "Napoleon was not short",
     "series": "Myth Busters",
     "source": "plan",
@@ -740,6 +827,12 @@
     "series": "Prehistoric Giants",
     "source": "plan",
     "date": "2026-12-03"
+   },
+   {
+    "topic": "The Ghost Army of World War II",
+    "series": "World War Stories",
+    "source": "plan",
+    "date": "2026-12-04"
    }
   ],
   "loop": [
@@ -756,13 +849,13 @@
     "date": ""
    },
    {
-    "topic": "The Roman Empire (in its eastern half) still existed when the printing press was invented",
-    "series": "Timeline Twists",
+    "topic": "Indus Valley cities had covered drains and private bathrooms 4,500 years ago",
+    "series": "India's Genius",
     "source": "plan",
     "date": ""
    },
    {
-    "topic": "Indus Valley cities had covered drains and private bathrooms 4,500 years ago",
+    "topic": "Chess began in India as chaturanga",
     "series": "India's Genius",
     "source": "plan",
     "date": ""

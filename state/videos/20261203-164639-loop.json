@@ -1,0 +1,73 @@
+{
+ "id": "20261203-164639-loop",
+ "kind": "loop",
+ "title": "The Last Roman Emperor and the Printing Press",
+ "description": "The Roman Empire and the Printing Press shared a surprising moment in history. In 1453, the last Roman Emperor, Constantine XI, died during the Ottoman siege of Constantinople while Johannes Gutenberg was perfecting his movable type in Mainz, Germany. Did you know these two era-defining events happened at the exact same time?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Byzantine Empire: https://en.wikipedia.org/wiki/Byzantine_Empire\n- Johannes Gutenberg: https://en.wikipedia.org/wiki/Johannes_Gutenberg\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #romanempire #historyfacts",
+ "tags": [
+  "Roman Empire",
+  "Byzantine Empire",
+  "Eastern Roman Empire",
+  "Johannes Gutenberg",
+  "Fall of Constantinople 1453",
+  "Gutenberg printing press",
+  "when did the roman empire end",
+  "what did gutenberg invent",
+  "1453 history",
+  "Constantine XI",
+  "Mainz 1450s",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "history stories",
+  "history with me"
+ ],
+ "pinned_comment": "Which historical event do you think marked the true end of the Middle Ages: the fall of Rome or the invention of the press?",
+ "series": "Timeline Twists",
+ "format": "time-gap",
+ "topic": "The Roman Empire and the Printing Press",
+ "idea": "l09-rome-printing",
+ "idea_source": "plan",
+ "why": "This shatters the mental wall between the 'Ancient' and 'Modern' eras by overlapping them.",
+ "made": "2026-12-03T16:48:20.555695+05:30",
+ "duration": 19.27,
+ "status": "waiting",
+ "caption": "🎬 <b>Loop Short ready</b> · 19 s · Timeline Twists\n<b>The Last Roman Emperor and the Printing Press</b>\nHook: “The Roman Empire and Printing Press overlapped”\nWhy now: This shatters the mental wall between the 'Ancient' and 'Modern' eras by overlapping them.\nFact check: high (4 fixes) · source: Byzantine Empire\nFormat: loop · Shots: 1 archive photo, 1 free AI picture · Voice: gemini\n⚠️ 19 s is long for a loop (aim 5-12 s)\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Changed 'first printed books' to 'dawn of the printing press' because the source notes movable type was already used in East Asia; Gutenberg's innovation was the specific press and mass-production method.",
+   "Completed the unfinished sentence in Scene 2 while maintaining the 15% length constraint (12 words vs original 11).",
+   "Updated Scene 2 image prompt from 'parchment' to 'paper' to better reflect the material used for the 'mass-spread of literature' mentioned in the source.",
+   "Retained 'Roman Emperor' as the source confirms citizens of the empire called themselves Romans."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Byzantine Empire",
+   "url": "https://en.wikipedia.org/wiki/Byzantine_Empire"
+  },
+  {
+   "title": "Johannes Gutenberg",
+   "url": "https://en.wikipedia.org/wiki/Johannes_Gutenberg"
+  }
+ ],
+ "warnings": [
+  "19 s is long for a loop (aim 5-12 s)"
+ ],
+ "pictures": {
+  "archive": 1,
+  "free_ai": 1
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 467633181,
+  "assets": {
+   "video.mp4": 826854388
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-8c2f037206e5c53dea18/video.mp4"
+  }
+ },
+ "message_id": 67
+}
