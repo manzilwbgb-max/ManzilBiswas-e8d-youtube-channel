@@ -1,0 +1,69 @@
+{
+ "id": "20261204-152753-story",
+ "kind": "story",
+ "title": "Great Emu War 1932: How Birds Outmaneuvered the Military",
+ "description": "What really happened during The Great Emu War of 1932? In Western Australia, World War I veterans turned farmers requested military aid against crop-destroying emus. Minister of Defence Sir George Pearce deployed troops with 10,000 rounds of ammunition, but the birds' incredible speed and maneuverability defeated every ambush. Would you have backed the soldiers or the emus?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Emu War: https://en.wikipedia.org/wiki/Emu_War\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #emuwar #historyfacts",
+ "tags": [
+  "The Great Emu War of 1932",
+  "Great Emu War",
+  "Australian Emu War",
+  "what was the great emu war",
+  "did australia lose a war to birds",
+  "how did emus win the emu war",
+  "Major Meredith",
+  "Campion Western Australia",
+  "1932",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "history stories",
+  "history with me"
+ ],
+ "pinned_comment": "If you were the Australian Minister of Defence in 1932, what would your next move have been?",
+ "series": "Timeline Twists",
+ "format": "trailer",
+ "topic": "The Great Emu War of 1932",
+ "idea": "s05-emu-war",
+ "idea_source": "plan",
+ "why": "A bizarre, advertiser-friendly military mismatch with massive global curiosity and instant high retention.",
+ "made": "2026-12-04T15:33:17.376425+05:30",
+ "duration": 26.44,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 26 s · Timeline Twists\n<b>Great Emu War 1932: How Birds Outmaneuvered the Military</b>\nHook: “1932: Australia went to war with 20,000 birds”\nWhy now: A bizarre, advertiser-friendly military mismatch with massive global curiosity and instant high retention.\nFact check: high (4 fixes) · source: Emu War\nFormat: trailer · Shots: 2 free AI video, 1 archive photo · Voice: gemini\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)\n⚠️ 1 shot(s) used pictures with camera moves (no AI video left for them)\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Changed 'declared war' to 'deployed soldiers against' in Scene 1 to accurately reflect that this was a military wildlife management operation rather than a formal declaration of war.",
+   "Updated 'fired ten thousand rounds into the desert' to 'fired thousands of rounds across farmland' in Scene 2, correcting the location setting from desert to the Western Australian Wheatbelt.",
+   "Replaced 'surrender' with 'withdraw' and literal 'guerrilla tactics' with 'split into agile groups' in Scene 3 for factual accuracy regarding military abandonment of the cull.",
+   "Updated image descriptions in Scene 2 and Scene 3 to accurately depict Wheatbelt farmland rather than generic desert terrain."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Emu War",
+   "url": "https://en.wikipedia.org/wiki/Emu_War"
+  }
+ ],
+ "warnings": [
+  "free AI video is used up for today",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)",
+  "1 shot(s) used pictures with camera moves (no AI video left for them)"
+ ],
+ "pictures": {
+  "free_video": 2,
+  "archive": 1
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 468973495,
+  "assets": {
+   "video.mp4": 831547048
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-22df2c0aea952c02172a/video.mp4"
+  }
+ },
+ "message_id": 69
+}

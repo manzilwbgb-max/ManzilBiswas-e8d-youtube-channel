@@ -1,17 +1,17 @@
 {
  "story": {
-  "at": "2026-12-03T16:45:44.693419+05:30",
+  "at": "2026-12-04T15:33:23.300002+05:30",
   "ok": true,
-  "title": "Tyrannosaurus Rex: The Brutal Science of Growing Up",
-  "id": "20261203-164418-story",
+  "title": "Great Emu War 1932: How Birds Outmaneuvered the Military",
+  "id": "20261204-152753-story",
   "error": ""
  },
  "loop": {
-  "at": "2026-12-03T16:48:26.173237+05:30",
-  "ok": true,
-  "title": "The Last Roman Emperor and the Printing Press",
-  "id": "20261203-164639-loop",
-  "error": ""
+  "at": "2026-12-04T15:34:10.028779+05:30",
+  "ok": false,
+  "title": "",
+  "id": "",
+  "error": "no shot could be made (no AI video and no pictures)"
  },
  "movie": {
   "at": "2026-12-02T19:10:38.662285+05:30",

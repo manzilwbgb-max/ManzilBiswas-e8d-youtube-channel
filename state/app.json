@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:44:49.898586+05:30",
+ "updated": "2026-12-04T15:34:10.508231+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -38,22 +38,22 @@
   "month": "2026-12",
   "spent": 0,
   "cap": 10.0,
-  "google_video_down": false
+  "google_video_down": true
  },
  "runs": {
   "story": {
-   "at": "2026-12-03T16:45:44.693419+05:30",
+   "at": "2026-12-04T15:33:23.300002+05:30",
    "ok": true,
-   "title": "Tyrannosaurus Rex: The Brutal Science of Growing Up",
-   "id": "20261203-164418-story",
+   "title": "Great Emu War 1932: How Birds Outmaneuvered the Military",
+   "id": "20261204-152753-story",
    "error": ""
   },
   "loop": {
-   "at": "2026-12-03T16:48:26.173237+05:30",
-   "ok": true,
-   "title": "The Last Roman Emperor and the Printing Press",
-   "id": "20261203-164639-loop",
-   "error": ""
+   "at": "2026-12-04T15:34:10.028779+05:30",
+   "ok": false,
+   "title": "",
+   "id": "",
+   "error": "no shot could be made (no AI video and no pictures)"
   },
   "movie": {
    "at": "2026-12-02T19:10:38.662285+05:30",
@@ -65,6 +65,51 @@
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261204-152753-story",
+    "kind": "story",
+    "title": "Great Emu War 1932: How Birds Outmaneuvered the Military",
+    "topic": "The Great Emu War of 1932",
+    "series": "Timeline Twists",
+    "format": "trailer",
+    "status": "waiting",
+    "made": "2026-12-04T15:33:17.376425+05:30",
+    "seconds": 26,
+    "usd": 0.0,
+    "engine": "free AI video",
+    "video_id": null,
+    "published": null,
+    "why": "A bizarre, advertiser-friendly military mismatch with massive global curiosity and instant high retention.",
+    "warnings": [
+     "free AI video is used up for today",
+     "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on F",
+     "1 shot(s) used pictures with camera moves (no AI video left for them)"
+    ],
+    "description": "What really happened during The Great Emu War of 1932? In Western Australia, World War I veterans turned farmers requested military aid against crop-destroying emus. Minister of Defence Sir George Pearce deployed troops with 10,000 rounds of ammunition, but the birds' incredible speed and maneuverability defeated every ambush. Would you have backed the soldiers or the emus?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Emu War: https://en.wikipedia.org/wiki/Emu_War\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #emuwar #historyfacts",
+    "tags": [
+     "The Great Emu War of 1932",
+     "Great Emu War",
+     "Australian Emu War",
+     "what was the great emu war",
+     "did australia lose a war to birds",
+     "how did emus win the emu war",
+     "Major Meredith",
+     "Campion Western Australia",
+     "1932",
+     "history",
+     "history facts",
+     "weird history",
+     "history shorts",
+     "history stories",
+     "history with me"
+    ],
+    "pinned_comment": "If you were the Australian Minister of Defence in 1932, what would your next move have been?",
+    "public": "",
+    "release": 468973495,
+    "assets": {
+     "video.mp4": 831547048
+    }
+   },
    {
     "id": "20261203-164639-loop",
     "kind": "loop",
@@ -817,12 +862,6 @@
     "date": "2026-12-01"
    },
    {
-    "topic": "The Great Emu War of 1932",
-    "series": "Timeline Twists",
-    "source": "plan",
-    "date": "2026-12-01"
-   },
-   {
     "topic": "Megalodon, the biggest shark that ever lived",
     "series": "Prehistoric Giants",
     "source": "plan",
@@ -833,6 +872,12 @@
     "series": "World War Stories",
     "source": "plan",
     "date": "2026-12-04"
+   },
+   {
+    "topic": "The Antikythera mechanism, a 2,000-year-old computer",
+    "series": "Dig Discoveries",
+    "source": "plan",
+    "date": "2026-12-05"
    }
   ],
   "loop": [
