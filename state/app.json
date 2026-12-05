@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:22:01.798275+05:30",
+ "updated": "2026-12-06T00:26:08.600573+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -937,6 +937,12 @@
  "ideas": {
   "story": [
    {
+    "topic": "The Halifax Explosion (6 December 1917)",
+    "series": "Timeline Twists",
+    "source": "plan",
+    "date": "2026-12-06"
+   },
+   {
     "topic": "POV: The Black Death reaches your town, 1348",
     "series": "Timeline Twists",
     "source": "plan",
@@ -965,12 +971,6 @@
     "series": "Dig Discoveries",
     "source": "plan",
     "date": "2026-12-05"
-   },
-   {
-    "topic": "How India gave the world zero",
-    "series": "India's Genius",
-    "source": "plan",
-    "date": "2026-12-08"
    }
   ],
   "loop": [
@@ -1001,6 +1001,12 @@
   ],
   "movie": [
    {
+    "topic": "Pearl Harbor, 85 years later: the morning that changed the world",
+    "series": "World War Stories",
+    "source": "plan",
+    "date": "2026-12-06"
+   },
+   {
     "topic": "Megalodon: the rise and fall of the biggest shark that ever lived",
     "series": "Prehistoric Giants",
     "source": "plan",
@@ -1011,12 +1017,6 @@
     "series": "Dig Discoveries",
     "source": "plan",
     "date": "2026-12-13"
-   },
-   {
-    "topic": "The fall of the Western Roman Empire: what really broke it",
-    "series": "Timeline Twists",
-    "source": "plan",
-    "date": "2026-12-16"
    }
   ]
  },
