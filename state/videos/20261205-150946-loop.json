@@ -1,0 +1,71 @@
+{
+ "id": "20261205-150946-loop",
+ "kind": "loop",
+ "title": "Great Wall of China: The Space Myth Debunked",
+ "description": "Can you actually see the Great Wall of China from space with the naked eye? Antiquarian William Stukeley first popularized this myth in 1754, more than two centuries before humans ever reached orbit. At four hundred kilometers up on the space station, the human eye cannot resolve an object only five meters wide that matches the color of the mountains around it. What other famous historical fact is actually a total myth?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Great Wall of China: https://en.wikipedia.org/wiki/Great_Wall_of_China\n- Artificial structures visible from space: https://en.wikipedia.org/wiki/Artificial_structures_visible_from_space\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #greatwallofchina #historymyths",
+ "tags": [
+  "see the great wall of china from space",
+  "great wall of china from space",
+  "great wall from space myth",
+  "can you see the great wall of china from space",
+  "is the great wall visible from space",
+  "can astronauts see the great wall",
+  "great wall of china",
+  "iss",
+  "william stukeley 1754",
+  "low earth orbit",
+  "history",
+  "history facts",
+  "myth busters",
+  "history shorts",
+  "history myths",
+  "myths debunked",
+  "history with me"
+ ],
+ "pinned_comment": "Did you grow up believing you could see the Great Wall from the Moon?",
+ "series": "Myth Busters",
+ "format": "one-fact",
+ "topic": "You cannot see the Great Wall of China from space with the naked eye",
+ "idea": "l06-great-wall-space",
+ "idea_source": "plan",
+ "why": "Universally recognized schoolyard myth that immediately hooks global audiences and breaks the streak of time-gap loops.",
+ "made": "2026-12-05T15:10:12.924030+05:30",
+ "duration": 17.27,
+ "status": "waiting",
+ "caption": "🎬 <b>Loop Short ready</b> · 17 s · Myth Busters\n<b>Great Wall of China: The Space Myth Debunked</b>\nHook: “Looking for the Great Wall from orbit”\nWhy now: Universally recognized schoolyard myth that immediately hooks global audiences and breaks the streak of time-gap loops.\nFact check: high (2 fixes) · source: Great Wall of China\nFormat: loop · Shots: 1 archive photo · Voice: gemini\n⚠️ shot 2 reused a neighbouring shot\n⚠️ 17 s is long for a loop (aim 5-12 s)\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Corrected the claim that 'no astronaut can see the Great Wall from space' in scene 1 to 'rarely see', as astronauts like Eugene Cernan and Ed Lu confirmed it can be seen from low Earth orbit under very favorable conditions.",
+   "Fixed the incomplete dangling sentence ending in 'proving...' in scene 2, rephrasing to accurately explain that the wall's materials blend into the terrain."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Great Wall of China",
+   "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+  },
+  {
+   "title": "Artificial structures visible from space",
+   "url": "https://en.wikipedia.org/wiki/Artificial_structures_visible_from_space"
+  }
+ ],
+ "warnings": [
+  "shot 2 reused a neighbouring shot",
+  "17 s is long for a loop (aim 5-12 s)"
+ ],
+ "pictures": {
+  "archive": 1
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 470194315,
+  "assets": {
+   "video.mp4": 836097760
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-40e45d0eb2cec8b14ed9/video.mp4"
+  }
+ },
+ "message_id": 74
+}

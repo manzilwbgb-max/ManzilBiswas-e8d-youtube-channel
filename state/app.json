@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:26:46.398185+05:30",
+ "updated": "2026-12-05T15:10:18.563908+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -38,22 +38,22 @@
   "month": "2026-12",
   "spent": 0,
   "cap": 10.0,
-  "google_video_down": false
+  "google_video_down": true
  },
  "runs": {
   "story": {
-   "at": "2026-12-04T15:33:23.300002+05:30",
+   "at": "2026-12-05T15:08:58.525363+05:30",
    "ok": true,
-   "title": "Great Emu War 1932: How Birds Outmaneuvered the Military",
-   "id": "20261204-152753-story",
+   "title": "Napoleon Bonaparte Was Not Short: The British Lie",
+   "id": "20261205-150748-story",
    "error": ""
   },
   "loop": {
-   "at": "2026-12-04T15:34:10.028779+05:30",
-   "ok": false,
-   "title": "",
-   "id": "",
-   "error": "no shot could be made (no AI video and no pictures)"
+   "at": "2026-12-05T15:10:18.562584+05:30",
+   "ok": true,
+   "title": "Great Wall of China: The Space Myth Debunked",
+   "id": "20261205-150946-loop",
+   "error": ""
   },
   "movie": {
    "at": "2026-12-02T19:10:38.662285+05:30",
@@ -65,6 +65,99 @@
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261205-150946-loop",
+    "kind": "loop",
+    "title": "Great Wall of China: The Space Myth Debunked",
+    "topic": "You cannot see the Great Wall of China from space with the naked eye",
+    "series": "Myth Busters",
+    "format": "one-fact",
+    "status": "waiting",
+    "made": "2026-12-05T15:10:12.924030+05:30",
+    "seconds": 17,
+    "usd": 0.0,
+    "engine": "archive photos",
+    "video_id": null,
+    "published": null,
+    "why": "Universally recognized schoolyard myth that immediately hooks global audiences and breaks the streak of time-gap loops.",
+    "warnings": [
+     "shot 2 reused a neighbouring shot",
+     "17 s is long for a loop (aim 5-12 s)"
+    ],
+    "description": "Can you actually see the Great Wall of China from space with the naked eye? Antiquarian William Stukeley first popularized this myth in 1754, more than two centuries before humans ever reached orbit. At four hundred kilometers up on the space station, the human eye cannot resolve an object only five meters wide that matches the color of the mountains around it. What other famous historical fact is actually a total myth?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Great Wall of China: https://en.wikipedia.org/wiki/Great_Wall_of_China\n- Artificial structures visible from space: https://en.wikipedia.org/wiki/Artificial_structures_visible_from_space\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #greatwallofchina #historymyths",
+    "tags": [
+     "see the great wall of china from space",
+     "great wall of china from space",
+     "great wall from space myth",
+     "can you see the great wall of china from space",
+     "is the great wall visible from space",
+     "can astronauts see the great wall",
+     "great wall of china",
+     "iss",
+     "william stukeley 1754",
+     "low earth orbit",
+     "history",
+     "history facts",
+     "myth busters",
+     "history shorts",
+     "history myths",
+     "myths debunked",
+     "history with me"
+    ],
+    "pinned_comment": "Did you grow up believing you could see the Great Wall from the Moon?",
+    "public": "",
+    "release": 470194315,
+    "assets": {
+     "video.mp4": 836097760
+    }
+   },
+   {
+    "id": "20261205-150748-story",
+    "kind": "story",
+    "title": "Napoleon Bonaparte Was Not Short: The British Lie",
+    "topic": "Napoleon was not short",
+    "series": "Myth Busters",
+    "format": "trailer",
+    "status": "waiting",
+    "made": "2026-12-05T15:08:51.220326+05:30",
+    "seconds": 30,
+    "usd": 0.0,
+    "engine": "archive photos",
+    "video_id": null,
+    "published": null,
+    "why": "Flipping history's most widespread physical myth with exact measurements and propaganda origins commands immediate curiosity and high retention.",
+    "warnings": [
+     "free AI video is used up for today",
+     "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on F",
+     "3 shot(s) used pictures with camera moves (no AI video left for them)"
+    ],
+    "description": "Napoleon's real height was erased by wartime propaganda and a simple measurement confusion. Exiled on the remote Atlantic island of Saint Helena in 1821, French doctors recorded Napoleon Bonaparte at five feet two inches in old pre-metric French units, which equaled nearly five feet six inches in imperial measurement. Surrounding himself with elite bodyguards who had strict tall-height requirements only cemented the visual illusion. Did British satirists pull off history's greatest smear campaign?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Napoleon: https://en.wikipedia.org/wiki/Napoleon\n- Napoleon complex: https://en.wikipedia.org/wiki/Napoleon_complex\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #napoleon #historymyths",
+    "tags": [
+     "napoleon height",
+     "napoleon bonaparte height",
+     "was napoleon short",
+     "how tall was napoleon",
+     "why did people think napoleon was short",
+     "napoleon complex myth",
+     "james gillray napoleon",
+     "napoleon bonaparte",
+     "france 1805",
+     "saint helena 1821",
+     "history",
+     "history facts",
+     "weird history",
+     "history shorts",
+     "history myths",
+     "myths debunked",
+     "history with me"
+    ],
+    "pinned_comment": "Why do you think British propaganda about Napoleon's height still survives over two centuries later?",
+    "public": "",
+    "release": 470193353,
+    "assets": {
+     "video.mp4": 836094525
+    }
+   },
    {
     "id": "20261204-152753-story",
     "kind": "story",
@@ -844,12 +937,6 @@
  "ideas": {
   "story": [
    {
-    "topic": "Napoleon was not short",
-    "series": "Myth Busters",
-    "source": "plan",
-    "date": "2026-11-28"
-   },
-   {
     "topic": "POV: The Black Death reaches your town, 1348",
     "series": "Timeline Twists",
     "source": "plan",
@@ -878,15 +965,15 @@
     "series": "Dig Discoveries",
     "source": "plan",
     "date": "2026-12-05"
+   },
+   {
+    "topic": "How India gave the world zero",
+    "series": "India's Genius",
+    "source": "plan",
+    "date": "2026-12-08"
    }
   ],
   "loop": [
-   {
-    "topic": "You cannot see the Great Wall of China from space with the naked eye",
-    "series": "Myth Busters",
-    "source": "plan",
-    "date": ""
-   },
    {
     "topic": "The Eiffel Tower grows taller in summer heat",
     "series": "Timeline Twists",
@@ -902,6 +989,12 @@
    {
     "topic": "Chess began in India as chaturanga",
     "series": "India's Genius",
+    "source": "plan",
+    "date": ""
+   },
+   {
+    "topic": "The Giza pyramids were built by paid workers, not slaves",
+    "series": "Myth Busters",
     "source": "plan",
     "date": ""
    }

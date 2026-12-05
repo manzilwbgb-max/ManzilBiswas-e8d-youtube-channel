@@ -1,0 +1,72 @@
+{
+ "id": "20261205-150748-story",
+ "kind": "story",
+ "title": "Napoleon Bonaparte Was Not Short: The British Lie",
+ "description": "Napoleon's real height was erased by wartime propaganda and a simple measurement confusion. Exiled on the remote Atlantic island of Saint Helena in 1821, French doctors recorded Napoleon Bonaparte at five feet two inches in old pre-metric French units, which equaled nearly five feet six inches in imperial measurement. Surrounding himself with elite bodyguards who had strict tall-height requirements only cemented the visual illusion. Did British satirists pull off history's greatest smear campaign?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Napoleon: https://en.wikipedia.org/wiki/Napoleon\n- Napoleon complex: https://en.wikipedia.org/wiki/Napoleon_complex\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #napoleon #historymyths",
+ "tags": [
+  "napoleon height",
+  "napoleon bonaparte height",
+  "was napoleon short",
+  "how tall was napoleon",
+  "why did people think napoleon was short",
+  "napoleon complex myth",
+  "james gillray napoleon",
+  "napoleon bonaparte",
+  "france 1805",
+  "saint helena 1821",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "history myths",
+  "myths debunked",
+  "history with me"
+ ],
+ "pinned_comment": "Why do you think British propaganda about Napoleon's height still survives over two centuries later?",
+ "series": "Myth Busters",
+ "format": "trailer",
+ "topic": "Napoleon was not short",
+ "idea": "s02-napoleon-height",
+ "idea_source": "plan",
+ "why": "Flipping history's most widespread physical myth with exact measurements and propaganda origins commands immediate curiosity and high retention.",
+ "made": "2026-12-05T15:08:51.220326+05:30",
+ "duration": 29.63,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 30 s · Myth Busters\n<b>Napoleon Bonaparte Was Not Short: The British Lie</b>\nHook: “Napoleon Bonaparte was never short”\nWhy now: Flipping history's most widespread physical myth with exact measurements and propaganda origins commands immediate curiosity and high retention.\nFact check: high (2 fixes) · source: Napoleon\nFormat: trailer · Shots: 3 archive photo · Voice: gemini\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)\n⚠️ 3 shot(s) used pictures with camera moves (no AI video left for them)\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Scene 2: Clarified that British caricatures and translation confusion over pre-metric French units combined to create the myth, rather than cartoonists specifically weaponizing French measurement math.",
+   "Scene 3: Corrected 'taller than the average European' to 'around average height for his era', as the source text confirms Napoleon was close to average adult male height for his period (around 5 ft 6 in imperial / 1.67 m), not distinctly taller."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Napoleon",
+   "url": "https://en.wikipedia.org/wiki/Napoleon"
+  },
+  {
+   "title": "Napoleon complex",
+   "url": "https://en.wikipedia.org/wiki/Napoleon_complex"
+  }
+ ],
+ "warnings": [
+  "free AI video is used up for today",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)",
+  "3 shot(s) used pictures with camera moves (no AI video left for them)"
+ ],
+ "pictures": {
+  "archive": 3
+ },
+ "video_usd": -0.0,
+ "release": {
+  "id": 470193353,
+  "assets": {
+   "video.mp4": 836094525
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-287ddc6cd9904e534f6a/video.mp4"
+  }
+ },
+ "message_id": 72
+}
