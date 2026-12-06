@@ -1,0 +1,125 @@
+{
+ "id": "20261206-170735-movie",
+ "kind": "movie",
+ "title": "Pearl Harbor 1941: The Ignored Warnings That Changed History",
+ "description": "On December 7, 1941, a surprise air raid on the US Pacific Fleet at Pearl Harbor shattered American neutrality and altered the course of World War II. In just ninety minutes, over 2,400 Americans lost their lives as battleship moorings and airfields burned. Explore the chain of ignored radar warnings, encrypted telegram breakdowns, and desperate geopolitical gambles that led to the attack.\n\nFrom the secret navigation of Admiral Nagumo's carrier fleet to President Franklin D. Roosevelt's historic address, this documentary traces the tactical decisions and intelligence failures behind the morning that changed modern history forever.\n\nChapters\n0:00 The Blip on the Screen\n3:10 The Oil Clock Runs Out\n6:06 The Ghost Fleet Sails\n9:24 The Fourteen-Part Deadline\n12:41 Ninety Minutes of Fire\n15:49 A Date in Infamy\n\nSources\n- Attack on Pearl Harbor: https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor\n- Prelude to the attack on Pearl Harbor: https://en.wikipedia.org/wiki/Prelude_to_the_attack_on_Pearl_Harbor\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #documentary #pearlharbor",
+ "tags": [
+  "Pearl Harbor",
+  "Pearl Harbor attack",
+  "World War II",
+  "December 7 1941",
+  "USS Arizona",
+  "Franklin D Roosevelt",
+  "Pacific War",
+  "Isoroku Yamamoto",
+  "Battleship Row",
+  "WW2 documentary",
+  "military history",
+  "naval warfare",
+  "Operation Z",
+  "date which will live in infamy",
+  "WWII history",
+  "Pearl Harbor history",
+  "Oahu Hawaii 1941",
+  "US Navy history",
+  "Imperial Japanese Navy",
+  "world war 2",
+  "ww2 history",
+  "world war history",
+  "history",
+  "history with me"
+ ],
+ "pinned_comment": "If the Opana Ridge radar warning had been taken seriously at 7:02 a.m., do you think the outcome of the attack on Pearl Harbor would have changed?",
+ "series": "World War Stories",
+ "format": "documentary story",
+ "topic": "Pearl Harbor, 85 years later: the morning that changed the world",
+ "idea": "m03-pearl-harbor",
+ "idea_source": "plan",
+ "why": "High-stakes wartime narrative combining missed intelligence warnings, dramatic minute-by-minute pacing, and profound geopolitical consequences.",
+ "made": "2026-12-06T17:20:30.769453+05:30",
+ "duration": 1144.13,
+ "status": "waiting",
+ "caption": "🎬 <b>History movie ready</b> · 19.1 min · World War Stories\n<b>Pearl Harbor 1941: The Ignored Warnings That Changed History</b>\nHook: “At seven-zero-two on Sunday morning, an island radar screen flashed with danger. A massive glowing spike appeared on an experimental oscillo”\nWhy now: High-stakes wartime narrative combining missed intelligence warnings, dramatic minute-by-minute pacing, and profound geopolitical consequences.\nFact check: high (10 fixes) · source: Attack on Pearl Harbor\nFormat: documentary story · Shots: 36 archive photo · Voice: gemini\n⚠️ scene 2 reused a neighbouring picture\n⚠️ scene 3 reused a neighbouring picture\n⚠️ scene 12 reused a neighbouring picture\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.\n\n<b>Chapters</b>\n0:00 The Blip on the Screen\n3:10 The Oil Clock Runs Out\n6:06 The Ghost Fleet Sails\n9:24 The Fourteen-Part Deadline\n12:41 Ninety Minutes of Fire\n15:49 A Date in Infamy",
+ "fact_check": {
+  "changes": [
+   "Added a historically accurate and engaging title since the input had an empty title.",
+   "Refined Scene 4 from stating all 353 warplanes attacked at 7:48 to clarifying it was 'the first of three hundred and fifty-three Imperial Japanese warplanes' because the 353 planes attacked in two separate waves.",
+   "Scene 7: Revised narration from 'heavily fortified to defend Western interests' to 'strategically positioned right along Japan's potential trade routes'. War Plan Orange's 40,000-man elite defense was never implemented due to opposition from MacArthur, and US planners expected to abandon the Philippines at the outbreak of war. Updated the image prompt accordingly.",
+   "Added missing script title ('The Road to Pearl Harbor: The Secret Attack Force and the Hull Note').",
+   "Adjusted Scene 11 narration to clarify that the 14th section arrived late Saturday night and was in the process of being decrypted/transcribed, rather than remaining unreceived.",
+   "Scene 1: Corrected reference to PURPLE from a 'decryption machine' to the PURPLE cipher/decryption process.",
+   "Scene 2: Clarified that the 14th part announced the termination of negotiations.",
+   "Scene 3: Replaced 'before the first bomb was scheduled to fall' with 'before the attack struck' to reflect the actual strike time at 7:48 a.m.",
+   "Scene 4: Corrected the claim that Tokyo intended to break off negotiations 'seconds before striking' to thirty minutes before the attack, matching the source text.",
+   "Scene 5: Refined phrasing around embassy typing delay to reflect strict secrecy and language translation difficulty without loaded terms."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Attack on Pearl Harbor",
+   "url": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor"
+  },
+  {
+   "title": "Prelude to the attack on Pearl Harbor",
+   "url": "https://en.wikipedia.org/wiki/Prelude_to_the_attack_on_Pearl_Harbor"
+  }
+ ],
+ "warnings": [
+  "scene 2 reused a neighbouring picture",
+  "scene 3 reused a neighbouring picture",
+  "scene 12 reused a neighbouring picture",
+  "scene 13 reused a neighbouring picture",
+  "scene 15 reused a neighbouring picture",
+  "scene 16 reused a neighbouring picture",
+  "scene 18 reused a neighbouring picture",
+  "scene 20 reused a neighbouring picture",
+  "scene 21 reused a neighbouring picture",
+  "scene 22 reused a neighbouring picture",
+  "scene 23 reused a neighbouring picture",
+  "scene 24 reused a neighbouring picture",
+  "scene 26 reused a neighbouring picture",
+  "scene 29 reused a neighbouring picture",
+  "scene 33 reused a neighbouring picture",
+  "scene 34 reused a neighbouring picture",
+  "scene 35 reused a neighbouring picture",
+  "scene 36 reused a neighbouring picture",
+  "scene 37 reused a neighbouring picture",
+  "scene 38 reused a neighbouring picture",
+  "scene 41 reused a neighbouring picture",
+  "scene 42 reused a neighbouring picture",
+  "scene 43 reused a neighbouring picture",
+  "scene 45 reused a neighbouring picture",
+  "scene 55 reused a neighbouring picture",
+  "scene 56 reused a neighbouring picture",
+  "scene 57 reused a neighbouring picture",
+  "scene 58 reused a neighbouring picture",
+  "scene 60 reused a neighbouring picture",
+  "scene 62 reused a neighbouring picture",
+  "scene 64 reused a neighbouring picture",
+  "scene 67 reused a neighbouring picture",
+  "scene 69 reused a neighbouring picture",
+  "scene 70 reused a neighbouring picture",
+  "scene 71 reused a neighbouring picture",
+  "scene 72 reused a neighbouring picture",
+  "scene 73 reused a neighbouring picture",
+  "scene 74 reused a neighbouring picture",
+  "AI video skipped: AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests p"
+ ],
+ "pictures": {
+  "archive": 36
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 471142585,
+  "assets": {
+   "video.mp4": 840726487,
+   "thumbnail.jpg": 840727573
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-36c398f8b557d500caa0/video.mp4",
+   "thumbnail.jpg": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-36c398f8b557d500caa0/thumbnail.jpg"
+  }
+ },
+ "message_id": 80
+}

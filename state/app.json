@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:26:35.842139+05:30",
+ "updated": "2026-12-06T17:20:55.081336+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -38,7 +38,7 @@
   "month": "2026-12",
   "spent": 0,
   "cap": 10.0,
-  "google_video_down": false
+  "google_video_down": true
  },
  "runs": {
   "story": {
@@ -56,15 +56,70 @@
    "error": ""
   },
   "movie": {
-   "at": "2026-12-02T19:10:38.662285+05:30",
+   "at": "2026-12-06T17:20:55.079393+05:30",
    "ok": true,
-   "title": "Indus Valley Civilization: The Empire That Disappeared Without a Trace",
-   "id": "20261202-183504-movie",
+   "title": "Pearl Harbor 1941: The Ignored Warnings That Changed History",
+   "id": "20261206-170735-movie",
    "error": ""
   }
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261206-170735-movie",
+    "kind": "movie",
+    "title": "Pearl Harbor 1941: The Ignored Warnings That Changed History",
+    "topic": "Pearl Harbor, 85 years later: the morning that changed the world",
+    "series": "World War Stories",
+    "format": "documentary story",
+    "status": "waiting",
+    "made": "2026-12-06T17:20:30.769453+05:30",
+    "seconds": 1144,
+    "usd": 0.0,
+    "engine": "archive photos",
+    "video_id": null,
+    "published": null,
+    "why": "High-stakes wartime narrative combining missed intelligence warnings, dramatic minute-by-minute pacing, and profound geopolitical consequences.",
+    "warnings": [
+     "scene 2 reused a neighbouring picture",
+     "scene 3 reused a neighbouring picture",
+     "scene 12 reused a neighbouring picture"
+    ],
+    "description": "On December 7, 1941, a surprise air raid on the US Pacific Fleet at Pearl Harbor shattered American neutrality and altered the course of World War II. In just ninety minutes, over 2,400 Americans lost their lives as battleship moorings and airfields burned. Explore the chain of ignored radar warnings, encrypted telegram breakdowns, and desperate geopolitical gambles that led to the attack.\n\nFrom the secret navigation of Admiral Nagumo's carrier fleet to President Franklin D. Roosevelt's historic address, this documentary traces the tactical decisions and intelligence failures behind the morning that changed modern history forever.\n\nChapters\n0:00 The Blip on the Screen\n3:10 The Oil Clock Runs Out\n6:06 The Ghost Fleet Sails\n9:24 The Fourteen-Part Deadline\n12:41 Ninety Minutes of Fire\n15:49 A Date in Infamy\n\nSources\n- Attack on Pearl Harbor: https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor\n- Prelude to the attack on Pearl Harbor: https://en.wikipedia.org/wiki/Prelude_to_the_attack_on_Pearl_Harbor\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #documentary #pearlharbor",
+    "tags": [
+     "Pearl Harbor",
+     "Pearl Harbor attack",
+     "World War II",
+     "December 7 1941",
+     "USS Arizona",
+     "Franklin D Roosevelt",
+     "Pacific War",
+     "Isoroku Yamamoto",
+     "Battleship Row",
+     "WW2 documentary",
+     "military history",
+     "naval warfare",
+     "Operation Z",
+     "date which will live in infamy",
+     "WWII history",
+     "Pearl Harbor history",
+     "Oahu Hawaii 1941",
+     "US Navy history",
+     "Imperial Japanese Navy",
+     "world war 2",
+     "ww2 history",
+     "world war history",
+     "history",
+     "history with me"
+    ],
+    "pinned_comment": "If the Opana Ridge radar warning had been taken seriously at 7:02 a.m., do you think the outcome of the attack on Pearl Harbor would have changed?",
+    "public": "",
+    "release": 471142585,
+    "assets": {
+     "video.mp4": 840726487,
+     "thumbnail.jpg": 840727573
+    }
+   },
    {
     "id": "20261205-150946-loop",
     "kind": "loop",
@@ -1001,12 +1056,6 @@
   ],
   "movie": [
    {
-    "topic": "Pearl Harbor, 85 years later: the morning that changed the world",
-    "series": "World War Stories",
-    "source": "plan",
-    "date": "2026-12-06"
-   },
-   {
     "topic": "Megalodon: the rise and fall of the biggest shark that ever lived",
     "series": "Prehistoric Giants",
     "source": "plan",
@@ -1017,6 +1066,12 @@
     "series": "Dig Discoveries",
     "source": "plan",
     "date": "2026-12-13"
+   },
+   {
+    "topic": "The fall of the Western Roman Empire: what really broke it",
+    "series": "Timeline Twists",
+    "source": "plan",
+    "date": "2026-12-16"
    }
   ]
  },
