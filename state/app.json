@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:20:49.166994+05:30",
+ "updated": "2026-12-07T00:25:50.404580+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -998,6 +998,12 @@
     "date": "2026-12-06"
    },
    {
+    "topic": "Pearl Harbor, 85 years on: the radar warning nobody acted on",
+    "series": "World War Stories",
+    "source": "plan",
+    "date": "2026-12-07"
+   },
+   {
     "topic": "POV: The Black Death reaches your town, 1348",
     "series": "Timeline Twists",
     "source": "plan",
@@ -1020,12 +1026,6 @@
     "series": "World War Stories",
     "source": "plan",
     "date": "2026-12-04"
-   },
-   {
-    "topic": "The Antikythera mechanism, a 2,000-year-old computer",
-    "series": "Dig Discoveries",
-    "source": "plan",
-    "date": "2026-12-05"
    }
   ],
   "loop": [
