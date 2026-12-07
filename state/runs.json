@@ -1,17 +1,17 @@
 {
  "story": {
-  "at": "2026-12-05T15:08:58.525363+05:30",
+  "at": "2026-12-07T15:38:25.892349+05:30",
   "ok": true,
-  "title": "Napoleon Bonaparte Was Not Short: The British Lie",
-  "id": "20261205-150748-story",
+  "title": "Halifax Explosion 1917: The 1 MPH Scrape That Erased a City",
+  "id": "20261207-153254-story",
   "error": ""
  },
  "loop": {
-  "at": "2026-12-05T15:10:18.562584+05:30",
-  "ok": true,
-  "title": "Great Wall of China: The Space Myth Debunked",
-  "id": "20261205-150946-loop",
-  "error": ""
+  "at": "2026-12-07T15:41:35.757768+05:30",
+  "ok": false,
+  "title": "",
+  "id": "",
+  "error": "no shot could be made (no AI video and no pictures)"
  },
  "movie": {
   "at": "2026-12-06T17:20:55.079393+05:30",

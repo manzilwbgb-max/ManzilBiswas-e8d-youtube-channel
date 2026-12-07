@@ -1,0 +1,71 @@
+{
+ "id": "20261207-153254-story",
+ "kind": "story",
+ "title": "Halifax Explosion 1917: The 1 MPH Scrape That Erased a City",
+ "description": "The Halifax Explosion was the largest human-made explosion prior to the atomic bomb. On December 6, 1917, in Halifax, Nova Scotia, the collision of SS Mont-Blanc and SS Imo unleashed a blast so severe it triggered a tsunami that wiped out the indigenous Mi'kmaq community at Tufts Cove. Could modern port regulations have prevented this tragedy?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Halifax Explosion: https://en.wikipedia.org/wiki/Halifax_Explosion\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #halifaxexplosion #ww2",
+ "tags": [
+  "Halifax Explosion",
+  "Halifax Explosion 1917",
+  "SS Mont-Blanc",
+  "SS Imo",
+  "what was the halifax explosion",
+  "how did the halifax explosion happen",
+  "halifax explosion historical footage",
+  "Halifax",
+  "Nova Scotia",
+  "1917",
+  "Canada",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "world war 1 history",
+  "world war 2",
+  "ww2 history",
+  "world war history",
+  "history with me"
+ ],
+ "pinned_comment": "If you were standing on the Halifax harbor docks that morning, would you have stayed to watch the fire or run?",
+ "series": "World War Stories",
+ "format": "pov",
+ "topic": "The Halifax Explosion (6 December 1917)",
+ "idea": "s10-halifax-explosion",
+ "idea_source": "plan",
+ "why": "High-stakes WWI disaster with massive visual scale and intense human payoff that hooks history and war mystery audiences.",
+ "made": "2026-12-07T15:38:18.721583+05:30",
+ "duration": 27.68,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 28 s · World War Stories\n<b>Halifax Explosion 1917: The 1 MPH Scrape That Erased a City</b>\nHook: “POV: You witness the Halifax Explosion, 1917”\nWhy now: High-stakes WWI disaster with massive visual scale and intense human payoff that hooks history and war mystery audiences.\nFact check: high (1 fixes) · source: Halifax Explosion\nFormat: pov · Shots: 2 free AI video, 1 archive photo · Voice: gemini\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))\n⚠️ 1 shot(s) used pictures with camera moves (no AI video left for them)\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "In Scene 1, updated 'history's largest non-nuclear explosion' to 'largest human-made explosion of its time' to match the source text and avoid overstatement (larger non-nuclear explosions occurred later in the 20th century)."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Halifax Explosion",
+   "url": "https://en.wikipedia.org/wiki/Halifax_Explosion"
+  }
+ ],
+ "warnings": [
+  "free AI video is used up for today",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))",
+  "1 shot(s) used pictures with camera moves (no AI video left for them)"
+ ],
+ "pictures": {
+  "free_video": 2,
+  "archive": 1
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 472104625,
+  "assets": {
+   "video.mp4": 844962220
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-65b7b56a3539704c4472/video.mp4"
+  }
+ },
+ "message_id": 82
+}
