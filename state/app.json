@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:42:43.849201+05:30",
+ "updated": "2026-12-08T15:34:30.261556+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -38,18 +38,18 @@
   "month": "2026-12",
   "spent": 0,
   "cap": 10.0,
-  "google_video_down": false
+  "google_video_down": true
  },
  "runs": {
   "story": {
-   "at": "2026-12-07T15:38:25.892349+05:30",
+   "at": "2026-12-08T15:33:22.895008+05:30",
    "ok": true,
-   "title": "Halifax Explosion 1917: The 1 MPH Scrape That Erased a City",
-   "id": "20261207-153254-story",
+   "title": "Pearl Harbor Radar Warning 1941: The Ignored Call",
+   "id": "20261208-153127-story",
    "error": ""
   },
   "loop": {
-   "at": "2026-12-07T15:41:35.757768+05:30",
+   "at": "2026-12-08T15:34:29.707108+05:30",
    "ok": false,
    "title": "",
    "id": "",
@@ -65,6 +65,55 @@
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261208-153127-story",
+    "kind": "story",
+    "title": "Pearl Harbor Radar Warning 1941: The Ignored Call",
+    "topic": "Pearl Harbor, 85 years on: the radar warning nobody acted on",
+    "series": "World War Stories",
+    "format": "pov",
+    "status": "waiting",
+    "made": "2026-12-08T15:33:17.001734+05:30",
+    "seconds": 26,
+    "usd": 0.0,
+    "engine": "archive photos",
+    "video_id": null,
+    "published": null,
+    "why": "Focuses on the tense, second-by-second human decision at Opana Point that could have changed the outcome of Pearl Harbor.",
+    "warnings": [
+     "free AI video is used up for today",
+     "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on F",
+     "shot 1 reused a neighbouring shot"
+    ],
+    "description": "The Pearl Harbor radar warning of 1941 was detected by two young privates almost an hour before the attack began. Stationed at the Opana Radar Site in Oahu, Hawaii, Privates Joseph Lockard and George Elliot tracked 353 incoming Japanese aircraft on an SCR-270 radar unit. Lieutenant Kermit Tyler assumed the signal was a friendly flight of American B-17 bombers arriving from the mainland. Could Pearl Harbor have been saved if headquarters had taken the radar warning seriously?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Attack on Pearl Harbor: https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor\n- Opana Radar Site: https://en.wikipedia.org/wiki/Opana_Radar_Site\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #pearlharbor #ww2",
+    "tags": [
+     "Pearl Harbor radar warning",
+     "Pearl Harbor 1941 radar",
+     "Opana Radar Site",
+     "did radar pick up pearl harbor",
+     "who spotted the pearl harbor attack",
+     "why was pearl harbor radar ignored",
+     "Joseph Lockard",
+     "Kermit Tyler",
+     "Oahu Hawaii",
+     "1941",
+     "history",
+     "history facts",
+     "weird history",
+     "history shorts",
+     "world war stories",
+     "world war 2",
+     "ww2 history",
+     "world war history",
+     "history with me"
+    ],
+    "pinned_comment": "If you were the officer on duty that morning, would you have sounded the general alarm?",
+    "public": "",
+    "release": 473534283,
+    "assets": {
+     "video.mp4": 849847024
+    }
+   },
    {
     "id": "20261207-153254-story",
     "kind": "story",
@@ -1042,12 +1091,6 @@
  "ideas": {
   "story": [
    {
-    "topic": "Pearl Harbor, 85 years on: the radar warning nobody acted on",
-    "series": "World War Stories",
-    "source": "plan",
-    "date": "2026-12-07"
-   },
-   {
     "topic": "POV: The Black Death reaches your town, 1348",
     "series": "Timeline Twists",
     "source": "plan",
@@ -1076,6 +1119,12 @@
     "series": "Dig Discoveries",
     "source": "plan",
     "date": "2026-12-05"
+   },
+   {
+    "topic": "How India gave the world zero",
+    "series": "India's Genius",
+    "source": "plan",
+    "date": "2026-12-08"
    }
   ],
   "loop": [

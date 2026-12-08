@@ -1,0 +1,75 @@
+{
+ "id": "20261208-153127-story",
+ "kind": "story",
+ "title": "Pearl Harbor Radar Warning 1941: The Ignored Call",
+ "description": "The Pearl Harbor radar warning of 1941 was detected by two young privates almost an hour before the attack began. Stationed at the Opana Radar Site in Oahu, Hawaii, Privates Joseph Lockard and George Elliot tracked 353 incoming Japanese aircraft on an SCR-270 radar unit. Lieutenant Kermit Tyler assumed the signal was a friendly flight of American B-17 bombers arriving from the mainland. Could Pearl Harbor have been saved if headquarters had taken the radar warning seriously?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Attack on Pearl Harbor: https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor\n- Opana Radar Site: https://en.wikipedia.org/wiki/Opana_Radar_Site\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #pearlharbor #ww2",
+ "tags": [
+  "Pearl Harbor radar warning",
+  "Pearl Harbor 1941 radar",
+  "Opana Radar Site",
+  "did radar pick up pearl harbor",
+  "who spotted the pearl harbor attack",
+  "why was pearl harbor radar ignored",
+  "Joseph Lockard",
+  "Kermit Tyler",
+  "Oahu Hawaii",
+  "1941",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "world war stories",
+  "world war 2",
+  "ww2 history",
+  "world war history",
+  "history with me"
+ ],
+ "pinned_comment": "If you were the officer on duty that morning, would you have sounded the general alarm?",
+ "series": "World War Stories",
+ "format": "pov",
+ "topic": "Pearl Harbor, 85 years on: the radar warning nobody acted on",
+ "idea": "s11-pearl-harbor-radar",
+ "idea_source": "plan",
+ "why": "Focuses on the tense, second-by-second human decision at Opana Point that could have changed the outcome of Pearl Harbor.",
+ "made": "2026-12-08T15:33:17.001734+05:30",
+ "duration": 25.75,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 26 s · World War Stories\n<b>Pearl Harbor Radar Warning 1941: The Ignored Call</b>\nHook: “POV: You spot the Pearl Harbor attack early”\nWhy now: Focuses on the tense, second-by-second human decision at Opana Point that could have changed the outcome of Pearl Harbor.\nFact check: high (2 fixes) · source: Attack on Pearl Harbor\nFormat: pov · Shots: 2 archive photo · Voice: gemini\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)\n⚠️ shot 1 reused a neighbouring shot\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Scene 1: Clarified 'fleet' to 'flight' to specify incoming aircraft detected by radar rather than naval ships, and added 'nearly' to fifty minutes for timing accuracy (7:02 AM detection vs ~7:48 AM attack).",
+   "Scene 3: Changed 'two thousand Americans die' to 'over two thousand die' to reflect the official casualty count of 2,403 Americans killed."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Attack on Pearl Harbor",
+   "url": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor"
+  },
+  {
+   "title": "Opana Radar Site",
+   "url": "https://en.wikipedia.org/wiki/Opana_Radar_Site"
+  }
+ ],
+ "warnings": [
+  "free AI video is used up for today",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)",
+  "shot 1 reused a neighbouring shot",
+  "2 shot(s) used pictures with camera moves (no AI video left for them)"
+ ],
+ "pictures": {
+  "archive": 2
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 473534283,
+  "assets": {
+   "video.mp4": 849847024
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-37b8391d2558e58f5f05/video.mp4"
+  }
+ },
+ "message_id": 85
+}
