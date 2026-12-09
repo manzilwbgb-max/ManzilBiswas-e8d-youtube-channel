@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:05:22.057350+05:30",
+ "updated": "2026-12-10T00:35:49.200713+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -1186,6 +1186,12 @@
  "ideas": {
   "story": [
    {
+    "topic": "Alfred Nobel and the obituary that called him a merchant of death",
+    "series": "Timeline Twists",
+    "source": "plan",
+    "date": "2026-12-10"
+   },
+   {
     "topic": "POV: The Black Death reaches your town, 1348",
     "series": "Timeline Twists",
     "source": "plan",
@@ -1214,12 +1220,6 @@
     "series": "India's Genius",
     "source": "plan",
     "date": "2026-12-08"
-   },
-   {
-    "topic": "Vikings never wore horned helmets",
-    "series": "Myth Busters",
-    "source": "plan",
-    "date": "2026-12-09"
    }
   ],
   "loop": [
