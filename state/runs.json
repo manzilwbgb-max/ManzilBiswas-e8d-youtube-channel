@@ -14,10 +14,10 @@
   "error": ""
  },
  "movie": {
-  "at": "2026-12-06T17:20:55.079393+05:30",
-  "ok": true,
-  "title": "Pearl Harbor 1941: The Ignored Warnings That Changed History",
-  "id": "20261206-170735-movie",
-  "error": ""
+  "at": "2026-12-09T17:54:45.411437+05:30",
+  "ok": false,
+  "title": "",
+  "id": "",
+  "error": "Gemini refused: today's free allowance is used up (it refills at about 1:30 pm India time); billing removes this limit"
  }
 }
