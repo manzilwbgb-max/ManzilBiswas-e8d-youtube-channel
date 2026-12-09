@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:38:11.060599+05:30",
+ "updated": "2026-12-09T16:07:12.835826+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -38,22 +38,22 @@
   "month": "2026-12",
   "spent": 0,
   "cap": 10.0,
-  "google_video_down": false
+  "google_video_down": true
  },
  "runs": {
   "story": {
-   "at": "2026-12-08T15:33:22.895008+05:30",
+   "at": "2026-12-09T16:05:55.802903+05:30",
    "ok": true,
-   "title": "Pearl Harbor Radar Warning 1941: The Ignored Call",
-   "id": "20261208-153127-story",
+   "title": "Megalodon: Why the Ocean's Greatest Giant Vanished",
+   "id": "20261209-160011-story",
    "error": ""
   },
   "loop": {
-   "at": "2026-12-08T15:34:29.707108+05:30",
-   "ok": false,
-   "title": "",
-   "id": "",
-   "error": "no shot could be made (no AI video and no pictures)"
+   "at": "2026-12-09T16:07:12.833245+05:30",
+   "ok": true,
+   "title": "Why the Eiffel Tower Grows Taller Every Summer",
+   "id": "20261209-160630-loop",
+   "error": ""
   },
   "movie": {
    "at": "2026-12-06T17:20:55.079393+05:30",
@@ -65,6 +65,101 @@
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261209-160630-loop",
+    "kind": "loop",
+    "title": "Why the Eiffel Tower Grows Taller Every Summer",
+    "topic": "The Eiffel Tower Grows Taller in Summer Heat",
+    "series": "Timeline Twists",
+    "format": "scale",
+    "status": "waiting",
+    "made": "2026-12-09T16:07:07.459359+05:30",
+    "seconds": 18,
+    "usd": 0.0,
+    "engine": "archive photos",
+    "video_id": null,
+    "published": null,
+    "why": "Combines a world-famous landmark with a surprising physical change that viewers can easily visualize through scale.",
+    "warnings": [
+     "shot 1 reused a neighbouring shot",
+     "18 s is long for a loop (aim 5-12 s)"
+    ],
+    "description": "The Eiffel Tower thermal expansion causes the iconic structure to change height every year. Built between 1887 and 1889 by Gustave Eiffel's company on the Champ de Mars in Paris, the 300-meter lattice monument was created as the centerpiece for the 1889 World's Fair. Did you know heat also causes the top of the tower to tilt slightly away from the sun?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Eiffel Tower: https://en.wikipedia.org/wiki/Eiffel_Tower\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #eiffeltower #historyfacts",
+    "tags": [
+     "eiffel tower thermal expansion",
+     "eiffel tower summer growth",
+     "tour eiffel paris",
+     "why does the eiffel tower grow in summer",
+     "how tall is the eiffel tower",
+     "eiffel tower facts",
+     "gustave eiffel",
+     "paris france 1889",
+     "champ de mars",
+     "history facts",
+     "weird history",
+     "science history",
+     "timeline twists",
+     "history shorts",
+     "history stories",
+     "history",
+     "history with me"
+    ],
+    "pinned_comment": "Did you expect a massive iron structure to stretch this much in the heat?",
+    "public": "",
+    "release": 475021745,
+    "assets": {
+     "video.mp4": 854897086
+    }
+   },
+   {
+    "id": "20261209-160011-story",
+    "kind": "story",
+    "title": "Megalodon: Why the Ocean's Greatest Giant Vanished",
+    "topic": "Megalodon: Why the Ocean's Greatest Giant Vanished",
+    "series": "Prehistoric Giants",
+    "format": "trailer",
+    "status": "waiting",
+    "made": "2026-12-09T16:05:46.445540+05:30",
+    "seconds": 30,
+    "usd": 0.0,
+    "engine": "free AI video",
+    "video_id": null,
+    "published": null,
+    "why": "Breaks back-to-back POV formats and recent World War fatigue with high-curiosity prehistoric apex predator science.",
+    "warnings": [
+     "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tie",
+     "free AI video is used up for today",
+     "AI video unavailable (AI video is off or unavailable)"
+    ],
+    "description": "Why did Megalodon go extinct? During the Pliocene epoch 3.6 million years ago, rapid ocean cooling altered global marine ecosystems and destroyed warm coastal nurseries. Long before modern paleontology, Roman naturalist Pliny the Elder wrote in 73 AD that these giant fossilized teeth were tongue stones fallen from lunar eclipses. Could any apex predator survive such a sudden collapse of its food supply?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Megalodon: https://en.wikipedia.org/wiki/Megalodon\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #megalodon #prehistoric",
+    "tags": [
+     "megalodon",
+     "otodus megalodon",
+     "megalodon shark",
+     "why did megalodon go extinct",
+     "megalodon extinction cause",
+     "how big was megalodon",
+     "prehistoric ocean predators",
+     "pliocene epoch ocean cooling",
+     "fossil shark teeth history",
+     "ancient sea monsters",
+     "prehistoric giants",
+     "history",
+     "history facts",
+     "weird history",
+     "history shorts",
+     "prehistoric animals",
+     "dinosaurs",
+     "paleontology",
+     "history with me"
+    ],
+    "pinned_comment": "If global ocean currents shifted today, which modern marine predator do you think would be most vulnerable?",
+    "public": "",
+    "release": 475020228,
+    "assets": {
+     "video.mp4": 854893069
+    }
+   },
    {
     "id": "20261208-153127-story",
     "kind": "story",
@@ -1103,12 +1198,6 @@
     "date": "2026-12-01"
    },
    {
-    "topic": "Megalodon, the biggest shark that ever lived",
-    "series": "Prehistoric Giants",
-    "source": "plan",
-    "date": "2026-12-03"
-   },
-   {
     "topic": "The Ghost Army of World War II",
     "series": "World War Stories",
     "source": "plan",
@@ -1125,15 +1214,15 @@
     "series": "India's Genius",
     "source": "plan",
     "date": "2026-12-08"
+   },
+   {
+    "topic": "Vikings never wore horned helmets",
+    "series": "Myth Busters",
+    "source": "plan",
+    "date": "2026-12-09"
    }
   ],
   "loop": [
-   {
-    "topic": "The Eiffel Tower grows taller in summer heat",
-    "series": "Timeline Twists",
-    "source": "plan",
-    "date": ""
-   },
    {
     "topic": "Indus Valley cities had covered drains and private bathrooms 4,500 years ago",
     "series": "India's Genius",
@@ -1149,6 +1238,12 @@
    {
     "topic": "The Giza pyramids were built by paid workers, not slaves",
     "series": "Myth Busters",
+    "source": "plan",
+    "date": ""
+   },
+   {
+    "topic": "Vikings reached America about 500 years before Columbus",
+    "series": "Timeline Twists",
     "source": "plan",
     "date": ""
    }

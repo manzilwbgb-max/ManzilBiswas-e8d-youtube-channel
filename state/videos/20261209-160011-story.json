@@ -1,0 +1,73 @@
+{
+ "id": "20261209-160011-story",
+ "kind": "story",
+ "title": "Megalodon: Why the Ocean's Greatest Giant Vanished",
+ "description": "Why did Megalodon go extinct? During the Pliocene epoch 3.6 million years ago, rapid ocean cooling altered global marine ecosystems and destroyed warm coastal nurseries. Long before modern paleontology, Roman naturalist Pliny the Elder wrote in 73 AD that these giant fossilized teeth were tongue stones fallen from lunar eclipses. Could any apex predator survive such a sudden collapse of its food supply?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Megalodon: https://en.wikipedia.org/wiki/Megalodon\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #megalodon #prehistoric",
+ "tags": [
+  "megalodon",
+  "otodus megalodon",
+  "megalodon shark",
+  "why did megalodon go extinct",
+  "megalodon extinction cause",
+  "how big was megalodon",
+  "prehistoric ocean predators",
+  "pliocene epoch ocean cooling",
+  "fossil shark teeth history",
+  "ancient sea monsters",
+  "prehistoric giants",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "prehistoric animals",
+  "dinosaurs",
+  "paleontology",
+  "history with me"
+ ],
+ "pinned_comment": "If global ocean currents shifted today, which modern marine predator do you think would be most vulnerable?",
+ "series": "Prehistoric Giants",
+ "format": "trailer",
+ "topic": "Megalodon: Why the Ocean's Greatest Giant Vanished",
+ "idea": "s07-megalodon-teeth",
+ "idea_source": "plan",
+ "why": "Breaks back-to-back POV formats and recent World War fatigue with high-curiosity prehistoric apex predator science.",
+ "made": "2026-12-09T16:05:46.445540+05:30",
+ "duration": 30.0,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 30 s · Prehistoric Giants\n<b>Megalodon: Why the Ocean's Greatest Giant Vanished</b>\nHook: “Why Megalodon Vanished 3.6 Million Years Ago”\nWhy now: Breaks back-to-back POV formats and recent World War fatigue with high-curiosity prehistoric apex predator science.\nFact check: high (3 fixes) · source: Megalodon\nFormat: trailer · Shots: 1 free AI video · Voice: gemini\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video is off or unavailable)\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Scene 1: Removed claim that Megalodon ruled 'unchallenged', as the source notes competition from whale-eating cetaceans like Livyatan.",
+   "Scene 1 Image Prompt: Updated hunting attack pattern from 'strikes from below' (great white behavior) to targeting the chest region, matching the source text on Megalodon hunting style.",
+   "Scene 3: Replaced 'simply starved into extinction' with a more accurate description of population decline due to prey shifting and habitat loss."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Megalodon",
+   "url": "https://en.wikipedia.org/wiki/Megalodon"
+  }
+ ],
+ "warnings": [
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))",
+  "free AI video is used up for today",
+  "AI video unavailable (AI video is off or unavailable)",
+  "shot 1 reused a neighbouring shot",
+  "shot 3 reused a neighbouring shot"
+ ],
+ "pictures": {
+  "free_video": 1
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 475020228,
+  "assets": {
+   "video.mp4": 854893069
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-ec7c7ba8a94ae6dce4cc/video.mp4"
+  }
+ },
+ "message_id": 88
+}

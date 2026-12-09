@@ -1,0 +1,66 @@
+{
+ "id": "20261209-160630-loop",
+ "kind": "loop",
+ "title": "Why the Eiffel Tower Grows Taller Every Summer",
+ "description": "The Eiffel Tower thermal expansion causes the iconic structure to change height every year. Built between 1887 and 1889 by Gustave Eiffel's company on the Champ de Mars in Paris, the 300-meter lattice monument was created as the centerpiece for the 1889 World's Fair. Did you know heat also causes the top of the tower to tilt slightly away from the sun?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Eiffel Tower: https://en.wikipedia.org/wiki/Eiffel_Tower\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #eiffeltower #historyfacts",
+ "tags": [
+  "eiffel tower thermal expansion",
+  "eiffel tower summer growth",
+  "tour eiffel paris",
+  "why does the eiffel tower grow in summer",
+  "how tall is the eiffel tower",
+  "eiffel tower facts",
+  "gustave eiffel",
+  "paris france 1889",
+  "champ de mars",
+  "history facts",
+  "weird history",
+  "science history",
+  "timeline twists",
+  "history shorts",
+  "history stories",
+  "history",
+  "history with me"
+ ],
+ "pinned_comment": "Did you expect a massive iron structure to stretch this much in the heat?",
+ "series": "Timeline Twists",
+ "format": "scale",
+ "topic": "The Eiffel Tower Grows Taller in Summer Heat",
+ "idea": "l08-eiffel-summer",
+ "idea_source": "plan",
+ "why": "Combines a world-famous landmark with a surprising physical change that viewers can easily visualize through scale.",
+ "made": "2026-12-09T16:07:07.459359+05:30",
+ "duration": 17.73,
+ "status": "waiting",
+ "caption": "🎬 <b>Loop Short ready</b> · 18 s · Timeline Twists\n<b>Why the Eiffel Tower Grows Taller Every Summer</b>\nHook: “The Eiffel Tower Grows Every Summer ☀️”\nWhy now: Combines a world-famous landmark with a surprising physical change that viewers can easily visualize through scale.\nFact check: high (1 fixes) · source: Eiffel Tower\nFormat: loop · Shots: 1 archive photo · Voice: gemini\n⚠️ shot 1 reused a neighbouring shot\n⚠️ 18 s is long for a loop (aim 5-12 s)\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Minor clarification in Scene 1 to add 'can grow' to accurately reflect that thermal expansion varies based on summer temperatures."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Eiffel Tower",
+   "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+  }
+ ],
+ "warnings": [
+  "shot 1 reused a neighbouring shot",
+  "18 s is long for a loop (aim 5-12 s)"
+ ],
+ "pictures": {
+  "archive": 1
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 475021745,
+  "assets": {
+   "video.mp4": 854897086
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-2062ea0bc776eae4e730/video.mp4"
+  }
+ },
+ "message_id": 90
+}
