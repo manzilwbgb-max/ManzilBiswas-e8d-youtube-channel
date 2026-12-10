@@ -1,17 +1,17 @@
 {
  "story": {
-  "at": "2026-12-09T16:05:55.802903+05:30",
+  "at": "2026-12-10T16:20:56.770315+05:30",
   "ok": true,
-  "title": "Megalodon: Why the Ocean's Greatest Giant Vanished",
-  "id": "20261209-160011-story",
+  "title": "Alfred Nobel: The Premature Obituary That Shaped His Legacy",
+  "id": "20261210-161522-story",
   "error": ""
  },
  "loop": {
-  "at": "2026-12-09T16:07:12.833245+05:30",
-  "ok": true,
-  "title": "Why the Eiffel Tower Grows Taller Every Summer",
-  "id": "20261209-160630-loop",
-  "error": ""
+  "at": "2026-12-10T16:22:22.913302+05:30",
+  "ok": false,
+  "title": "",
+  "id": "",
+  "error": "no shot could be made (no AI video and no pictures)"
  },
  "movie": {
   "at": "2026-12-09T17:54:45.411437+05:30",

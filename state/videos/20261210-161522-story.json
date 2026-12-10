@@ -1,0 +1,72 @@
+{
+ "id": "20261210-161522-story",
+ "kind": "story",
+ "title": "Alfred Nobel: The Premature Obituary That Shaped His Legacy",
+ "description": "Learn the true story behind the Alfred Nobel obituary mistake in 1888. When his brother Ludvig died in France, newspapers mistakenly printed Alfred's death notice and condemned his explosive inventions. Nobel wrote his final will seven years later in Paris, leaving 31 million Swedish kronor to fund humanity's greatest achievements. Would you rewrite your entire life if you read your own headline?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Alfred Nobel: https://en.wikipedia.org/wiki/Alfred_Nobel\n- Nobel Prize: https://en.wikipedia.org/wiki/Nobel_Prize\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #nobelprize #historyfacts",
+ "tags": [
+  "Alfred Nobel obituary",
+  "Alfred Nobel",
+  "Merchant of Death",
+  "Inventor of Dynamite",
+  "Alfred Nobel story",
+  "How was the Nobel Prize created",
+  "Why did Alfred Nobel create the Nobel Prize",
+  "Paris 1888",
+  "1888 premature obituary",
+  "1895 last will",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "history stories",
+  "history with me"
+ ],
+ "pinned_comment": "Would you change your entire legacy if you accidentally read your own bad obituary today?",
+ "series": "Timeline Twists",
+ "format": "trailer",
+ "topic": "Alfred Nobel and the obituary that called him a merchant of death",
+ "idea": "s14-nobel-obituary",
+ "idea_source": "plan",
+ "why": "A shocking tale of legacy, irony, and redemption that resonates deeply across world history audiences.",
+ "made": "2026-12-10T16:20:49.506986+05:30",
+ "duration": 28.03,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 28 s · Timeline Twists\n<b>Alfred Nobel: The Premature Obituary That Shaped His Legacy</b>\nHook: “POV: You read your own death headline in 1888”\nWhy now: A shocking tale of legacy, irony, and redemption that resonates deeply across world history audiences.\nFact check: high (2 fixes) · source: Alfred Nobel\nFormat: trailer · Shots: 2 free AI video, 1 archive photo · Voice: gemini\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)\n⚠️ 1 shot(s) used pictures with camera moves (no AI video left for them)\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Hedged the 1888 premature obituary story in Scene 1 and Scene 2 with 'legend says' and 'allegedly' because historians treat the 'Merchant of Death' obituary story as an unverified myth.",
+   "Corrected Scene 3 to state his bequest of 94% of his fortune as an established historical fact rather than a legend, while keeping the word count within 15% of the original script."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Alfred Nobel",
+   "url": "https://en.wikipedia.org/wiki/Alfred_Nobel"
+  },
+  {
+   "title": "Nobel Prize",
+   "url": "https://en.wikipedia.org/wiki/Nobel_Prize"
+  }
+ ],
+ "warnings": [
+  "free AI video is used up for today",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)",
+  "1 shot(s) used pictures with camera moves (no AI video left for them)"
+ ],
+ "pictures": {
+  "free_video": 2,
+  "archive": 1
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 476524719,
+  "assets": {
+   "video.mp4": 859930515
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-ec42ff26d25d3bef40df/video.mp4"
+  }
+ },
+ "message_id": 93
+}
