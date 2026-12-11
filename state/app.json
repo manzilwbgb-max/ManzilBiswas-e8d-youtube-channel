@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:29:33.804357+05:30",
+ "updated": "2026-12-11T16:01:37.004614+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -42,18 +42,18 @@
  },
  "runs": {
   "story": {
-   "at": "2026-12-10T16:20:56.770315+05:30",
-   "ok": true,
-   "title": "Alfred Nobel: The Premature Obituary That Shaped His Legacy",
-   "id": "20261210-161522-story",
-   "error": ""
-  },
-  "loop": {
-   "at": "2026-12-10T16:22:22.913302+05:30",
+   "at": "2026-12-11T16:00:59.594801+05:30",
    "ok": false,
    "title": "",
    "id": "",
-   "error": "no shot could be made (no AI video and no pictures)"
+   "error": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  },
+  "loop": {
+   "at": "2026-12-11T16:01:36.345994+05:30",
+   "ok": false,
+   "title": "",
+   "id": "",
+   "error": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   },
   "movie": {
    "at": "2026-12-09T17:54:45.411437+05:30",
