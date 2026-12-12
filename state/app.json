@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:21:02.904413+05:30",
+ "updated": "2026-12-12T15:40:27.349035+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -38,22 +38,22 @@
   "month": "2026-12",
   "spent": 0,
   "cap": 10.0,
-  "google_video_down": false
+  "google_video_down": true
  },
  "runs": {
   "story": {
-   "at": "2026-12-11T16:00:59.594801+05:30",
-   "ok": false,
-   "title": "",
-   "id": "",
-   "error": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   "at": "2026-12-12T15:37:52.278061+05:30",
+   "ok": true,
+   "title": "Delhi Durbar 1911: The Secret That Moved India's Capital",
+   "id": "20261212-153240-story",
+   "error": ""
   },
   "loop": {
-   "at": "2026-12-11T16:01:36.345994+05:30",
+   "at": "2026-12-12T15:40:26.719929+05:30",
    "ok": false,
    "title": "",
    "id": "",
-   "error": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   "error": "no shot could be made (no AI video and no pictures)"
   },
   "movie": {
    "at": "2026-12-09T17:54:45.411437+05:30",
@@ -65,6 +65,53 @@
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261212-153240-story",
+    "kind": "story",
+    "title": "Delhi Durbar 1911: The Secret That Moved India's Capital",
+    "topic": "Delhi Durbar 1911: the day India's capital moved to Delhi",
+    "series": "Timeline Twists",
+    "format": "pov",
+    "status": "waiting",
+    "made": "2026-12-12T15:37:46.795158+05:30",
+    "seconds": 29,
+    "usd": 0.0,
+    "engine": "free AI video",
+    "video_id": null,
+    "published": null,
+    "why": "The secretive, dramatic relocation of an entire empire's capital delivers an intense historical twist with strong appeal across Indian and international audiences.",
+    "warnings": [
+     "free AI video is used up for today",
+     "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on F",
+     "shot 3 reused a neighbouring shot"
+    ],
+    "description": "The Delhi Durbar 1911 shocked the world when King George V announced a secret that changed India forever. Gathered at Coronation Park in December 1911, over 100,000 spectators watched the monarch strip Calcutta of its capital status and commission New Delhi from scratch. The decision was hidden from almost the entire colonial government until the moment it was spoken. Did moving the capital really weaken India's independence movement?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Delhi Durbar: https://en.wikipedia.org/wiki/Delhi_Durbar\n- New Delhi: https://en.wikipedia.org/wiki/New_Delhi\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #delhidurbar #historyfacts",
+    "tags": [
+     "Delhi Durbar 1911",
+     "Delhi Durbar",
+     "1911 Delhi Durbar",
+     "Coronation Durbar 1911",
+     "why did india change capital from calcutta to delhi",
+     "how delhi became capital of india",
+     "what happened at delhi durbar 1911",
+     "King George V",
+     "Calcutta capital",
+     "New Delhi history",
+     "Edwin Lutyens",
+     "1911",
+     "history",
+     "history facts",
+     "british raj",
+     "history stories",
+     "history with me"
+    ],
+    "pinned_comment": "Would India's independence movement have played out differently if Calcutta remained the capital?",
+    "public": "",
+    "release": 479362346,
+    "assets": {
+     "video.mp4": 869558083
+    }
+   },
    {
     "id": "20261210-161522-story",
     "kind": "story",
@@ -1232,12 +1279,6 @@
  "ideas": {
   "story": [
    {
-    "topic": "Delhi Durbar 1911: the day India's capital moved to Delhi",
-    "series": "India's Genius",
-    "source": "plan",
-    "date": "2026-12-12"
-   },
-   {
     "topic": "POV: The Black Death reaches your town, 1348",
     "series": "Timeline Twists",
     "source": "plan",
@@ -1266,6 +1307,12 @@
     "series": "India's Genius",
     "source": "plan",
     "date": "2026-12-08"
+   },
+   {
+    "topic": "Vikings never wore horned helmets",
+    "series": "Myth Busters",
+    "source": "plan",
+    "date": "2026-12-09"
    }
   ],
   "loop": [

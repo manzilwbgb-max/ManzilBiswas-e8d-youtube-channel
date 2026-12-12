@@ -1,17 +1,17 @@
 {
  "story": {
-  "at": "2026-12-11T16:00:59.594801+05:30",
-  "ok": false,
-  "title": "",
-  "id": "",
-  "error": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  "at": "2026-12-12T15:37:52.278061+05:30",
+  "ok": true,
+  "title": "Delhi Durbar 1911: The Secret That Moved India's Capital",
+  "id": "20261212-153240-story",
+  "error": ""
  },
  "loop": {
-  "at": "2026-12-11T16:01:36.345994+05:30",
+  "at": "2026-12-12T15:40:26.719929+05:30",
   "ok": false,
   "title": "",
   "id": "",
-  "error": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  "error": "no shot could be made (no AI video and no pictures)"
  },
  "movie": {
   "at": "2026-12-09T17:54:45.411437+05:30",
