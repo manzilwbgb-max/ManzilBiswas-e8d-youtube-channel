@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:57:39.376844+05:30",
+ "updated": "2026-12-12T08:23:56.441912+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -1232,6 +1232,12 @@
  "ideas": {
   "story": [
    {
+    "topic": "Delhi Durbar 1911: the day India's capital moved to Delhi",
+    "series": "India's Genius",
+    "source": "plan",
+    "date": "2026-12-12"
+   },
+   {
     "topic": "POV: The Black Death reaches your town, 1348",
     "series": "Timeline Twists",
     "source": "plan",
@@ -1260,12 +1266,6 @@
     "series": "India's Genius",
     "source": "plan",
     "date": "2026-12-08"
-   },
-   {
-    "topic": "Vikings never wore horned helmets",
-    "series": "Myth Busters",
-    "source": "plan",
-    "date": "2026-12-09"
    }
   ],
   "loop": [
