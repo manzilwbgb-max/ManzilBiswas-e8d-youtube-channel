@@ -1,0 +1,76 @@
+{
+ "id": "20261213-153911-story",
+ "kind": "story",
+ "title": "Black Death 1348: Why Medieval Towns Burned Herbs",
+ "description": "The Black Death in 1348 devastated medieval Europe, but the desperate ways people tried to survive it might surprise you. In 1348 Western Europe, scholars genuinely blamed planetary alignments and toxic breezes, prompting terrified villagers to burn aromatic herbs and wash doorways with spiced vinegar. Historical records show the pandemic killed between thirty to sixty percent of the entire European population before it finally subsided. If you lived in 1348, what would you have done to survive?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Black Death: https://en.wikipedia.org/wiki/Black_Death\n- Medieval medicine: https://en.wikipedia.org/wiki/Medieval_medicine\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #blackdeath #historyfacts",
+ "tags": [
+  "black death 1348",
+  "black death",
+  "the great pestilence",
+  "the black death",
+  "how did people react to the black death",
+  "what caused the black death",
+  "what was the black death",
+  "medieval black death beliefs",
+  "yersinia pestis",
+  "middle ages",
+  "1348",
+  "medieval europe",
+  "history",
+  "history facts",
+  "history shorts",
+  "timeline twists",
+  "history stories",
+  "history with me"
+ ],
+ "pinned_comment": "Knowing what we know today about sanitation, how long do you think you would have survived in 1348?",
+ "series": "Timeline Twists",
+ "format": "pov",
+ "topic": "POV: The Black Death Reaches Your Town, 1348",
+ "idea": "p04-black-death-pov",
+ "idea_source": "plan",
+ "why": "High-stakes immersion into medieval panic and forgotten beliefs that drives intense curiosity while remaining fully advertiser-friendly.",
+ "made": "2026-12-13T15:44:23.468487+05:30",
+ "duration": 27.5,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 28 s · Timeline Twists\n<b>Black Death 1348: Why Medieval Towns Burned Herbs</b>\nHook: “POV: The Black Death reaches your town, 1348”\nWhy now: High-stakes immersion into medieval panic and forgotten beliefs that drives intense curiosity while remaining fully advertiser-friendly.\nFact check: high (3 fixes) · source: Black Death\nFormat: pov · Shots: 1 free AI video · Voice: gemini\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video is off or unavailable)\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Verified all claims against the historical record and source text: physicians in 1348 (such as the Medical Faculty of Paris and Simon de Covino) explicitly attributed the plague to the astrological conjunction of planets corrupting the air (miasma theory).",
+   "Confirmed the historical use of aromatic herbs and vinegar to counter corrupt air, and the biological reality of Yersinia pestis transmission via fleas harbored in bedding and clothing.",
+   "Retained original narration, prompts, and title as all claims are historically sound and well-grounded."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Black Death",
+   "url": "https://en.wikipedia.org/wiki/Black_Death"
+  },
+  {
+   "title": "Medieval medicine",
+   "url": "https://en.wikipedia.org/wiki/Medieval_medicine"
+  }
+ ],
+ "warnings": [
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)",
+  "free AI video is used up for today",
+  "AI video unavailable (AI video is off or unavailable)",
+  "shot 1 reused a neighbouring shot",
+  "shot 3 reused a neighbouring shot"
+ ],
+ "pictures": {
+  "free_video": 1
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 480289529,
+  "assets": {
+   "video.mp4": 874083772
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-f174af5ed0f57e93a1d8/video.mp4"
+  }
+ },
+ "message_id": 101
+}
