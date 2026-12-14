@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:56:48.570959+05:30",
+ "updated": "2026-12-14T16:32:46.103478+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -38,18 +38,18 @@
   "month": "2026-12",
   "spent": 0,
   "cap": 10.0,
-  "google_video_down": false
+  "google_video_down": true
  },
  "runs": {
   "story": {
-   "at": "2026-12-13T15:44:31.709710+05:30",
+   "at": "2026-12-14T16:23:44.562765+05:30",
    "ok": true,
-   "title": "Black Death 1348: Why Medieval Towns Burned Herbs",
-   "id": "20261213-153911-story",
+   "title": "South Pole Race 1911: The Fatal Choice That Decided It",
+   "id": "20261214-161819-story",
    "error": ""
   },
   "loop": {
-   "at": "2026-12-13T15:46:50.641035+05:30",
+   "at": "2026-12-14T16:32:45.489690+05:30",
    "ok": false,
    "title": "",
    "id": "",
@@ -65,6 +65,53 @@
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261214-161819-story",
+    "kind": "story",
+    "title": "South Pole Race 1911: The Fatal Choice That Decided It",
+    "topic": "The race to the South Pole (14 December 1911)",
+    "series": "Timeline Twists",
+    "format": "trailer",
+    "status": "waiting",
+    "made": "2026-12-14T16:23:37.764879+05:30",
+    "seconds": 30,
+    "usd": 0.0,
+    "engine": "free AI video",
+    "video_id": null,
+    "published": null,
+    "why": "A high-stakes survival race contrasting experimental motors against indigenous Arctic dog sledding delivers intense cinematic drama.",
+    "warnings": [
+     "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tie",
+     "free AI video is used up for today",
+     "AI video unavailable (AI video is off or unavailable)"
+    ],
+    "description": "The race to the South Pole in 1911 came down to a single fatal decision. In Antarctica, Norwegian explorer Roald Amundsen reached 90 degrees south on 14 December 1911 after secretly redirecting his ship Fram from the Arctic. Robert Falcon Scott reached the pole thirty-four days later, only to freeze on the return journey just eleven miles from a massive supply depot. Could Scott have survived if he had relied on sled dogs instead?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Amundsen's South Pole expedition: https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition\n- Terra Nova Expedition: https://en.wikipedia.org/wiki/Terra_Nova_Expedition\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #southpole #historyfacts",
+    "tags": [
+     "race to the south pole",
+     "south pole race 1911",
+     "amundsen vs scott",
+     "conquest of the south pole",
+     "why did amundsen beat scott",
+     "who reached the south pole first",
+     "how did scott die in antarctica",
+     "roald amundsen",
+     "robert falcon scott",
+     "antarctica 1911",
+     "terra nova expedition",
+     "history",
+     "history facts",
+     "history shorts",
+     "polar exploration",
+     "history stories",
+     "history with me"
+    ],
+    "pinned_comment": "If Scott had swallowed his naval pride and copied Amundsen's dog sledges, would his entire team have made it home?",
+    "public": "",
+    "release": 481491398,
+    "assets": {
+     "video.mp4": 879200087
+    }
+   },
    {
     "id": "20261213-153911-story",
     "kind": "story",
@@ -1327,12 +1374,6 @@
  "ideas": {
   "story": [
    {
-    "topic": "The race to the South Pole (14 December 1911)",
-    "series": "Timeline Twists",
-    "source": "plan",
-    "date": "2026-12-14"
-   },
-   {
     "topic": "POV: You're watching Apollo 11 launch, 16 July 1969",
     "series": "Timeline Twists",
     "source": "plan",
@@ -1361,6 +1402,12 @@
     "series": "Myth Busters",
     "source": "plan",
     "date": "2026-12-09"
+   },
+   {
+    "topic": "Titanoboa, a snake as long as a bus",
+    "series": "Prehistoric Giants",
+    "source": "plan",
+    "date": "2026-12-11"
    }
   ],
   "loop": [
