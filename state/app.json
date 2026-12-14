@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:37:33.735970+05:30",
+ "updated": "2026-12-14T08:28:01.172036+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -1327,6 +1327,12 @@
  "ideas": {
   "story": [
    {
+    "topic": "The race to the South Pole (14 December 1911)",
+    "series": "Timeline Twists",
+    "source": "plan",
+    "date": "2026-12-14"
+   },
+   {
     "topic": "POV: You're watching Apollo 11 launch, 16 July 1969",
     "series": "Timeline Twists",
     "source": "plan",
@@ -1355,12 +1361,6 @@
     "series": "Myth Busters",
     "source": "plan",
     "date": "2026-12-09"
-   },
-   {
-    "topic": "Titanoboa, a snake as long as a bus",
-    "series": "Prehistoric Giants",
-    "source": "plan",
-    "date": "2026-12-11"
    }
   ],
   "loop": [
