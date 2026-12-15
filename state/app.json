@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:34:46.709712+05:30",
+ "updated": "2026-12-15T16:08:20.936454+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -38,18 +38,18 @@
   "month": "2026-12",
   "spent": 0,
   "cap": 10.0,
-  "google_video_down": false
+  "google_video_down": true
  },
  "runs": {
   "story": {
-   "at": "2026-12-14T16:23:44.562765+05:30",
-   "ok": true,
-   "title": "South Pole Race 1911: The Fatal Choice That Decided It",
-   "id": "20261214-161819-story",
-   "error": ""
+   "at": "2026-12-15T16:04:59.918423+05:30",
+   "ok": false,
+   "title": "",
+   "id": "",
+   "error": "no shot could be made (no AI video and no pictures)"
   },
   "loop": {
-   "at": "2026-12-14T16:32:45.489690+05:30",
+   "at": "2026-12-15T16:08:20.333887+05:30",
    "ok": false,
    "title": "",
    "id": "",
