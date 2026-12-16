@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:08:58.308412+05:30",
+ "updated": "2026-12-17T00:17:41.452490+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -1422,6 +1422,12 @@
  "ideas": {
   "story": [
    {
+    "topic": "The first powered flight lasted 12 seconds (17 December 1903)",
+    "series": "Timeline Twists",
+    "source": "plan",
+    "date": "2026-12-17"
+   },
+   {
     "topic": "POV: You're watching Apollo 11 launch, 16 July 1969",
     "series": "Timeline Twists",
     "source": "plan",
@@ -1450,12 +1456,6 @@
     "series": "Prehistoric Giants",
     "source": "plan",
     "date": "2026-12-11"
-   },
-   {
-    "topic": "Gobekli Tepe, a temple older than farming",
-    "series": "Dig Discoveries",
-    "source": "plan",
-    "date": "2026-12-13"
    }
   ],
   "loop": [
