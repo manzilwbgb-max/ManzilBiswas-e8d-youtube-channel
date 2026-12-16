@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:28:46.026070+05:30",
+ "updated": "2026-12-16T15:23:18.626698+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -38,18 +38,18 @@
   "month": "2026-12",
   "spent": 0,
   "cap": 10.0,
-  "google_video_down": false
+  "google_video_down": true
  },
  "runs": {
   "story": {
-   "at": "2026-12-15T16:04:59.918423+05:30",
-   "ok": false,
-   "title": "",
-   "id": "",
-   "error": "no shot could be made (no AI video and no pictures)"
+   "at": "2026-12-16T15:16:13.739268+05:30",
+   "ok": true,
+   "title": "Antikythera Mechanism: The 2,000-Year-Old Computer",
+   "id": "20261216-151042-story",
+   "error": ""
   },
   "loop": {
-   "at": "2026-12-15T16:08:20.333887+05:30",
+   "at": "2026-12-16T15:23:18.163058+05:30",
    "ok": false,
    "title": "",
    "id": "",
@@ -65,6 +65,54 @@
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261216-151042-story",
+    "kind": "story",
+    "title": "Antikythera Mechanism: The 2,000-Year-Old Computer",
+    "topic": "The Antikythera mechanism, a 2,000-year-old computer",
+    "series": "Dig Discoveries",
+    "format": "trailer",
+    "status": "waiting",
+    "made": "2026-12-16T15:16:07.749034+05:30",
+    "seconds": 28,
+    "usd": 0.0,
+    "engine": "free AI video",
+    "video_id": null,
+    "published": null,
+    "why": "A 2,000-year-old mechanical computer recovered from an ancient shipwreck taps directly into global fascination with lost ancient technology.",
+    "warnings": [
+     "free AI video is used up for today",
+     "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tie",
+     "shot 3 reused a neighbouring shot"
+    ],
+    "description": "The Antikythera mechanism was discovered deep inside a Roman shipwreck off the Greek coast. In 1901, sponge divers off Antikythera island retrieved a calcified lump that archaeologist Valerios Stais later found packed with precision gear wheels. Modern scans revealed it calculated lunar orbits using theories linked to the ancient astronomer Hipparchus. Did ancient civilizations build other mechanical computers we have yet to find?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Antikythera mechanism: https://en.wikipedia.org/wiki/Antikythera_mechanism\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #antikythera #archaeology",
+    "tags": [
+     "Antikythera mechanism",
+     "Antikythera computer",
+     "ancient Greek computer",
+     "what is the antikythera mechanism",
+     "how did the antikythera mechanism work",
+     "who built the antikythera mechanism",
+     "Valerios Stais",
+     "Antikythera shipwreck",
+     "Greece 1901",
+     "ancient Greece inventions",
+     "history",
+     "history facts",
+     "weird history",
+     "history shorts",
+     "archaeology",
+     "ancient history",
+     "ancient discoveries",
+     "history with me"
+    ],
+    "pinned_comment": "If gear technology this advanced existed 2,000 years ago, why did humanity take another 1,400 years to reinvent it?",
+    "public": "",
+    "release": 484563044,
+    "assets": {
+     "video.mp4": 889752277
+    }
+   },
    {
     "id": "20261214-161819-story",
     "kind": "story",
@@ -1386,12 +1434,6 @@
     "date": "2026-12-04"
    },
    {
-    "topic": "The Antikythera mechanism, a 2,000-year-old computer",
-    "series": "Dig Discoveries",
-    "source": "plan",
-    "date": "2026-12-05"
-   },
-   {
     "topic": "How India gave the world zero",
     "series": "India's Genius",
     "source": "plan",
@@ -1408,6 +1450,12 @@
     "series": "Prehistoric Giants",
     "source": "plan",
     "date": "2026-12-11"
+   },
+   {
+    "topic": "Gobekli Tepe, a temple older than farming",
+    "series": "Dig Discoveries",
+    "source": "plan",
+    "date": "2026-12-13"
    }
   ],
   "loop": [

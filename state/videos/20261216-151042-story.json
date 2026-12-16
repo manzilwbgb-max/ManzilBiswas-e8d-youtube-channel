@@ -1,0 +1,70 @@
+{
+ "id": "20261216-151042-story",
+ "kind": "story",
+ "title": "Antikythera Mechanism: The 2,000-Year-Old Computer",
+ "description": "The Antikythera mechanism was discovered deep inside a Roman shipwreck off the Greek coast. In 1901, sponge divers off Antikythera island retrieved a calcified lump that archaeologist Valerios Stais later found packed with precision gear wheels. Modern scans revealed it calculated lunar orbits using theories linked to the ancient astronomer Hipparchus. Did ancient civilizations build other mechanical computers we have yet to find?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Antikythera mechanism: https://en.wikipedia.org/wiki/Antikythera_mechanism\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #antikythera #archaeology",
+ "tags": [
+  "Antikythera mechanism",
+  "Antikythera computer",
+  "ancient Greek computer",
+  "what is the antikythera mechanism",
+  "how did the antikythera mechanism work",
+  "who built the antikythera mechanism",
+  "Valerios Stais",
+  "Antikythera shipwreck",
+  "Greece 1901",
+  "ancient Greece inventions",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "archaeology",
+  "ancient history",
+  "ancient discoveries",
+  "history with me"
+ ],
+ "pinned_comment": "If gear technology this advanced existed 2,000 years ago, why did humanity take another 1,400 years to reinvent it?",
+ "series": "Dig Discoveries",
+ "format": "trailer",
+ "topic": "The Antikythera mechanism, a 2,000-year-old computer",
+ "idea": "s09-antikythera",
+ "idea_source": "plan",
+ "why": "A 2,000-year-old mechanical computer recovered from an ancient shipwreck taps directly into global fascination with lost ancient technology.",
+ "made": "2026-12-16T15:16:07.749034+05:30",
+ "duration": 27.84,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 28 s · Dig Discoveries\n<b>Antikythera Mechanism: The 2,000-Year-Old Computer</b>\nHook: “1901: Divers find an impossible machine”\nWhy now: A 2,000-year-old mechanical computer recovered from an ancient shipwreck taps directly into global fascination with lost ancient technology.\nFact check: high (3 fixes) · source: Antikythera mechanism\nFormat: trailer · Shots: 2 free AI video · Voice: gemini\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))\n⚠️ shot 3 reused a neighbouring shot\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Scene 1: Replaced 'impossible bronze computer' with 'astonishing bronze computer' attributed to Greek scientists, and corrected the year in the image prompt from 1900 to 1901 since the mechanism itself was retrieved in 1901.",
+   "Scene 2: Replaced 'track planets' with 'track celestial bodies', as the mechanism definitively tracked the Sun and Moon while planetary gear tracking remains a scholarly hypothesis/speculation.",
+   "Scene 3: Updated 'over a thousand years' to 'nearly fifteen hundred years' to accurately reflect the source text timeline (similar mechanical complexity did not reappear until 14th-century Western Europe)."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Antikythera mechanism",
+   "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+  }
+ ],
+ "warnings": [
+  "free AI video is used up for today",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))",
+  "shot 3 reused a neighbouring shot"
+ ],
+ "pictures": {
+  "free_video": 2
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 484563044,
+  "assets": {
+   "video.mp4": 889752277
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-526ff1a2aff3143e43a1/video.mp4"
+  }
+ },
+ "message_id": 112
+}
