@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:50:57.256006+05:30",
+ "updated": "2026-12-17T15:13:58.920672+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -38,18 +38,18 @@
   "month": "2026-12",
   "spent": 0,
   "cap": 10.0,
-  "google_video_down": false
+  "google_video_down": true
  },
  "runs": {
   "story": {
-   "at": "2026-12-16T15:16:13.739268+05:30",
+   "at": "2026-12-17T15:09:39.709312+05:30",
    "ok": true,
-   "title": "Antikythera Mechanism: The 2,000-Year-Old Computer",
-   "id": "20261216-151042-story",
+   "title": "Wright Brothers 1903: The 12 Seconds That Changed Earth",
+   "id": "20261217-150736-story",
    "error": ""
   },
   "loop": {
-   "at": "2026-12-16T15:23:18.163058+05:30",
+   "at": "2026-12-17T15:13:58.312429+05:30",
    "ok": false,
    "title": "",
    "id": "",
@@ -65,6 +65,54 @@
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261217-150736-story",
+    "kind": "story",
+    "title": "Wright Brothers 1903: The 12 Seconds That Changed Earth",
+    "topic": "The first powered flight lasted 12 seconds (17 December 1903)",
+    "series": "Timeline Twists",
+    "format": "pov",
+    "status": "waiting",
+    "made": "2026-12-17T15:09:31.818155+05:30",
+    "seconds": 27,
+    "usd": 0.0,
+    "engine": "archive photos",
+    "video_id": null,
+    "published": null,
+    "why": "The visceral, freezing sensory experience of lying prone on the Flyer for twelve world-changing seconds creates an unforgettable immersive hook.",
+    "warnings": [
+     "free AI video is used up for today",
+     "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on F",
+     "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tie"
+    ],
+    "description": "The first powered flight lasted just 12 seconds in 1903. On December 17, 1903, at Kill Devil Hills, North Carolina, Orville and Wilbur Wright conquered the sky with a home-built twelve-horsepower biplane. The lightweight fabric covering their wings was 'Pride of the West' cotton muslin, an ordinary material used for women's underwear. Would you have risked your life lying belly-down on this fragile frame?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Wright Flyer: https://en.wikipedia.org/wiki/Wright_Flyer\n- Wright brothers: https://en.wikipedia.org/wiki/Wright_brothers\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #aviation #historyfacts",
+    "tags": [
+     "first powered flight",
+     "wright flyer",
+     "wright brothers 1903",
+     "wright brothers flight",
+     "first flight in history",
+     "how long was the first flight",
+     "who invented the airplane",
+     "first controlled flight 1903",
+     "kill devil hills 1903",
+     "orville wright",
+     "wilbur wright",
+     "kitty hawk north carolina",
+     "history",
+     "history facts",
+     "aviation history",
+     "history shorts",
+     "history stories",
+     "history with me"
+    ],
+    "pinned_comment": "Would you have laid belly-down on a 12-horsepower homemade engine in freezing gale winds?",
+    "public": "",
+    "release": 486130106,
+    "assets": {
+     "video.mp4": 895085134
+    }
+   },
    {
     "id": "20261216-151042-story",
     "kind": "story",
@@ -1422,12 +1470,6 @@
  "ideas": {
   "story": [
    {
-    "topic": "The first powered flight lasted 12 seconds (17 December 1903)",
-    "series": "Timeline Twists",
-    "source": "plan",
-    "date": "2026-12-17"
-   },
-   {
     "topic": "POV: You're watching Apollo 11 launch, 16 July 1969",
     "series": "Timeline Twists",
     "source": "plan",
@@ -1456,6 +1498,12 @@
     "series": "Prehistoric Giants",
     "source": "plan",
     "date": "2026-12-11"
+   },
+   {
+    "topic": "Gobekli Tepe, a temple older than farming",
+    "series": "Dig Discoveries",
+    "source": "plan",
+    "date": "2026-12-13"
    }
   ],
   "loop": [

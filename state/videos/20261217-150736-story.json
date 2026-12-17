@@ -1,0 +1,75 @@
+{
+ "id": "20261217-150736-story",
+ "kind": "story",
+ "title": "Wright Brothers 1903: The 12 Seconds That Changed Earth",
+ "description": "The first powered flight lasted just 12 seconds in 1903. On December 17, 1903, at Kill Devil Hills, North Carolina, Orville and Wilbur Wright conquered the sky with a home-built twelve-horsepower biplane. The lightweight fabric covering their wings was 'Pride of the West' cotton muslin, an ordinary material used for women's underwear. Would you have risked your life lying belly-down on this fragile frame?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Wright Flyer: https://en.wikipedia.org/wiki/Wright_Flyer\n- Wright brothers: https://en.wikipedia.org/wiki/Wright_brothers\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #aviation #historyfacts",
+ "tags": [
+  "first powered flight",
+  "wright flyer",
+  "wright brothers 1903",
+  "wright brothers flight",
+  "first flight in history",
+  "how long was the first flight",
+  "who invented the airplane",
+  "first controlled flight 1903",
+  "kill devil hills 1903",
+  "orville wright",
+  "wilbur wright",
+  "kitty hawk north carolina",
+  "history",
+  "history facts",
+  "aviation history",
+  "history shorts",
+  "history stories",
+  "history with me"
+ ],
+ "pinned_comment": "Would you have laid belly-down on a 12-horsepower homemade engine in freezing gale winds?",
+ "series": "Timeline Twists",
+ "format": "pov",
+ "topic": "The first powered flight lasted 12 seconds (17 December 1903)",
+ "idea": "s21-wright-flight",
+ "idea_source": "plan",
+ "why": "The visceral, freezing sensory experience of lying prone on the Flyer for twelve world-changing seconds creates an unforgettable immersive hook.",
+ "made": "2026-12-17T15:09:31.818155+05:30",
+ "duration": 27.22,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 27 s · Timeline Twists\n<b>Wright Brothers 1903: The 12 Seconds That Changed Earth</b>\nHook: “POV: You fly for the first time, 1903”\nWhy now: The visceral, freezing sensory experience of lying prone on the Flyer for twelve world-changing seconds creates an unforgettable immersive hook.\nFact check: high (2 fixes) · source: Wright Flyer\nFormat: pov · Shots: 2 archive photo · Voice: gemini\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Corrected Scene 3 narration: the Flyer was not wrecked minutes after the initial 12-second flight, nor did it touch down completely unbroken on its final flight. The brothers completed four flights that day, reaching 852 feet on the fourth flight, before a sudden gust of wind flipped and wrecked the grounded aircraft minutes later.",
+   "Updated Scene 3 image prompt to show the Flyer resting on the ground after landing before being caught and flipped by the gale, rather than flipping while the pilot is still skidding to a stop at the controls."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Wright Flyer",
+   "url": "https://en.wikipedia.org/wiki/Wright_Flyer"
+  },
+  {
+   "title": "Wright brothers",
+   "url": "https://en.wikipedia.org/wiki/Wright_brothers"
+  }
+ ],
+ "warnings": [
+  "free AI video is used up for today",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))",
+  "shot 3 reused a neighbouring shot",
+  "2 shot(s) used pictures with camera moves (no AI video left for them)"
+ ],
+ "pictures": {
+  "archive": 2
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 486130106,
+  "assets": {
+   "video.mp4": 895085134
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-fcf98eaa471603ff965e/video.mp4"
+  }
+ },
+ "message_id": 118
+}
