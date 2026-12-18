@@ -1,0 +1,76 @@
+{
+ "id": "20261218-210017-story",
+ "kind": "story",
+ "title": "How Ancient India Invented Zero and Changed Math",
+ "description": "How India gave the world zero is the story of mathematician Brahmagupta. In 628 CE in Bhinmal, Rajasthan, he authored the Brahmasphutasiddhanta, establishing formal arithmetic rules for zero and negative numbers. His texts were later taken to Baghdad and translated into Arabic, laying the foundation for modern global mathematics. Can you imagine digital technology existing without the number zero?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Brahmagupta: https://en.wikipedia.org/wiki/Brahmagupta\n- 0: https://en.wikipedia.org/wiki/0\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #india #indianhistory",
+ "tags": [
+  "how india gave the world zero",
+  "history of zero",
+  "brahmagupta zero",
+  "who invented zero",
+  "invention of zero in india",
+  "brahmasphutasiddhanta",
+  "ancient indian mathematics",
+  "brahmagupta 628 ad",
+  "bhinmal rajasthan history",
+  "ancient india inventions",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "indian history",
+  "ancient india",
+  "india history facts",
+  "history with me"
+ ],
+ "pinned_comment": "Brahmagupta also established the rules for negative numbers in 628 AD. What ancient Indian invention surprises you the most?",
+ "series": "India's Genius",
+ "format": "trailer",
+ "topic": "How India gave the world zero",
+ "idea": "s12-zero",
+ "idea_source": "plan",
+ "why": "Diversifies series content with ancient Indian genius, appealing to core audience demographics in India and globally.",
+ "made": "2026-12-18T21:06:26.097000+05:30",
+ "duration": 30.0,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 30 s · India's Genius\n<b>How Ancient India Invented Zero and Changed Math</b>\nHook: “In 628 AD, one man gave the world zero.”\nWhy now: Diversifies series content with ancient Indian genius, appealing to core audience demographics in India and globally.\nFact check: high (3 fixes) · source: Brahmagupta\nFormat: trailer · Shots: 1 free AI video · Voice: gemini\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video is off or unavailable)\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Scene 1: Clarified that earlier cultures used placeholders (such as the Babylonians and Maya), while Brahmagupta was the first to formalize zero as a distinct number with operational arithmetic rules.",
+   "Scene 2: Rephrased 'He gave zero mathematical rules' to 'He established the formal rules for zero' to eliminate the linguistic ambiguity where 'gave zero rules' could be misconstrued as 'gave no rules'.",
+   "Scene 3: Adjusted phrasing slightly to maintain exact word count constraints while preserving the punchy summary."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Brahmagupta",
+   "url": "https://en.wikipedia.org/wiki/Brahmagupta"
+  },
+  {
+   "title": "0",
+   "url": "https://en.wikipedia.org/wiki/0"
+  }
+ ],
+ "warnings": [
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))",
+  "free AI video is used up for today",
+  "AI video unavailable (AI video is off or unavailable)",
+  "shot 1 reused a neighbouring shot",
+  "shot 3 reused a neighbouring shot"
+ ],
+ "pictures": {
+  "free_video": 1
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 488103968,
+  "assets": {
+   "video.mp4": 901760157
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-c17f70c7986fe67dca78/video.mp4"
+  }
+ },
+ "message_id": 121
+}

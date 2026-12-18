@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:17:00.757953+05:30",
+ "updated": "2026-12-18T21:18:01.485791+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -38,18 +38,18 @@
   "month": "2026-12",
   "spent": 0,
   "cap": 10.0,
-  "google_video_down": false
+  "google_video_down": true
  },
  "runs": {
   "story": {
-   "at": "2026-12-17T15:09:39.709312+05:30",
+   "at": "2026-12-18T21:06:35.337937+05:30",
    "ok": true,
-   "title": "Wright Brothers 1903: The 12 Seconds That Changed Earth",
-   "id": "20261217-150736-story",
+   "title": "How Ancient India Invented Zero and Changed Math",
+   "id": "20261218-210017-story",
    "error": ""
   },
   "loop": {
-   "at": "2026-12-17T15:13:58.312429+05:30",
+   "at": "2026-12-18T21:18:00.970068+05:30",
    "ok": false,
    "title": "",
    "id": "",
@@ -65,6 +65,54 @@
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261218-210017-story",
+    "kind": "story",
+    "title": "How Ancient India Invented Zero and Changed Math",
+    "topic": "How India gave the world zero",
+    "series": "India's Genius",
+    "format": "trailer",
+    "status": "waiting",
+    "made": "2026-12-18T21:06:26.097000+05:30",
+    "seconds": 30,
+    "usd": 0.0,
+    "engine": "free AI video",
+    "video_id": null,
+    "published": null,
+    "why": "Diversifies series content with ancient Indian genius, appealing to core audience demographics in India and globally.",
+    "warnings": [
+     "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tie",
+     "free AI video is used up for today",
+     "AI video unavailable (AI video is off or unavailable)"
+    ],
+    "description": "How India gave the world zero is the story of mathematician Brahmagupta. In 628 CE in Bhinmal, Rajasthan, he authored the Brahmasphutasiddhanta, establishing formal arithmetic rules for zero and negative numbers. His texts were later taken to Baghdad and translated into Arabic, laying the foundation for modern global mathematics. Can you imagine digital technology existing without the number zero?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Brahmagupta: https://en.wikipedia.org/wiki/Brahmagupta\n- 0: https://en.wikipedia.org/wiki/0\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #india #indianhistory",
+    "tags": [
+     "how india gave the world zero",
+     "history of zero",
+     "brahmagupta zero",
+     "who invented zero",
+     "invention of zero in india",
+     "brahmasphutasiddhanta",
+     "ancient indian mathematics",
+     "brahmagupta 628 ad",
+     "bhinmal rajasthan history",
+     "ancient india inventions",
+     "history",
+     "history facts",
+     "weird history",
+     "history shorts",
+     "indian history",
+     "ancient india",
+     "india history facts",
+     "history with me"
+    ],
+    "pinned_comment": "Brahmagupta also established the rules for negative numbers in 628 AD. What ancient Indian invention surprises you the most?",
+    "public": "",
+    "release": 488103968,
+    "assets": {
+     "video.mp4": 901760157
+    }
+   },
    {
     "id": "20261217-150736-story",
     "kind": "story",
@@ -1482,12 +1530,6 @@
     "date": "2026-12-04"
    },
    {
-    "topic": "How India gave the world zero",
-    "series": "India's Genius",
-    "source": "plan",
-    "date": "2026-12-08"
-   },
-   {
     "topic": "Vikings never wore horned helmets",
     "series": "Myth Busters",
     "source": "plan",
@@ -1504,6 +1546,12 @@
     "series": "Dig Discoveries",
     "source": "plan",
     "date": "2026-12-13"
+   },
+   {
+    "topic": "Wojtek, the bear who served in the Polish army",
+    "series": "World War Stories",
+    "source": "plan",
+    "date": "2026-12-15"
    }
   ],
   "loop": [
