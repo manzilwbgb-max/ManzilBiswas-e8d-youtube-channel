@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:28:51.043408+05:30",
+ "updated": "2026-12-19T20:22:43.676514+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -38,18 +38,18 @@
   "month": "2026-12",
   "spent": 0,
   "cap": 10.0,
-  "google_video_down": false
+  "google_video_down": true
  },
  "runs": {
   "story": {
-   "at": "2026-12-18T21:06:35.337937+05:30",
+   "at": "2026-12-19T20:16:02.384088+05:30",
    "ok": true,
-   "title": "How Ancient India Invented Zero and Changed Math",
-   "id": "20261218-210017-story",
+   "title": "Apollo 11 Launch 1969: The Shockwave Hit Miles Away",
+   "id": "20261219-201445-story",
    "error": ""
   },
   "loop": {
-   "at": "2026-12-18T21:18:00.970068+05:30",
+   "at": "2026-12-19T20:22:42.927452+05:30",
    "ok": false,
    "title": "",
    "id": "",
@@ -65,6 +65,53 @@
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261219-201445-story",
+    "kind": "story",
+    "title": "Apollo 11 Launch 1969: The Shockwave Hit Miles Away",
+    "topic": "POV: You're watching Apollo 11 launch, 16 July 1969",
+    "series": "Timeline Twists",
+    "format": "pov",
+    "status": "waiting",
+    "made": "2026-12-19T20:15:54.217515+05:30",
+    "seconds": 25,
+    "usd": 0.0,
+    "engine": "archive photos",
+    "video_id": null,
+    "published": null,
+    "why": "High-tension sensory immersion with universal global recognition and cinematic visual contrast.",
+    "warnings": [
+     "free AI video is used up for today",
+     "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tie",
+     "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on F"
+    ],
+    "description": "This is what the Apollo 11 launch felt like from the ground in 1969. On July 16, 1969, nearly one million people gathered along the beaches and causeways of Cape Canaveral, Florida, to watch Neil Armstrong, Buzz Aldrin, and Michael Collins blast off aboard the Saturn V. Its five F-1 engines generated such catastrophic acoustic energy that the shockwave shook the ground miles away and rattled spectators' bones. Would you have stood this close to the most powerful rocket ever flown to the Moon?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Apollo 11: https://en.wikipedia.org/wiki/Apollo_11\n- Saturn V: https://en.wikipedia.org/wiki/Saturn_V\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #apollo11 #historyfacts",
+    "tags": [
+     "Apollo 11 launch",
+     "Apollo 11 launch 1969",
+     "Saturn V launch",
+     "Apollo 11 shockwave",
+     "what did apollo 11 feel like",
+     "how loud was saturn v",
+     "what was apollo 11 launch like",
+     "Apollo 11 crowd",
+     "Neil Armstrong 1969",
+     "Cape Canaveral 1969",
+     "NASA Space Race",
+     "Space Race history",
+     "history",
+     "history facts",
+     "history shorts",
+     "history stories",
+     "history with me"
+    ],
+    "pinned_comment": "If you were standing on that Florida causeway in 1969, what would you have felt watching three men ride that pillar of fire?",
+    "public": "",
+    "release": 489167988,
+    "assets": {
+     "video.mp4": 906368719
+    }
+   },
    {
     "id": "20261218-210017-story",
     "kind": "story",
@@ -1518,12 +1565,6 @@
  "ideas": {
   "story": [
    {
-    "topic": "POV: You're watching Apollo 11 launch, 16 July 1969",
-    "series": "Timeline Twists",
-    "source": "plan",
-    "date": "2026-12-01"
-   },
-   {
     "topic": "The Ghost Army of World War II",
     "series": "World War Stories",
     "source": "plan",
@@ -1552,6 +1593,12 @@
     "series": "World War Stories",
     "source": "plan",
     "date": "2026-12-15"
+   },
+   {
+    "topic": "Medieval people did not think the Earth was flat",
+    "series": "Myth Busters",
+    "source": "plan",
+    "date": "2026-12-16"
    }
   ],
   "loop": [

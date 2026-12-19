@@ -1,0 +1,75 @@
+{
+ "id": "20261219-201445-story",
+ "kind": "story",
+ "title": "Apollo 11 Launch 1969: The Shockwave Hit Miles Away",
+ "description": "This is what the Apollo 11 launch felt like from the ground in 1969. On July 16, 1969, nearly one million people gathered along the beaches and causeways of Cape Canaveral, Florida, to watch Neil Armstrong, Buzz Aldrin, and Michael Collins blast off aboard the Saturn V. Its five F-1 engines generated such catastrophic acoustic energy that the shockwave shook the ground miles away and rattled spectators' bones. Would you have stood this close to the most powerful rocket ever flown to the Moon?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Apollo 11: https://en.wikipedia.org/wiki/Apollo_11\n- Saturn V: https://en.wikipedia.org/wiki/Saturn_V\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #apollo11 #historyfacts",
+ "tags": [
+  "Apollo 11 launch",
+  "Apollo 11 launch 1969",
+  "Saturn V launch",
+  "Apollo 11 shockwave",
+  "what did apollo 11 feel like",
+  "how loud was saturn v",
+  "what was apollo 11 launch like",
+  "Apollo 11 crowd",
+  "Neil Armstrong 1969",
+  "Cape Canaveral 1969",
+  "NASA Space Race",
+  "Space Race history",
+  "history",
+  "history facts",
+  "history shorts",
+  "history stories",
+  "history with me"
+ ],
+ "pinned_comment": "If you were standing on that Florida causeway in 1969, what would you have felt watching three men ride that pillar of fire?",
+ "series": "Timeline Twists",
+ "format": "pov",
+ "topic": "POV: You're watching Apollo 11 launch, 16 July 1969",
+ "idea": "p05-apollo11-pov",
+ "idea_source": "plan",
+ "why": "High-tension sensory immersion with universal global recognition and cinematic visual contrast.",
+ "made": "2026-12-19T20:15:54.217515+05:30",
+ "duration": 25.29,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 25 s · Timeline Twists\n<b>Apollo 11 Launch 1969: The Shockwave Hit Miles Away</b>\nHook: “POV: Watching Apollo 11 Launch, 1969”\nWhy now: High-tension sensory immersion with universal global recognition and cinematic visual contrast.\nFact check: high (2 fixes) · source: Apollo 11\nFormat: pov · Shots: 1 archive photo · Voice: gemini\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Scene 2: Clarified thrust to 'over thirty-four million newtons' to accurately reflect Saturn V's 34.5 meganewton sea-level rating.",
+   "Scene 3: Corrected the rocket's height from 'three-hundred-foot' to 'three-hundred-sixty-foot' (actual Saturn V height was 363 feet / 110.6 m), while keeping word count within 15% of original."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Apollo 11",
+   "url": "https://en.wikipedia.org/wiki/Apollo_11"
+  },
+  {
+   "title": "Saturn V",
+   "url": "https://en.wikipedia.org/wiki/Saturn_V"
+  }
+ ],
+ "warnings": [
+  "free AI video is used up for today",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)",
+  "shot 2 reused a neighbouring shot",
+  "shot 3 reused a neighbouring shot",
+  "1 shot(s) used pictures with camera moves (no AI video left for them)"
+ ],
+ "pictures": {
+  "archive": 1
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 489167988,
+  "assets": {
+   "video.mp4": 906368719
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-af9edc7fa19837a515d1/video.mp4"
+  }
+ },
+ "message_id": 124
+}
