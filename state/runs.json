@@ -14,10 +14,10 @@
   "error": "no shot could be made (no AI video and no pictures)"
  },
  "movie": {
-  "at": "2026-12-09T17:54:45.411437+05:30",
-  "ok": false,
-  "title": "",
-  "id": "",
-  "error": "Gemini refused: today's free allowance is used up (it refills at about 1:30 pm India time); billing removes this limit"
+  "at": "2026-12-20T16:55:37.778760+05:30",
+  "ok": true,
+  "title": "Göbekli Tepe: The 11,000-Year-Old Temple That Rewrote History",
+  "id": "20261220-164138-movie",
+  "error": ""
  }
 }

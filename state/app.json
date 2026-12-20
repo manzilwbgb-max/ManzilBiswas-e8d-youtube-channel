@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:41:11.983821+05:30",
+ "updated": "2026-12-20T16:55:37.781779+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -56,15 +56,64 @@
    "error": "no shot could be made (no AI video and no pictures)"
   },
   "movie": {
-   "at": "2026-12-09T17:54:45.411437+05:30",
-   "ok": false,
-   "title": "",
-   "id": "",
-   "error": "Gemini refused: today's free allowance is used up (it refills at about 1:30 pm India time); billing removes this limit"
+   "at": "2026-12-20T16:55:37.778760+05:30",
+   "ok": true,
+   "title": "Göbekli Tepe: The 11,000-Year-Old Temple That Rewrote History",
+   "id": "20261220-164138-movie",
+   "error": ""
   }
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261220-164138-movie",
+    "kind": "movie",
+    "title": "Göbekli Tepe: The 11,000-Year-Old Temple That Rewrote History",
+    "topic": "Gobekli Tepe: The 11,000-Year-Old Temple That Rewrote History",
+    "series": "Dig Discoveries",
+    "format": "investigation",
+    "status": "waiting",
+    "made": "2026-12-20T16:55:11.900516+05:30",
+    "seconds": 1081,
+    "usd": 0.0,
+    "engine": "archive photos",
+    "video_id": null,
+    "published": null,
+    "why": "Ancient human origin mysteries drive high retention across global audiences seeking answers to how civilization truly began.",
+    "warnings": [
+     "scene 1 reused a neighbouring picture",
+     "scene 2 reused a neighbouring picture",
+     "scene 3 reused a neighbouring picture"
+    ],
+    "description": "Göbekli Tepe in southeastern Turkey shocked the world when excavations revealed massive carved stone megaliths dating back to 9500 BCE. Built thousands of years before Stonehenge and the Egyptian pyramids, this Pre-Pottery Neolithic complex challenged the long-held belief that agriculture came before monumental architecture and organized religion.\n\nFrom Klaus Schmidt's discovery in 1994 to groundbreaking 2019 findings revealing permanent domestic settlements and rainwater cisterns, investigate the true story of how prehistoric hunter-gatherers transformed human society.\n\nChapters\n0:00 The Impossible Hill\n3:19 Monsters Carved in Stone\n6:44 The Broken Dogma\n8:59 Buried by Giants\n11:57 The Settlement Secret\n14:33 The Stone Hills Awaken\n\nSources\n- Göbekli Tepe: https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe\n- Klaus Schmidt (archaeologist): https://en.wikipedia.org/wiki/Klaus_Schmidt_(archaeologist)\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #documentary #gobeklitepe",
+    "tags": [
+     "Gobekli Tepe",
+     "Gobekli Tepe documentary",
+     "ancient history",
+     "archaeology",
+     "Stone Age",
+     "Pre-Pottery Neolithic",
+     "Klaus Schmidt",
+     "Karahan Tepe",
+     "Neolithic Revolution",
+     "ancient mysteries",
+     "megaliths",
+     "Stonehenge comparison",
+     "human origins",
+     "Mesopotamia archaeology",
+     "history documentary",
+     "ancient discoveries",
+     "history",
+     "history with me"
+    ],
+    "pinned_comment": "Did spiritual belief push humans to settle down and invent farming, or did settling down force us to create religion? Share your theory below.",
+    "public": "",
+    "release": 489955746,
+    "assets": {
+     "video.mp4": 910339496,
+     "thumbnail.jpg": 910340915
+    }
+   },
    {
     "id": "20261219-201445-story",
     "kind": "story",
@@ -1635,16 +1684,16 @@
     "date": "2026-11-29"
    },
    {
-    "topic": "Gobekli Tepe: the temple that rewrote human history",
-    "series": "Dig Discoveries",
-    "source": "plan",
-    "date": "2026-12-13"
-   },
-   {
     "topic": "The fall of the Western Roman Empire: what really broke it",
     "series": "Timeline Twists",
     "source": "plan",
     "date": "2026-12-16"
+   },
+   {
+    "topic": "Woolly mammoths: the last giants of the Ice Age",
+    "series": "Prehistoric Giants",
+    "source": "plan",
+    "date": "2026-12-20"
    }
   ]
  },
