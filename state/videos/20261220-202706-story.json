@@ -1,0 +1,74 @@
+{
+ "id": "20261220-202706-story",
+ "kind": "story",
+ "title": "The Ghost Army of WWII: The Artists Who Tricked the Nazis",
+ "description": "Discover the top-secret tactics of The Ghost Army of WWII. In 1944, creative recruits like Bill Blass and Ellsworth Kelly used inflatable decoys and massive speakers to save thousands of Allied lives across Europe. Would you have joined a unit that fought a war with nothing but paint and air?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Ghost Army: https://en.wikipedia.org/wiki/Ghost_Army\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #worldwar2 #ww2",
+ "tags": [
+  "The Ghost Army of WWII",
+  "23rd Headquarters Special Troops",
+  "Ghost Army",
+  "what was the ghost army",
+  "how did the ghost army trick hitler",
+  "inflatable tanks ww2",
+  "World War 2 deceptions",
+  "France 1944",
+  "Luxembourg",
+  "Bill Blass",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "world war 2",
+  "ww2 history",
+  "world war history",
+  "history with me"
+ ],
+ "pinned_comment": "If you were a general, would you trust an army made of air?",
+ "series": "World War Stories",
+ "format": "trailer",
+ "topic": "The Ghost Army of World War II",
+ "idea": "s08-ghost-army",
+ "idea_source": "plan",
+ "why": "Inflatable tanks and an army of illusionists create an irresistible visual hook with universal appeal across US, UK, and global history audiences.",
+ "made": "2026-12-20T20:33:03.854086+05:30",
+ "duration": 27.42,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 27 s · World War Stories\n<b>The Ghost Army of WWII: The Artists Who Tricked the Nazis</b>\nHook: “POV: You just lifted a tank with one hand”\nWhy now: Inflatable tanks and an army of illusionists create an irresistible visual hook with universal appeal across US, UK, and global history audiences.\nFact check: high (5 fixes) · source: Ghost Army\nFormat: trailer · Shots: 2 archive photo · Voice: gemini\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)\n⚠️ AI video unavailable (AI video is off or unavailable)\n⚠️ free AI video is used up for today\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Clarified in Scene 1 that the tank is inflatable to avoid the impossible claim of a human lifting 30 tons.",
+   "Corrected Scene 2 to state 'many of them artists' rather than 'eleven hundred artists,' as the unit included engineers, security (406th Combat Engineers), and other specialists.",
+   "Updated Scene 3 to say 'over fifty years' to accurately reflect the timeline from 1945 to the 1996 declassification.",
+   "Adjusted image prompts to ensure historical accuracy regarding the inflatable nature of the equipment and the soldiers' roles.",
+   "Changed 'Hitler' to 'the Nazis' in the title to better reflect the tactical deception against the German Army/Axis forces mentioned in the source."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Ghost Army",
+   "url": "https://en.wikipedia.org/wiki/Ghost_Army"
+  }
+ ],
+ "warnings": [
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)",
+  "AI video unavailable (AI video is off or unavailable)",
+  "free AI video is used up for today",
+  "shot 1 reused a neighbouring shot",
+  "2 shot(s) used pictures with camera moves (no AI video left for them)"
+ ],
+ "pictures": {
+  "archive": 2
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 490124569,
+  "assets": {
+   "video.mp4": 911172229
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-470041110fcd93cc78d3/video.mp4"
+  }
+ },
+ "message_id": 130
+}
