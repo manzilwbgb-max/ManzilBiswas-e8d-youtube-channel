@@ -1,0 +1,79 @@
+{
+ "id": "20261221-234730-story",
+ "kind": "story",
+ "title": "Newgrange Solstice Secret: Older Than Egypt's Pyramids",
+ "description": "The ancient mystery of Newgrange winter solstice alignment defies modern belief. Constructed around 3100 BC in Ireland's Boyne Valley by Neolithic builders, this monumental tomb predates Stonehenge and the Great Pyramid of Giza. Its builders hauled thousands of tons of white quartz from the Wicklow Mountains over fifty miles away to construct this astronomical marvel. Would you wait in total darkness to witness this?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Newgrange: https://en.wikipedia.org/wiki/Newgrange\n- Brú na Bóinne: https://en.wikipedia.org/wiki/Br%C3%BA_na_B%C3%B3inne\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #newgrange #archaeology",
+ "tags": [
+  "Newgrange",
+  "Newgrange winter solstice",
+  "Bru na Boinne",
+  "Newgrange passage tomb",
+  "how does newgrange work",
+  "what is the winter solstice sunrise at newgrange",
+  "who built newgrange in ireland",
+  "Boyne Valley Ireland",
+  "County Meath",
+  "3100 BC",
+  "Neolithic archaeology",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "archaeology",
+  "ancient history",
+  "ancient discoveries",
+  "history with me"
+ ],
+ "pinned_comment": "Would you sit in total darkness for hours just to witness those seventeen minutes of light?",
+ "series": "Dig Discoveries",
+ "format": "pov",
+ "topic": "Newgrange: a 5,000-year-old tomb that catches the winter solstice sunrise",
+ "idea": "s25-newgrange",
+ "idea_source": "plan",
+ "why": "A megalithic wonder older than Stonehenge and the Pyramids with a razor-sharp solar alignment delivers immediate awe and mystery.",
+ "made": "2026-12-21T23:53:08.567233+05:30",
+ "duration": 30.0,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 30 s · Dig Discoveries\n<b>Newgrange Solstice Secret: Older Than Egypt's Pyramids</b>\nHook: “POV: Inside Newgrange, Winter Solstice, 3100 BC”\nWhy now: A megalithic wonder older than Stonehenge and the Pyramids with a razor-sharp solar alignment delivers immediate awe and mystery.\nFact check: high (5 fixes) · source: Newgrange\nFormat: pov · Shots: 1 free AI video · Voice: gemini\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Verified the 'five centuries' claim: Newgrange (~3100 BC) predates the Step Pyramid of Djoser (~2630 BC) by approximately 470 years.",
+   "Confirmed the passage length is approximately 19 meters.",
+   "Confirmed the 17-minute duration of the solstice light event is the standard archaeological figure.",
+   "Updated Image Prompt 1: Changed 'granite' to 'greywacke' because the carved orthostats and kerbstones at Newgrange are primarily greywacke, while granite was used for smaller structural cobbles.",
+   "Verified the presence of cremated (burnt) human bones in the chamber as stated in the source text."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Newgrange",
+   "url": "https://en.wikipedia.org/wiki/Newgrange"
+  },
+  {
+   "title": "Brú na Bóinne",
+   "url": "https://en.wikipedia.org/wiki/Br%C3%BA_na_B%C3%B3inne"
+  }
+ ],
+ "warnings": [
+  "free AI video is used up for today",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))",
+  "shot 2 reused a neighbouring shot",
+  "shot 3 reused a neighbouring shot"
+ ],
+ "pictures": {
+  "free_video": 1
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 491650371,
+  "assets": {
+   "video.mp4": 917263921
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-bb5e2d16f46fc81e4bdb/video.mp4"
+  }
+ },
+ "message_id": 133
+}
