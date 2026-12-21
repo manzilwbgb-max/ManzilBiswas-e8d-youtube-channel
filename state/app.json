@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:46:37.656866+05:30",
+ "updated": "2026-12-21T12:40:48.034742+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -1662,6 +1662,12 @@
  "ideas": {
   "story": [
    {
+    "topic": "Newgrange: a 5,000-year-old tomb that catches the winter solstice sunrise",
+    "series": "Dig Discoveries",
+    "source": "plan",
+    "date": "2026-12-21"
+   },
+   {
     "topic": "Vikings never wore horned helmets",
     "series": "Myth Busters",
     "source": "plan",
@@ -1690,12 +1696,6 @@
     "series": "Myth Busters",
     "source": "plan",
     "date": "2026-12-16"
-   },
-   {
-    "topic": "Nalanda, the ancient university that drew scholars from across Asia",
-    "series": "India's Genius",
-    "source": "plan",
-    "date": "2026-12-18"
    }
   ],
   "loop": [
