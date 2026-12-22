@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:18:42.691565+05:30",
+ "updated": "2026-12-22T21:55:05.616743+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -38,18 +38,18 @@
   "month": "2026-12",
   "spent": 0,
   "cap": 10.0,
-  "google_video_down": false
+  "google_video_down": true
  },
  "runs": {
   "story": {
-   "at": "2026-12-21T23:53:17.157362+05:30",
-   "ok": true,
-   "title": "Newgrange Solstice Secret: Older Than Egypt's Pyramids",
-   "id": "20261221-234730-story",
-   "error": ""
+   "at": "2026-12-22T21:50:33.411027+05:30",
+   "ok": false,
+   "title": "",
+   "id": "",
+   "error": "no shot could be made (no AI video and no pictures)"
   },
   "loop": {
-   "at": "2026-12-21T23:54:32.748768+05:30",
+   "at": "2026-12-22T21:55:04.909531+05:30",
    "ok": false,
    "title": "",
    "id": "",
