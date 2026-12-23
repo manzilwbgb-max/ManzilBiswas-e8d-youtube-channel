@@ -1,13 +1,13 @@
 {
  "story": {
-  "at": "2026-12-22T21:50:33.411027+05:30",
+  "at": "2026-12-23T21:45:15.489489+05:30",
   "ok": false,
   "title": "",
   "id": "",
-  "error": "no shot could be made (no AI video and no pictures)"
+  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
  },
  "loop": {
-  "at": "2026-12-22T21:55:04.909531+05:30",
+  "at": "2026-12-23T21:51:32.943484+05:30",
   "ok": false,
   "title": "",
   "id": "",

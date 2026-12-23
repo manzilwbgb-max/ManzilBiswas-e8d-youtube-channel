@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:14:11.455629+05:30",
+ "updated": "2026-12-23T21:51:33.686056+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -38,18 +38,18 @@
   "month": "2026-12",
   "spent": 0,
   "cap": 10.0,
-  "google_video_down": false
+  "google_video_down": true
  },
  "runs": {
   "story": {
-   "at": "2026-12-22T21:50:33.411027+05:30",
+   "at": "2026-12-23T21:45:15.489489+05:30",
    "ok": false,
    "title": "",
    "id": "",
-   "error": "no shot could be made (no AI video and no pictures)"
+   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   "loop": {
-   "at": "2026-12-22T21:55:04.909531+05:30",
+   "at": "2026-12-23T21:51:32.943484+05:30",
    "ok": false,
    "title": "",
    "id": "",
@@ -65,6 +65,54 @@
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261223-213944-story",
+    "kind": "story",
+    "title": "Titanoboa: The 42-Foot Monster Found in a Coal Mine",
+    "topic": "Titanoboa",
+    "series": "Prehistoric Giants",
+    "format": "trailer",
+    "status": "waiting",
+    "made": "2026-12-23T21:45:12.109095+05:30",
+    "seconds": 27,
+    "usd": 0.0,
+    "engine": "free AI video",
+    "video_id": null,
+    "published": null,
+    "why": "Prehistoric apex predators naturally hook broad international audiences interested in prehistoric giants and climate mysteries.",
+    "warnings": [
+     "free AI video is used up for today",
+     "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on F",
+     "1 shot(s) used pictures with camera moves (no AI video left for them)"
+    ],
+    "description": "Titanoboa giant snake fossils were discovered in Colombia's Cerrejón coal mine in 2002. Researchers Jonathon Bloch and Carlos Jaramillo unearthed 186 snake fossils from 30 individual creatures dating back 60 million years. Studies of its skull revealed unique teeth adapted specifically for a fish-heavy aquatic diet. Could rising global temperatures ever trigger the evolution of giant reptiles again?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Titanoboa: https://en.wikipedia.org/wiki/Titanoboa\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #titanoboa #prehistoric",
+    "tags": [
+     "Titanoboa",
+     "Titanoboa snake",
+     "Titanoboa cerrejonensis",
+     "largest snake ever found",
+     "titanoboa fossil coal mine",
+     "titanoboa vs anaconda",
+     "Cerrejon coal mine Colombia",
+     "Paleocene epoch monsters",
+     "Colombia 2002 fossil discovery",
+     "prehistoric giants",
+     "history",
+     "history facts",
+     "weird history",
+     "history shorts",
+     "prehistoric animals",
+     "dinosaurs",
+     "paleontology",
+     "history with me"
+    ],
+    "pinned_comment": "If global temperatures keep rising, do you think Earth could produce giant reptiles like Titanoboa again?",
+    "public": "",
+    "release": 494867310,
+    "assets": {
+     "video.mp4": 929044969
+    }
+   },
    {
     "id": "20261221-234730-story",
     "kind": "story",
@@ -1717,12 +1765,6 @@
     "date": "2026-12-09"
    },
    {
-    "topic": "Titanoboa, a snake as long as a bus",
-    "series": "Prehistoric Giants",
-    "source": "plan",
-    "date": "2026-12-11"
-   },
-   {
     "topic": "Gobekli Tepe, a temple older than farming",
     "series": "Dig Discoveries",
     "source": "plan",
@@ -1745,6 +1787,12 @@
     "series": "India's Genius",
     "source": "plan",
     "date": "2026-12-18"
+   },
+   {
+    "topic": "Woolly mammoths were still alive when the Great Pyramid was built",
+    "series": "Prehistoric Giants",
+    "source": "plan",
+    "date": "2026-12-19"
    }
   ],
   "loop": [
