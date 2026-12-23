@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:27:55.581447+05:30",
+ "updated": "2026-12-24T02:46:16.742655+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -1812,6 +1812,12 @@
  "ideas": {
   "story": [
    {
+    "topic": "The Christmas Truce of 1914",
+    "series": "World War Stories",
+    "source": "plan",
+    "date": "2026-12-24"
+   },
+   {
     "topic": "Vikings never wore horned helmets",
     "series": "Myth Busters",
     "source": "plan",
@@ -1840,12 +1846,6 @@
     "series": "India's Genius",
     "source": "plan",
     "date": "2026-12-18"
-   },
-   {
-    "topic": "Woolly mammoths were still alive when the Great Pyramid was built",
-    "series": "Prehistoric Giants",
-    "source": "plan",
-    "date": "2026-12-19"
    }
   ],
   "loop": [
