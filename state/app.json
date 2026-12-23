@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:51:33.686056+05:30",
+ "updated": "2026-12-23T23:27:55.581447+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -56,15 +56,68 @@
    "error": "no shot could be made (no AI video and no pictures)"
   },
   "movie": {
-   "at": "2026-12-20T16:55:37.778760+05:30",
+   "at": "2026-12-23T23:27:55.578078+05:30",
    "ok": true,
-   "title": "Göbekli Tepe: The 11,000-Year-Old Temple That Rewrote History",
-   "id": "20261220-164138-movie",
+   "title": "Megalodon: Rise and Fall of the Ocean's 50-Foot King",
+   "id": "20261223-231350-movie",
    "error": ""
   }
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261223-231350-movie",
+    "kind": "movie",
+    "title": "Megalodon: Rise and Fall of the Ocean's 50-Foot King",
+    "topic": "Megalodon: The Rise and Fall of the Ultimate Sea Giant",
+    "series": "Prehistoric Giants",
+    "format": "rise and fall",
+    "status": "waiting",
+    "made": "2026-12-23T23:27:28.899235+05:30",
+    "seconds": 1162,
+    "usd": 0.0,
+    "engine": "archive photos",
+    "video_id": null,
+    "published": null,
+    "why": "Massive global curiosity about prehistoric mega-sharks pairs perfectly with high-spectacle cinematic visuals and recent paleontological debates.",
+    "warnings": [
+     "scene 1 reused a neighbouring picture",
+     "scene 2 reused a neighbouring picture",
+     "scene 3 reused a neighbouring picture"
+    ],
+    "description": "Explore the twenty-million-year reign and catastrophic extinction of Otodus megalodon, the fifty-foot apex predator of the prehistoric oceans. From its evolutionary origins as a fish-hunting Cretolamna to the emergence of sixty-ton leviathans exerting over 180,000 newtons of bite force, this documentary uncovers the anatomy and ecology of the largest predatory shark that ever lived.\n\nDiscover how Pliocene climate cooling, disappearing coastal nurseries, and the polar migration of baleen whales shattered megalodon's global empire 3.6 million years ago. Using fossil evidence, historical records from Steno and Agassiz, and cutting-edge biomechanical models, we break down why the ultimate sea giant disappeared.\n\nChapters\n0:00 The Crushed Ribcage\n3:14 Forging the Big Tooth\n6:17 The Engine of an Apex\n9:47 The Miocene Crucible\n12:58 The Polar Flight\n16:11 The Empty Blue\n\nSources\n- Megalodon: https://en.wikipedia.org/wiki/Megalodon\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #documentary #megalodon",
+    "tags": [
+     "megalodon",
+     "otodus megalodon",
+     "prehistoric sharks",
+     "megalodon extinction",
+     "miocene epoch",
+     "paleontology documentary",
+     "shark evolution",
+     "largest shark ever",
+     "megalodon bite force",
+     "livyatan",
+     "prehistoric giants",
+     "carcharocles megalodon",
+     "ancient predators",
+     "fossil discovery",
+     "nicholas steno",
+     "louis agassiz",
+     "marine biology history",
+     "history with me",
+     "prehistoric animals",
+     "dinosaurs",
+     "paleontology",
+     "history"
+    ],
+    "pinned_comment": "If the climate had not cooled 3.6 million years ago, do you think megalodon would still dominate modern oceans, or would modern killer whales have replaced them anyway?",
+    "public": "",
+    "release": 495001362,
+    "assets": {
+     "video.mp4": 929562218,
+     "thumbnail.jpg": 929563649
+    }
+   },
    {
     "id": "20261223-213944-story",
     "kind": "story",
@@ -1823,12 +1876,6 @@
   ],
   "movie": [
    {
-    "topic": "Megalodon: the rise and fall of the biggest shark that ever lived",
-    "series": "Prehistoric Giants",
-    "source": "plan",
-    "date": "2026-11-29"
-   },
-   {
     "topic": "The fall of the Western Roman Empire: what really broke it",
     "series": "Timeline Twists",
     "source": "plan",
@@ -1839,6 +1886,12 @@
     "series": "Prehistoric Giants",
     "source": "plan",
     "date": "2026-12-20"
+   },
+   {
+    "topic": "The Christmas Truce of 1914: the night the war stopped",
+    "series": "World War Stories",
+    "source": "plan",
+    "date": "2026-12-23"
    }
   ]
  },
