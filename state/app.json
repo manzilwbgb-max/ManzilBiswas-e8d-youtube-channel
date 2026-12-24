@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:33:56.098527+05:30",
+ "updated": "2026-12-25T02:45:50.613169+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -1860,6 +1860,12 @@
  "ideas": {
   "story": [
    {
+    "topic": "Charlemagne was crowned emperor on Christmas Day in 800",
+    "series": "Timeline Twists",
+    "source": "plan",
+    "date": "2026-12-25"
+   },
+   {
     "topic": "Vikings never wore horned helmets",
     "series": "Myth Busters",
     "source": "plan",
@@ -1888,12 +1894,6 @@
     "series": "India's Genius",
     "source": "plan",
     "date": "2026-12-18"
-   },
-   {
-    "topic": "Woolly mammoths were still alive when the Great Pyramid was built",
-    "series": "Prehistoric Giants",
-    "source": "plan",
-    "date": "2026-12-19"
    }
   ],
   "loop": [
