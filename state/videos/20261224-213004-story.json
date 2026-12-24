@@ -1,0 +1,69 @@
+{
+ "id": "20261224-213004-story",
+ "kind": "story",
+ "title": "Christmas Truce 1914: The Day Enemies Stopped War",
+ "description": "Learn the incredible true story of The Christmas Truce of 1914. Five months into World War One along the Western Front in Flanders, roughly one hundred thousand British and German soldiers initiated unofficial ceasefires to sing carols and exchange gifts. Pope Benedict XV had begged for an official truce weeks earlier on December 7, but commanders on both sides rejected it. Would you have stepped out of the trench?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Christmas truce: https://en.wikipedia.org/wiki/Christmas_truce\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #ww1 #ww2",
+ "tags": [
+  "Christmas Truce of 1914",
+  "Christmas truce 1914",
+  "WWI Christmas truce",
+  "1914 Christmas ceasefire",
+  "what was the christmas truce",
+  "did enemies play football in ww1",
+  "why did ww1 soldiers stop fighting on christmas",
+  "Western Front",
+  "Flanders 1914",
+  "World War 1",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "world war 2",
+  "ww2 history",
+  "world war history",
+  "history with me"
+ ],
+ "pinned_comment": "If you were in those trenches, would you have trusted the enemy enough to walk out?",
+ "series": "World War Stories",
+ "format": "pov",
+ "topic": "The Christmas Truce of 1914",
+ "idea": "s28-christmas-truce",
+ "idea_source": "plan",
+ "why": "A deeply human WWI story with powerful visual contrast between freezing mud and shared Christmas warmth.",
+ "made": "2026-12-24T21:31:11.998248+05:30",
+ "duration": 30.0,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 30 s · World War Stories\n<b>Christmas Truce 1914: The Day Enemies Stopped War</b>\nHook: “POV: You met the enemy on Christmas, 1914”\nWhy now: A deeply human WWI story with powerful visual contrast between freezing mud and shared Christmas warmth.\nFact check: high (1 fixes) · source: Christmas truce\nFormat: pov · Shots: 3 archive photo · Voice: gemini\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Scene 3: Removed the inaccurate claim that attempting peace meant execution. Replaced with historically accurate details from the source text regarding strict commander orders and mounting war losses/bitterness."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Christmas truce",
+   "url": "https://en.wikipedia.org/wiki/Christmas_truce"
+  }
+ ],
+ "warnings": [
+  "free AI video is used up for today",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)",
+  "3 shot(s) used pictures with camera moves (no AI video left for them)"
+ ],
+ "pictures": {
+  "archive": 3
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 496324574,
+  "assets": {
+   "video.mp4": 935411130
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-97b8c5ced7d889289687/video.mp4"
+  }
+ },
+ "message_id": 143
+}

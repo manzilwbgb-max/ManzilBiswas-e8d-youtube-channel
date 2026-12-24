@@ -1,13 +1,13 @@
 {
  "story": {
-  "at": "2026-12-23T21:45:15.489489+05:30",
-  "ok": false,
-  "title": "",
-  "id": "",
-  "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  "at": "2026-12-24T21:31:19.474363+05:30",
+  "ok": true,
+  "title": "Christmas Truce 1914: The Day Enemies Stopped War",
+  "id": "20261224-213004-story",
+  "error": ""
  },
  "loop": {
-  "at": "2026-12-23T21:51:32.943484+05:30",
+  "at": "2026-12-24T21:33:55.578427+05:30",
   "ok": false,
   "title": "",
   "id": "",
