@@ -1,0 +1,75 @@
+{
+ "id": "20261225-213724-story",
+ "kind": "story",
+ "title": "Charlemagne Coronation 800 AD: The Surprise Emperor",
+ "description": "The Charlemagne Coronation of 800 AD changed European history forever. In Rome on Christmas Day, Pope Leo III crowned the Frankish king inside Old St. Peter's Basilica. Charlemagne later claimed that had he known the Pope's true intention, he never would have entered the church that morning. Did the Pope outsmart the most powerful ruler in Europe?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Charlemagne: https://en.wikipedia.org/wiki/Charlemagne\n- Coronation of the Holy Roman Emperor: https://en.wikipedia.org/wiki/Coronation_of_the_Holy_Roman_Emperor\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #charlemagne #historyfacts",
+ "tags": [
+  "charlemagne coronation 800",
+  "coronation of charlemagne",
+  "pope leo iii and charlemagne",
+  "why was charlemagne crowned emperor",
+  "how did charlemagne become emperor",
+  "what happened on christmas day 800 ad",
+  "charlemagne",
+  "pope leo iii",
+  "rome 800 ad",
+  "carolingian empire",
+  "holy roman empire",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "history stories",
+  "history with me"
+ ],
+ "pinned_comment": "Do you think Charlemagne was genuinely caught off guard, or was the coronation secretly staged?",
+ "series": "Timeline Twists",
+ "format": "trailer",
+ "topic": "Charlemagne was crowned emperor on Christmas Day in 800",
+ "idea": "s29-charlemagne",
+ "idea_source": "plan",
+ "why": "Transforms a familiar medieval milestone into an intense, suspenseful geopolitical ambush inside St. Peter's Basilica.",
+ "made": "2026-12-25T21:42:49.762280+05:30",
+ "duration": 27.89,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 28 s · Timeline Twists\n<b>Charlemagne Coronation 800 AD: The Surprise Emperor</b>\nHook: “Rome, 800 AD: The Christmas Coronation Trap”\nWhy now: Transforms a familiar medieval milestone into an intense, suspenseful geopolitical ambush inside St. Peter's Basilica.\nFact check: high (4 fixes) · source: Charlemagne\nFormat: trailer · Shots: 2 free AI video, 1 archive photo · Voice: gemini\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))\n⚠️ 1 shot(s) used pictures with camera moves (no AI video left for them)\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Changed title to avoid misleadingly labeling the coronation a definitive 'ambush'.",
+   "Hedged the claim that Charlemagne was completely unaware or 'ambushed', noting that historians debate whether the surprise was real or staged.",
+   "Corrected 'hijacked power from Constantinople' to reflect that the title brought Charlemagne into political conflict with the Eastern Roman Empire in Constantinople.",
+   "Corrected the claim that Charlemagne was 'bound to papal authority forever', replacing it with the accurate historical legacy of setting off centuries of church-versus-state power rivalries."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Charlemagne",
+   "url": "https://en.wikipedia.org/wiki/Charlemagne"
+  },
+  {
+   "title": "Coronation of the Holy Roman Emperor",
+   "url": "https://en.wikipedia.org/wiki/Coronation_of_the_Holy_Roman_Emperor"
+  }
+ ],
+ "warnings": [
+  "free AI video is used up for today",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))",
+  "1 shot(s) used pictures with camera moves (no AI video left for them)"
+ ],
+ "pictures": {
+  "free_video": 2,
+  "archive": 1
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 497492160,
+  "assets": {
+   "video.mp4": 941507933
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-8fd54c07615d8d49daf7/video.mp4"
+  }
+ },
+ "message_id": 146
+}

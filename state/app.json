@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:09:29.384049+05:30",
+ "updated": "2026-12-25T21:44:18.956613+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -38,18 +38,18 @@
   "month": "2026-12",
   "spent": 0,
   "cap": 10.0,
-  "google_video_down": false
+  "google_video_down": true
  },
  "runs": {
   "story": {
-   "at": "2026-12-24T21:31:19.474363+05:30",
+   "at": "2026-12-25T21:43:07.182118+05:30",
    "ok": true,
-   "title": "Christmas Truce 1914: The Day Enemies Stopped War",
-   "id": "20261224-213004-story",
+   "title": "Charlemagne Coronation 800 AD: The Surprise Emperor",
+   "id": "20261225-213724-story",
    "error": ""
   },
   "loop": {
-   "at": "2026-12-24T21:33:55.578427+05:30",
+   "at": "2026-12-25T21:44:18.346648+05:30",
    "ok": false,
    "title": "",
    "id": "",
@@ -65,6 +65,53 @@
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261225-213724-story",
+    "kind": "story",
+    "title": "Charlemagne Coronation 800 AD: The Surprise Emperor",
+    "topic": "Charlemagne was crowned emperor on Christmas Day in 800",
+    "series": "Timeline Twists",
+    "format": "trailer",
+    "status": "waiting",
+    "made": "2026-12-25T21:42:49.762280+05:30",
+    "seconds": 28,
+    "usd": 0.0,
+    "engine": "free AI video",
+    "video_id": null,
+    "published": null,
+    "why": "Transforms a familiar medieval milestone into an intense, suspenseful geopolitical ambush inside St. Peter's Basilica.",
+    "warnings": [
+     "free AI video is used up for today",
+     "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tie",
+     "1 shot(s) used pictures with camera moves (no AI video left for them)"
+    ],
+    "description": "The Charlemagne Coronation of 800 AD changed European history forever. In Rome on Christmas Day, Pope Leo III crowned the Frankish king inside Old St. Peter's Basilica. Charlemagne later claimed that had he known the Pope's true intention, he never would have entered the church that morning. Did the Pope outsmart the most powerful ruler in Europe?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Charlemagne: https://en.wikipedia.org/wiki/Charlemagne\n- Coronation of the Holy Roman Emperor: https://en.wikipedia.org/wiki/Coronation_of_the_Holy_Roman_Emperor\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #charlemagne #historyfacts",
+    "tags": [
+     "charlemagne coronation 800",
+     "coronation of charlemagne",
+     "pope leo iii and charlemagne",
+     "why was charlemagne crowned emperor",
+     "how did charlemagne become emperor",
+     "what happened on christmas day 800 ad",
+     "charlemagne",
+     "pope leo iii",
+     "rome 800 ad",
+     "carolingian empire",
+     "holy roman empire",
+     "history",
+     "history facts",
+     "weird history",
+     "history shorts",
+     "history stories",
+     "history with me"
+    ],
+    "pinned_comment": "Do you think Charlemagne was genuinely caught off guard, or was the coronation secretly staged?",
+    "public": "",
+    "release": 497492160,
+    "assets": {
+     "video.mp4": 941507933
+    }
+   },
    {
     "id": "20261224-213004-story",
     "kind": "story",
@@ -1860,12 +1907,6 @@
  "ideas": {
   "story": [
    {
-    "topic": "Charlemagne was crowned emperor on Christmas Day in 800",
-    "series": "Timeline Twists",
-    "source": "plan",
-    "date": "2026-12-25"
-   },
-   {
     "topic": "Vikings never wore horned helmets",
     "series": "Myth Busters",
     "source": "plan",
@@ -1894,6 +1935,12 @@
     "series": "India's Genius",
     "source": "plan",
     "date": "2026-12-18"
+   },
+   {
+    "topic": "Woolly mammoths were still alive when the Great Pyramid was built",
+    "series": "Prehistoric Giants",
+    "source": "plan",
+    "date": "2026-12-19"
    }
   ],
   "loop": [
