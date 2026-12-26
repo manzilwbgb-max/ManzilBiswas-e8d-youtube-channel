@@ -1,13 +1,13 @@
 {
  "story": {
-  "at": "2026-12-25T21:43:07.182118+05:30",
-  "ok": true,
-  "title": "Charlemagne Coronation 800 AD: The Surprise Emperor",
-  "id": "20261225-213724-story",
-  "error": ""
+  "at": "2026-12-26T20:56:28.822452+05:30",
+  "ok": false,
+  "title": "",
+  "id": "",
+  "error": "no shot could be made (no AI video and no pictures)"
  },
  "loop": {
-  "at": "2026-12-25T21:44:18.346648+05:30",
+  "at": "2026-12-26T21:00:48.281351+05:30",
   "ok": false,
   "title": "",
   "id": "",
