@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:58:52.597154+05:30",
+ "updated": "2026-12-27T22:52:41.544942+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -56,11 +56,11 @@
    "error": "no shot could be made (no AI video and no pictures)"
   },
   "movie": {
-   "at": "2026-12-23T23:27:55.578078+05:30",
-   "ok": true,
-   "title": "Megalodon: Rise and Fall of the Ocean's 50-Foot King",
-   "id": "20261223-231350-movie",
-   "error": ""
+   "at": "2026-12-27T22:52:40.975953+05:30",
+   "ok": false,
+   "title": "",
+   "id": "",
+   "error": "'list' object has no attribute 'get'"
   }
  },
  "videos": {
