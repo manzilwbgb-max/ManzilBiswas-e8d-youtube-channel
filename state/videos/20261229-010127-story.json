@@ -1,0 +1,77 @@
+{
+ "id": "20261229-010127-story",
+ "kind": "story",
+ "title": "Viking Helmets: The 19th-Century Opera Lie",
+ "description": "Vikings never wore horned helmets into battle despite what movies tell you. In 1876, costume designer Carl Emil Doepler created the iconic horned look for Richard Wagner’s opera cycle in Bayreuth, Germany. While Norse warriors actually used practical iron spangenhelms, why did we decide to believe the theatrical myth instead?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Viking Age arms and armour: https://en.wikipedia.org/wiki/Viking_Age_arms_and_armour\n- Carl Emil Doepler: https://en.wikipedia.org/wiki/Carl_Emil_Doepler\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #vikings #historymyths",
+ "tags": [
+  "Viking helmets",
+  "Viking horned helmet",
+  "Viking armor truth",
+  "did vikings wear horns",
+  "Carl Emil Doepler",
+  "Richard Wagner opera",
+  "Viking history facts",
+  "Norse warriors",
+  "Bayreuth Festival 1876",
+  "Vekso helmets",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "history myths",
+  "myths debunked",
+  "history with me"
+ ],
+ "pinned_comment": "If you could remove one historical myth from everyone's brain, which one would it be?",
+ "series": "Myth Busters",
+ "format": "pov",
+ "topic": "Vikings never wore horned helmets",
+ "idea": "s13-viking-helmets",
+ "idea_source": "plan",
+ "why": "High-curiosity myth-busting story using POV format to break the recent streak of trailer-format videos.",
+ "made": "2026-12-29T01:06:27.896379+05:30",
+ "duration": 34.07,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 34 s · Myth Busters\n<b>Viking Helmets: The 19th-Century Opera Lie</b>\nHook: “POV: You're inventing the Viking myth, 1876”\nWhy now: High-curiosity myth-busting story using POV format to break the recent streak of trailer-format videos.\nFact check: high (2 fixes) · source: Viking Age arms and armour\nFormat: pov · Shots: 2 free AI video · Voice: gemini\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)\n⚠️ AI video unavailable (AI video is off or unavailable)\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Changed 'Real Vikings' to 'Wealthy Vikings' in Scene 2 because the source text notes that helmets were limited to the nobility and professional warriors, not the general population.",
+   "Adjusted Scene 4 to mention 'the few helmets found' instead of 'thousands of graves' to better reflect the source's statement that archaeological finds of Viking military technology are sparse."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Viking Age arms and armour",
+   "url": "https://en.wikipedia.org/wiki/Viking_Age_arms_and_armour"
+  },
+  {
+   "title": "Carl Emil Doepler",
+   "url": "https://en.wikipedia.org/wiki/Carl_Emil_Doepler"
+  }
+ ],
+ "warnings": [
+  "free AI video is used up for today",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)",
+  "AI video unavailable (AI video is off or unavailable)",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))",
+  "shot 3 reused a neighbouring shot",
+  "shot 4 reused a neighbouring shot",
+  "shot 5 reused a neighbouring shot",
+  "shot 6 reused a neighbouring shot"
+ ],
+ "pictures": {
+  "free_video": 2
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 501373310,
+  "assets": {
+   "video.mp4": 960487102
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-dccb5238c90be90465de/video.mp4"
+  }
+ },
+ "message_id": 152
+}
