@@ -1,0 +1,74 @@
+{
+ "id": "20261230-221359-story",
+ "kind": "story",
+ "title": "Wojtek the Soldier Bear: The WWII Hero of Monte Cassino",
+ "description": "Discover the incredible true story of Wojtek the soldier bear. Enlisted by the Polish 2nd Corps in 1944 to bypass British troopship regulations, this orphan cub grew up drinking condensed milk from an old vodka bottle before carrying heavy artillery crates into history. Would you have trusted a bear with live ammunition?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Wojtek: https://en.wikipedia.org/wiki/Wojtek\n- Battle of Monte Cassino: https://en.wikipedia.org/wiki/Battle_of_Monte_Cassino\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #wojtek #ww2",
+ "tags": [
+  "wojtek the soldier bear",
+  "wojtek",
+  "voytek bear",
+  "wojtek the bear",
+  "who was wojtek the bear",
+  "did a bear fight in world war 2",
+  "how did wojtek carry artillery",
+  "battle of monte cassino",
+  "polish army 1944",
+  "monte cassino 1944",
+  "polish ii corps",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "world war 2",
+  "ww2 history",
+  "world war history",
+  "history with me"
+ ],
+ "pinned_comment": "If you were on that mountain in 1944, would you have handed Wojtek an artillery shell?",
+ "series": "World War Stories",
+ "format": "trailer",
+ "topic": "Wojtek, the bear who served in the Polish army",
+ "idea": "s19-wojtek",
+ "idea_source": "plan",
+ "why": "An astonishing true World War Two story of an enlisted Syrian brown bear hauling artillery shells delivers high drama and immediate viral curiosity.",
+ "made": "2026-12-30T22:19:23.894654+05:30",
+ "duration": 27.18,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 27 s · World War Stories\n<b>Wojtek the Soldier Bear: The WWII Hero of Monte Cassino</b>\nHook: “Private Wojtek: The Bear Who Fought in WWII”\nWhy now: An astonishing true World War Two story of an enlisted Syrian brown bear hauling artillery shells delivers high drama and immediate viral curiosity.\nFact check: high (2 fixes) · source: Wojtek\nFormat: trailer · Shots: 2 free AI video · Voice: gemini\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)\n⚠️ shot 3 reused a neighbouring shot\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Scene 1: Changed 'frontline Allied soldier' to 'enlisted Allied soldier', as Wojtek served in the 22nd Artillery Supply Company rather than as frontline assault infantry.",
+   "Scene 3: Hedged the claim that Wojtek carried crates under heavy fire without dropping any ('Accounts say he helped carry...'), reflecting the source note that this story has generated debate over its historical accuracy despite firsthand veteran accounts."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Wojtek",
+   "url": "https://en.wikipedia.org/wiki/Wojtek"
+  },
+  {
+   "title": "Battle of Monte Cassino",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Monte_Cassino"
+  }
+ ],
+ "warnings": [
+  "free AI video is used up for today",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)",
+  "shot 3 reused a neighbouring shot"
+ ],
+ "pictures": {
+  "free_video": 2
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 504228760,
+  "assets": {
+   "video.mp4": 972863588
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-3db4d9cae00462408df2/video.mp4"
+  }
+ },
+ "message_id": 157
+}

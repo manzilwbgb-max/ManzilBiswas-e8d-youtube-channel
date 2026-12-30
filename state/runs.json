@@ -1,13 +1,13 @@
 {
  "story": {
-  "at": "2026-12-29T22:23:26.186447+05:30",
-  "ok": false,
-  "title": "",
-  "id": "",
-  "error": "no shot could be made (no AI video and no pictures)"
+  "at": "2026-12-30T22:19:32.169291+05:30",
+  "ok": true,
+  "title": "Wojtek the Soldier Bear: The WWII Hero of Monte Cassino",
+  "id": "20261230-221359-story",
+  "error": ""
  },
  "loop": {
-  "at": "2026-12-29T22:26:19.417772+05:30",
+  "at": "2026-12-30T22:25:37.528188+05:30",
   "ok": false,
   "title": "",
   "id": "",

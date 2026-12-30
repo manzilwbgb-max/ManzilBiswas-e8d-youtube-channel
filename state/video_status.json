@@ -1,4 +1,4 @@
 {
- "dead": "429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too",
- "at": "2026-12-29T22:23:21.059340+05:30"
+ "dead": "429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.\",\"cod",
+ "at": "2026-12-30T22:18:55.659039+05:30"
 }
