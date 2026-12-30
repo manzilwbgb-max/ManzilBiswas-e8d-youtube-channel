@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:25:38.159551+05:30",
+ "updated": "2026-12-30T23:52:43.864114+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -56,15 +56,64 @@
    "error": "no shot could be made (no AI video and no pictures)"
   },
   "movie": {
-   "at": "2026-12-27T22:52:40.975953+05:30",
-   "ok": false,
-   "title": "",
-   "id": "",
-   "error": "'list' object has no attribute 'get'"
+   "at": "2026-12-30T23:52:43.861139+05:30",
+   "ok": true,
+   "title": "Fall of the Western Roman Empire: What Really Broke It",
+   "id": "20261230-233348-movie",
+   "error": ""
   }
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261230-233348-movie",
+    "kind": "movie",
+    "title": "Fall of the Western Roman Empire: What Really Broke It",
+    "topic": "The fall of the Western Roman Empire: what really broke it",
+    "series": "Timeline Twists",
+    "format": "documentary story",
+    "status": "waiting",
+    "made": "2026-12-30T23:46:32.096671+05:30",
+    "seconds": 1077,
+    "usd": 0.0,
+    "engine": "archive photos",
+    "video_id": null,
+    "published": null,
+    "why": "Empire collapses drive high long-form audience retention globally and avoid topics recently covered in our short feed.",
+    "warnings": [
+     "scene 1 reused a neighbouring picture",
+     "scene 2 reused a neighbouring picture",
+     "scene 3 reused a neighbouring picture"
+    ],
+    "description": "The fall of the Western Roman Empire in 476 AD is often pictured as a sudden invasion of barbarians burning marble cities. But the real story of Rome's collapse began centuries earlier through a perfect storm of climate change, destructive pandemics, debased currency, and brutal civil wars. While Emperor Romulus Augustulus was quietly deposed in Ravenna, the Eastern half of the empire survived for another thousand years.\n\nIn this episode of Timeline Twists, we analyze the structural forces that broke Western Rome while Constantinople endured. Explore how tax revenues, migration pressure, military recruitment, and geography decided the fate of the ancient Mediterranean world.\n\nChapters\n0:00 The Silent End\n2:52 The Great Division\n6:07 Plague and Climate Shock\n8:46 The Migrational Crisis\n11:40 The Final Breakdown\n14:35 Why the East Survived\n\nSources\n- Fall of the Western Roman Empire: https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire\n- Byzantine Empire: https://en.wikipedia.org/wiki/Byzantine_Empire\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #documentary #rome",
+    "tags": [
+     "fall of the western roman empire",
+     "why rome fell",
+     "fall of rome explained",
+     "western roman empire",
+     "byzantine empire",
+     "romulus augustulus",
+     "odoacer",
+     "constantinople history",
+     "roman empire documentary",
+     "history with me",
+     "timeline twists",
+     "476 ad rome",
+     "antonine plague",
+     "theodosian walls",
+     "ancient rome history",
+     "history facts",
+     "history stories",
+     "history"
+    ],
+    "pinned_comment": "Do you think the Western Roman Empire could have survived if Constantine had never moved the imperial capital to Constantinople? Share your thoughts below!",
+    "public": "",
+    "release": 504339547,
+    "assets": {
+     "video.mp4": 973303604,
+     "thumbnail.jpg": 973331825
+    }
+   },
    {
     "id": "20261230-221359-story",
     "kind": "story",
@@ -2067,12 +2116,6 @@
   ],
   "movie": [
    {
-    "topic": "The fall of the Western Roman Empire: what really broke it",
-    "series": "Timeline Twists",
-    "source": "plan",
-    "date": "2026-12-16"
-   },
-   {
     "topic": "Woolly mammoths: the last giants of the Ice Age",
     "series": "Prehistoric Giants",
     "source": "plan",
@@ -2083,6 +2126,12 @@
     "series": "World War Stories",
     "source": "plan",
     "date": "2026-12-23"
+   },
+   {
+    "topic": "Tutankhamun's tomb: the discovery and the curse myth explained",
+    "series": "Dig Discoveries",
+    "source": "plan",
+    "date": "2026-12-27"
    }
   ]
  },
