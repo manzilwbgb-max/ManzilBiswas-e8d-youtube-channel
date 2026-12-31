@@ -1,0 +1,72 @@
+{
+ "id": "20261231-222226-story",
+ "kind": "story",
+ "title": "Medieval Flat Earth Myth: Who Invented It?",
+ "description": "The medieval flat Earth myth claims our ancestors thought ships would sail off the edge of the world. In 1874 New York, chemist John William Draper published a bestseller popularizing the falsehood that the medieval Catholic Church banned spherical Earth teachings. In reality, even fourth-century theologians like Augustine debated cosmology without disputing our planet's round shape. Why do so many people still believe this Victorian fiction today?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Myth of the flat Earth: https://en.wikipedia.org/wiki/Myth_of_the_flat_Earth\n- Flat Earth: https://en.wikipedia.org/wiki/Flat_Earth\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #medievalhistory #historymyths",
+ "tags": [
+  "medieval flat earth myth",
+  "flat earth middle ages",
+  "did medieval people think earth was flat",
+  "was the earth thought to be flat in the middle ages",
+  "who invented the flat earth myth",
+  "did columbus prove the earth was round",
+  "what did medieval scholars believe about earth",
+  "john william draper",
+  "middle ages 1300",
+  "victorian era 1874",
+  "eratosthenes",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "history myths",
+  "myths debunked"
+ ],
+ "pinned_comment": "Were you taught in school that Christopher Columbus had to prove the Earth was round?",
+ "series": "Myth Busters",
+ "format": "pov",
+ "topic": "Medieval people did not think the Earth was flat",
+ "idea": "s20-flat-earth",
+ "idea_source": "plan",
+ "why": "Shatters a universal school myth with high viral shareability and creates an immersive medieval scriptorium POV",
+ "made": "2026-12-31T22:27:56.016739+05:30",
+ "duration": 30.0,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 30 s · Myth Busters\n<b>Medieval Flat Earth Myth: Who Invented It?</b>\nHook: “POV: You're a medieval monk in 1300 AD”\nWhy now: Shatters a universal school myth with high viral shareability and creates an immersive medieval scriptorium POV\nFact check: high (2 fixes) · source: Myth of the flat Earth\nFormat: pov · Shots: 2 free AI video · Voice: gemini\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)\n⚠️ shot 3 reused a neighbouring shot\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Slightly hedged 'every scholar' in Scene 1 to 'nearly every scholar' to account for rare historical exceptions noted by historians like Russell.",
+   "Corrected Scene 3 claim that the myth was 'born in Victorian drawing rooms' since early roots date back to 17th-century religious polemics, though it flourished and gained popular currency in the 19th century."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Myth of the flat Earth",
+   "url": "https://en.wikipedia.org/wiki/Myth_of_the_flat_Earth"
+  },
+  {
+   "title": "Flat Earth",
+   "url": "https://en.wikipedia.org/wiki/Flat_Earth"
+  }
+ ],
+ "warnings": [
+  "free AI video is used up for today",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on Fre)",
+  "shot 3 reused a neighbouring shot"
+ ],
+ "pictures": {
+  "free_video": 2
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 505619962,
+  "assets": {
+   "video.mp4": 979187026
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-3025e4105e640617ed3b/video.mp4"
+  }
+ },
+ "message_id": 163
+}

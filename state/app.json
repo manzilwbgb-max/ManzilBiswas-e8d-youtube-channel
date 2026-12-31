@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:49:25.231428+05:30",
+ "updated": "2026-12-31T22:29:51.564832+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -38,18 +38,18 @@
   "month": "2026-12",
   "spent": 0,
   "cap": 10.0,
-  "google_video_down": false
+  "google_video_down": true
  },
  "runs": {
   "story": {
-   "at": "2026-12-30T22:19:32.169291+05:30",
+   "at": "2026-12-31T22:28:02.458926+05:30",
    "ok": true,
-   "title": "Wojtek the Soldier Bear: The WWII Hero of Monte Cassino",
-   "id": "20261230-221359-story",
+   "title": "Medieval Flat Earth Myth: Who Invented It?",
+   "id": "20261231-222226-story",
    "error": ""
   },
   "loop": {
-   "at": "2026-12-30T22:25:37.528188+05:30",
+   "at": "2026-12-31T22:29:51.044940+05:30",
    "ok": false,
    "title": "",
    "id": "",
@@ -65,6 +65,53 @@
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20261231-222226-story",
+    "kind": "story",
+    "title": "Medieval Flat Earth Myth: Who Invented It?",
+    "topic": "Medieval people did not think the Earth was flat",
+    "series": "Myth Busters",
+    "format": "pov",
+    "status": "waiting",
+    "made": "2026-12-31T22:27:56.016739+05:30",
+    "seconds": 30,
+    "usd": 0.0,
+    "engine": "free AI video",
+    "video_id": null,
+    "published": null,
+    "why": "Shatters a universal school myth with high viral shareability and creates an immersive medieval scriptorium POV",
+    "warnings": [
+     "free AI video is used up for today",
+     "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 input tokens per minute on F",
+     "shot 3 reused a neighbouring shot"
+    ],
+    "description": "The medieval flat Earth myth claims our ancestors thought ships would sail off the edge of the world. In 1874 New York, chemist John William Draper published a bestseller popularizing the falsehood that the medieval Catholic Church banned spherical Earth teachings. In reality, even fourth-century theologians like Augustine debated cosmology without disputing our planet's round shape. Why do so many people still believe this Victorian fiction today?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Myth of the flat Earth: https://en.wikipedia.org/wiki/Myth_of_the_flat_Earth\n- Flat Earth: https://en.wikipedia.org/wiki/Flat_Earth\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #medievalhistory #historymyths",
+    "tags": [
+     "medieval flat earth myth",
+     "flat earth middle ages",
+     "did medieval people think earth was flat",
+     "was the earth thought to be flat in the middle ages",
+     "who invented the flat earth myth",
+     "did columbus prove the earth was round",
+     "what did medieval scholars believe about earth",
+     "john william draper",
+     "middle ages 1300",
+     "victorian era 1874",
+     "eratosthenes",
+     "history",
+     "history facts",
+     "weird history",
+     "history shorts",
+     "history myths",
+     "myths debunked"
+    ],
+    "pinned_comment": "Were you taught in school that Christopher Columbus had to prove the Earth was round?",
+    "public": "",
+    "release": 505619962,
+    "assets": {
+     "video.mp4": 979187026
+    }
+   },
    {
     "id": "20261230-233348-movie",
     "kind": "movie",
@@ -2058,12 +2105,6 @@
     "date": "2026-12-13"
    },
    {
-    "topic": "Medieval people did not think the Earth was flat",
-    "series": "Myth Busters",
-    "source": "plan",
-    "date": "2026-12-16"
-   },
-   {
     "topic": "Nalanda, the ancient university that drew scholars from across Asia",
     "series": "India's Genius",
     "source": "plan",
@@ -2086,6 +2127,12 @@
     "series": "Myth Busters",
     "source": "plan",
     "date": "2026-12-22"
+   },
+   {
+    "topic": "Operation Mincemeat: the fake officer who fooled Hitler",
+    "series": "World War Stories",
+    "source": "plan",
+    "date": "2026-12-23"
    }
   ],
   "loop": [
