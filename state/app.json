@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:29:51.564832+05:30",
+ "updated": "2027-01-01T04:07:43.216776+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -35,7 +35,7 @@
   }
  },
  "budget": {
-  "month": "2026-12",
+  "month": "2027-01",
   "spent": 0,
   "cap": 10.0,
   "google_video_down": true
