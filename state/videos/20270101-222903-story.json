@@ -1,0 +1,71 @@
+{
+ "id": "20270101-222903-story",
+ "kind": "story",
+ "title": "Nalanda University: The Truth About Its Destruction",
+ "description": "Learn the real history behind the destruction of Nalanda University. Founded around 427 CE by Gupta Emperor Kumaragupta I in modern Bihar, India, this ancient seat of learning taught mathematics, medicine, and astronomy to scholars from across Asia. While popular legends state its massive library burned for months after 1200 CE, historical records show that Buddhist monks kept the institution operational for decades after the raids. How much of ancient history do you think has been rewritten by popular legend?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Nalanda mahavihara: https://en.wikipedia.org/wiki/Nalanda_mahavihara\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #nalanda #indianhistory",
+ "tags": [
+  "Nalanda University",
+  "Nalanda mahavihara",
+  "Nalanda history",
+  "ancient Nalanda",
+  "destruction of Nalanda University",
+  "who destroyed Nalanda university",
+  "how was Nalanda burned",
+  "real history of Nalanda",
+  "Kumaragupta",
+  "Bihar",
+  "427 AD",
+  "Bakhtiyar Khalji",
+  "history",
+  "history facts",
+  "weird history",
+  "history shorts",
+  "indian history",
+  "ancient india",
+  "india history facts",
+  "history with me"
+ ],
+ "pinned_comment": "Does knowing Nalanda survived past 1200 CE change how you view popular historical legends?",
+ "series": "India's Genius",
+ "format": "trailer",
+ "topic": "Nalanda, the ancient university that drew scholars from across Asia",
+ "idea": "s22-nalanda",
+ "idea_source": "plan",
+ "why": "Taps strong audience appetite for Ancient India and lost knowledge, fulfilling an unrepresented series.",
+ "made": "2027-01-01T22:34:19.513613+05:30",
+ "duration": 30.0,
+ "status": "waiting",
+ "caption": "🎬 <b>Story Short ready</b> · 30 s · India's Genius\n<b>Nalanda University: The Truth About Its Destruction</b>\nHook: “The myth behind Nalanda's 1200 AD fire...”\nWhy now: Taps strong audience appetite for Ancient India and lost knowledge, fulfilling an unrepresented series.\nFact check: high (2 fixes) · source: Nalanda mahavihara\nFormat: trailer · Shots: 2 free AI video · Voice: gemini\n⚠️ free AI video is used up for today\n⚠️ AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))\n⚠️ shot 3 reused a neighbouring shot\nYouTube isn't connected yet: save this video and upload it from the YouTube app, then tap ✅.",
+ "fact_check": {
+  "changes": [
+   "Hedged the claim of 'ten thousand scholars' in Scene 1 to reflect historical reporting tradition.",
+   "Streamlined library description in Scene 2 while keeping word counts within 15% of the original scenes."
+  ],
+  "confidence": "high"
+ },
+ "sources": [
+  {
+   "title": "Nalanda mahavihara",
+   "url": "https://en.wikipedia.org/wiki/Nalanda_mahavihara"
+  }
+ ],
+ "warnings": [
+  "free AI video is used up for today",
+  "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tier))",
+  "shot 3 reused a neighbouring shot"
+ ],
+ "pictures": {
+  "free_video": 2
+ },
+ "video_usd": 0.0,
+ "release": {
+  "id": 506695916,
+  "assets": {
+   "video.mp4": 984857645
+  },
+  "links": {
+   "video.mp4": "https://github.com/manzilwbgb-max/ManzilBiswas-e8d-youtube-channel/releases/download/untagged-7f77f9bec558fb81f401/video.mp4"
+  }
+ },
+ "message_id": 166
+}

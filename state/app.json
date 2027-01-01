@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:10:12.564869+05:30",
+ "updated": "2027-01-01T22:37:01.525806+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -38,18 +38,18 @@
   "month": "2027-01",
   "spent": 0,
   "cap": 10.0,
-  "google_video_down": false
+  "google_video_down": true
  },
  "runs": {
   "story": {
-   "at": "2026-12-31T22:28:02.458926+05:30",
+   "at": "2027-01-01T22:34:30.087614+05:30",
    "ok": true,
-   "title": "Medieval Flat Earth Myth: Who Invented It?",
-   "id": "20261231-222226-story",
+   "title": "Nalanda University: The Truth About Its Destruction",
+   "id": "20270101-222903-story",
    "error": ""
   },
   "loop": {
-   "at": "2026-12-31T22:29:51.044940+05:30",
+   "at": "2027-01-01T22:37:00.500549+05:30",
    "ok": false,
    "title": "",
    "id": "",
@@ -65,6 +65,56 @@
  },
  "videos": {
   "waiting": [
+   {
+    "id": "20270101-222903-story",
+    "kind": "story",
+    "title": "Nalanda University: The Truth About Its Destruction",
+    "topic": "Nalanda, the ancient university that drew scholars from across Asia",
+    "series": "India's Genius",
+    "format": "trailer",
+    "status": "waiting",
+    "made": "2027-01-01T22:34:19.513613+05:30",
+    "seconds": 30,
+    "usd": 0.0,
+    "engine": "free AI video",
+    "video_id": null,
+    "published": null,
+    "why": "Taps strong audience appetite for Ancient India and lost knowledge, fulfilling an unrepresented series.",
+    "warnings": [
+     "free AI video is used up for today",
+     "AI video unavailable (AI video unavailable: 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-omni-1.2-flash (limit: 0 requests per day on Free Tie",
+     "shot 3 reused a neighbouring shot"
+    ],
+    "description": "Learn the real history behind the destruction of Nalanda University. Founded around 427 CE by Gupta Emperor Kumaragupta I in modern Bihar, India, this ancient seat of learning taught mathematics, medicine, and astronomy to scholars from across Asia. While popular legends state its massive library burned for months after 1200 CE, historical records show that Buddhist monks kept the institution operational for decades after the raids. How much of ancient history do you think has been rewritten by popular legend?\n\nNew history movies every Wednesday and Sunday on History with Me.\n\nSources\n- Nalanda mahavihara: https://en.wikipedia.org/wiki/Nalanda_mahavihara\n\nNarration voice and pictures are AI-generated. The script is researched from the sources above and reviewed by the creator before publishing.\n\n#history #shorts #nalanda #indianhistory",
+    "tags": [
+     "Nalanda University",
+     "Nalanda mahavihara",
+     "Nalanda history",
+     "ancient Nalanda",
+     "destruction of Nalanda University",
+     "who destroyed Nalanda university",
+     "how was Nalanda burned",
+     "real history of Nalanda",
+     "Kumaragupta",
+     "Bihar",
+     "427 AD",
+     "Bakhtiyar Khalji",
+     "history",
+     "history facts",
+     "weird history",
+     "history shorts",
+     "indian history",
+     "ancient india",
+     "india history facts",
+     "history with me"
+    ],
+    "pinned_comment": "Does knowing Nalanda survived past 1200 CE change how you view popular historical legends?",
+    "public": "",
+    "release": 506695916,
+    "assets": {
+     "video.mp4": 984857645
+    }
+   },
    {
     "id": "20261231-222226-story",
     "kind": "story",
@@ -2105,12 +2155,6 @@
     "date": "2026-12-13"
    },
    {
-    "topic": "Nalanda, the ancient university that drew scholars from across Asia",
-    "series": "India's Genius",
-    "source": "plan",
-    "date": "2026-12-18"
-   },
-   {
     "topic": "Woolly mammoths were still alive when the Great Pyramid was built",
     "series": "Prehistoric Giants",
     "source": "plan",
@@ -2133,6 +2177,12 @@
     "series": "World War Stories",
     "source": "plan",
     "date": "2026-12-23"
+   },
+   {
+    "topic": "The Iron Pillar of Delhi, 1,600 years without rusting away",
+    "series": "India's Genius",
+    "source": "plan",
+    "date": "2026-12-26"
    }
   ],
   "loop": [
