@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:36:56.724733+05:30",
+ "updated": "2027-01-01T22:10:12.564869+05:30",
  "deadline": "2027-02-01",
  "rules": {
   "before": {
@@ -38,7 +38,7 @@
   "month": "2027-01",
   "spent": 0,
   "cap": 10.0,
-  "google_video_down": true
+  "google_video_down": false
  },
  "runs": {
   "story": {
